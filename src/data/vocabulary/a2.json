@@ -1,0 +1,156 @@
+[
+  {
+    "id": "voc-a2-001",
+    "word": "experience",
+    "meaning": "Trải nghiệm, kinh nghiệm",
+    "ipa": "/ɪkˈspɪə.ri.əns/",
+    "partOfSpeech": "noun",
+    "levelId": "a2",
+    "topic": "travel",
+    "example": "Our trip to Hue was a wonderful experience.",
+    "exampleMeaning": "Chuyến đi Huế của chúng tôi là một trải nghiệm tuyệt vời."
+  },
+  {
+    "id": "voc-a2-002",
+    "word": "ancient",
+    "meaning": "Cổ kính, lâu đời",
+    "ipa": "/ˈeɪn.ʃənt/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "travel",
+    "example": "We visited an ancient town last summer.",
+    "exampleMeaning": "Mùa hè năm ngoái chúng tôi đã ghé thăm một phố cổ."
+  },
+  {
+    "id": "voc-a2-003",
+    "word": "intend",
+    "meaning": "Dự định, có ý định",
+    "ipa": "/ɪnˈtend/",
+    "partOfSpeech": "verb",
+    "levelId": "a2",
+    "topic": "plans",
+    "example": "I intend to finish this course next month.",
+    "exampleMeaning": "Tôi dự định hoàn thành khóa học này vào tháng tới."
+  },
+  {
+    "id": "voc-a2-004",
+    "word": "convenient",
+    "meaning": "Thuận tiện, tiện lợi",
+    "ipa": "/kənˈviː.ni.ənt/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "daily-life",
+    "example": "Taking the subway is faster and more convenient.",
+    "exampleMeaning": "Đi tàu điện ngầm thì nhanh hơn và tiện lợi hơn."
+  },
+  {
+    "id": "voc-a2-005",
+    "word": "crowded",
+    "meaning": "Đông đúc, chật kín",
+    "ipa": "/ˈkraʊ.dɪd/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "places",
+    "example": "The streets were crowded, so we walked slowly.",
+    "exampleMeaning": "Đường phố rất đông đúc, vì vậy chúng tôi đi bộ chậm."
+  },
+  {
+    "id": "voc-a2-006",
+    "word": "improve",
+    "meaning": "Cải thiện, nâng cao",
+    "ipa": "/ɪmˈpruːv/",
+    "partOfSpeech": "verb",
+    "levelId": "a2",
+    "topic": "education",
+    "example": "Reading every day helps improve your writing skills.",
+    "exampleMeaning": "Đọc sách mỗi ngày giúp cải thiện kỹ năng viết của bạn."
+  },
+  {
+    "id": "voc-a2-007",
+    "word": "appointment",
+    "meaning": "Cuộc hẹn (công việc, khám bệnh)",
+    "ipa": "/əˈpɔɪnt.mənt/",
+    "partOfSpeech": "noun",
+    "levelId": "a2",
+    "topic": "work",
+    "example": "I have a dental appointment on Thursday afternoon.",
+    "exampleMeaning": "Tôi có một cuộc hẹn khám răng vào chiều Thứ Năm."
+  },
+  {
+    "id": "voc-a2-008",
+    "word": "deadline",
+    "meaning": "Hạn chót hoàn thành",
+    "ipa": "/ˈded.laɪn/",
+    "partOfSpeech": "noun",
+    "levelId": "a2",
+    "topic": "work",
+    "example": "We finished the report before the deadline.",
+    "exampleMeaning": "Chúng tôi đã hoàn thành báo cáo trước hạn chót."
+  },
+  {
+    "id": "voc-a2-009",
+    "word": "delicious",
+    "meaning": "Thơm ngon",
+    "ipa": "/dɪˈlɪʃ.əs/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "food",
+    "example": "The local seafood in Nha Trang was fresh and delicious.",
+    "exampleMeaning": "Hải sản địa phương ở Nha Trang rất tươi và thơm ngon."
+  },
+  {
+    "id": "voc-a2-010",
+    "word": "memorable",
+    "meaning": "Đáng nhớ",
+    "ipa": "/ˈmem.ər.ə.bəl/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "travel",
+    "example": "Graduating from university was a memorable day for me.",
+    "exampleMeaning": "Tốt nghiệp đại học là một ngày đáng nhớ đối với tôi."
+  },
+  {
+    "id": "voc-a2-011",
+    "word": "communicate",
+    "meaning": "Giao tiếp, trao đổi thông tin",
+    "ipa": "/kəˈmjuː.nɪ.keɪt/",
+    "partOfSpeech": "verb",
+    "levelId": "a2",
+    "topic": "communication",
+    "example": "Email helps us communicate clearly with international clients.",
+    "exampleMeaning": "Email giúp chúng ta giao tiếp rõ ràng với khách hàng quốc tế."
+  },
+  {
+    "id": "voc-a2-012",
+    "word": "confident",
+    "meaning": "Tự tin",
+    "ipa": "/ˈkɒn.fɪ.dənt/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "personality",
+    "example": "Practice makes me feel more confident when writing emails.",
+    "exampleMeaning": "Việc luyện tập giúp tôi cảm thấy tự tin hơn khi viết email."
+  },
+  {
+    "id": "voc-a2-013",
+    "word": "regularly",
+    "meaning": "Đều đặn, thường xuyên",
+    "ipa": "/ˈreɡ.jə.lə.li/",
+    "partOfSpeech": "adverb",
+    "levelId": "a2",
+    "topic": "education",
+    "example": "Reviewing vocabulary regularly prevents forgetting.",
+    "exampleMeaning": "Ôn tập từ vựng đều đặn giúp tránh bị quên bài."
+  },
+  {
+    "id": "voc-a2-014",
+    "word": "available",
+    "meaning": "Có sẵn / Rảnh rỗi (có mặt để làm việc)",
+    "ipa": "/əˈveɪ.lə.bəl/",
+    "partOfSpeech": "adjective",
+    "levelId": "a2",
+    "topic": "work",
+    "example": "Are you available for a quick meeting tomorrow morning?",
+    "exampleMeaning": "Sáng mai bạn có rảnh để họp nhanh không?"
+  }
+]

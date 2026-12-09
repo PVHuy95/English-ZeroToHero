@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+  <rect width="720" height="260" rx="20" fill="#F8FAFC"/>
+  <text x="360" y="36" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#0F172A">
+    Tháp ghi nhớ giới từ IN – ON – AT (Từ rộng đến hẹp)
+  </text>
+
+  <rect x="80" y="58" width="560" height="54" rx="12" fill="#ECFDF5" stroke="#34D399" stroke-width="2"/>
+  <text x="115" y="91" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#065F46">IN (Rộng)</text>
+  <text x="250" y="90" font-family="Inter, sans-serif" font-size="14" fill="#0F172A">Năm, Tháng, Mùa, Buổi • Quốc gia, Thành phố (in May, in Hanoi)</text>
+
+  <rect x="140" y="124" width="440" height="54" rx="12" fill="#EFF6FF" stroke="#60A5FA" stroke-width="2"/>
+  <text x="175" y="157" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#1E40AF">ON (Vừa)</text>
+  <text x="295" y="156" font-family="Inter, sans-serif" font-size="14" fill="#0F172A">Thứ, Ngày cụ thể • Đường phố, Bề mặt (on Monday, on the desk)</text>
+
+  <rect x="200" y="190" width="320" height="50" rx="12" fill="#FEF3C7" stroke="#FBBF24" stroke-width="2"/>
+  <text x="230" y="221" font-family="Inter, sans-serif" font-size="18" font-weight="800" fill="#92400E">AT (Điểm)</text>
+  <text x="340" y="220" font-family="Inter, sans-serif" font-size="14" fill="#0F172A">Giờ chính xác • Địa chỉ cụ thể (at 7:00)</text>
+</svg>

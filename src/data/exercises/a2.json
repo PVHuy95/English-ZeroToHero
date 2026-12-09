@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ex-a2-001",
+    "levelId": "a2",
+    "lessonId": "les-a2-01",
+    "type": "multiple-choice",
+    "prompt": "Chọn động từ đúng ở thì Quá khứ đơn: 'Last summer, our family ___ an ancient town in Central Vietnam.'",
+    "options": ["visit", "visits", "visited", "visiting"],
+    "correctOptionIndex": 2,
+    "explanation": "'Last summer' (mùa hè năm ngoái) là mốc thời gian đã qua nên động từ 'visit' chia ở Quá khứ đơn thành 'visited'."
+  },
+  {
+    "id": "ex-a2-002",
+    "levelId": "a2",
+    "lessonId": "les-a2-01",
+    "type": "fill-blank",
+    "prompt": "Hoàn thành câu phủ định ở thì Quá khứ đơn:",
+    "sentenceTemplate": "We ___ go out yesterday evening because it rained.",
+    "acceptedAnswers": ["didn't", "did not"],
+    "explanation": "Phủ định của động từ thường ở Quá khứ đơn dùng 'did not' (viết tắt 'didn't') + động từ nguyên mẫu ('go')."
+  },
+  {
+    "id": "ex-a2-003",
+    "levelId": "a2",
+    "lessonId": "les-a2-02",
+    "type": "multiple-choice",
+    "prompt": "Chọn liên từ phù hợp nhất: 'The bus was very crowded, ___ I decided to walk home.'",
+    "options": ["because", "so", "but", "or"],
+    "correctOptionIndex": 1,
+    "explanation": "Vế sau ('tôi quyết định đi bộ về nhà') là KẾT QUẢ của vế trước ('xe buýt rất đông'), nên dùng liên từ 'so' (vì vậy)."
+  },
+  {
+    "id": "ex-a2-004",
+    "levelId": "a2",
+    "lessonId": "les-a2-03",
+    "type": "multiple-choice",
+    "prompt": "Khi nói về một kế hoạch đã chuẩn bị từ trước cho tháng sau, câu nào tự nhiên và chuẩn xác nhất?",
+    "options": [
+      "I am going to take an English writing test next month.",
+      "I take an English writing test yesterday.",
+      "I going to take an English writing test next month.",
+      "I will to take an English writing test next month."
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "Cấu trúc 'be going to + V nguyên mẫu' (I am going to take...) dùng để diễn đạt dự định, kế hoạch đã có sẵn trước thời điểm nói."
+  },
+  {
+    "id": "ex-a2-005",
+    "levelId": "a2",
+    "lessonId": "les-a2-04",
+    "type": "multiple-choice",
+    "prompt": "Dạng so sánh hơn đúng của tính từ dài 'convenient' (tiện lợi) là gì?",
+    "options": [
+      "convenienter",
+      "more convenient",
+      "most convenient",
+      "more convenienter"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "'Convenient' là tính từ dài (3 âm tiết), nên khi so sánh hơn ta thêm 'more' phía trước → 'more convenient'."
+  }
+]

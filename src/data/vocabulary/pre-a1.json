@@ -1,0 +1,167 @@
+[
+  {
+    "id": "voc-pre-001",
+    "word": "alphabet",
+    "meaning": "Bảng chữ cái",
+    "ipa": "/ˈæl.fə.bet/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "The English alphabet has twenty-six letters.",
+    "exampleMeaning": "Bảng chữ cái tiếng Anh có 26 chữ cái."
+  },
+  {
+    "id": "voc-pre-002",
+    "word": "umbrella",
+    "meaning": "Chiếc ô (dù)",
+    "ipa": "/ʌmˈbrel.ə/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "daily-objects",
+    "example": "Take an umbrella when it rains.",
+    "exampleMeaning": "Hãy mang theo một chiếc ô khi trời mưa."
+  },
+  {
+    "id": "voc-pre-003",
+    "word": "notebook",
+    "meaning": "Quyển vở ghi chép",
+    "ipa": "/ˈnəʊt.bʊk/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "I have three notebooks in my bag.",
+    "exampleMeaning": "Tôi có ba quyển vở trong cặp."
+  },
+  {
+    "id": "voc-pre-004",
+    "word": "watch",
+    "meaning": "Đồng hồ đeo tay",
+    "ipa": "/wɒtʃ/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "daily-objects",
+    "example": "He has two old watches.",
+    "exampleMeaning": "Anh ấy có hai chiếc đồng hồ đeo tay cũ."
+  },
+  {
+    "id": "voc-pre-005",
+    "word": "student",
+    "meaning": "Học sinh, sinh viên",
+    "ipa": "/ˈstjuː.dənt/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "She is a hard-working student.",
+    "exampleMeaning": "Cô ấy là một sinh viên chăm chỉ."
+  },
+  {
+    "id": "voc-pre-006",
+    "word": "friendly",
+    "meaning": "Thân thiện",
+    "ipa": "/ˈfrend.li/",
+    "partOfSpeech": "adjective",
+    "levelId": "pre-a1",
+    "topic": "personality",
+    "example": "My neighbors are very friendly.",
+    "exampleMeaning": "Hàng xóm của tôi rất thân thiện."
+  },
+  {
+    "id": "voc-pre-007",
+    "word": "dictionary",
+    "meaning": "Từ điển",
+    "ipa": "/ˈdɪk.ʃən.ər.i/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "This dictionary is helpful for beginners.",
+    "exampleMeaning": "Cuốn từ điển này rất hữu ích cho người mới bắt đầu."
+  },
+  {
+    "id": "voc-pre-008",
+    "word": "breakfast",
+    "meaning": "Bữa sáng",
+    "ipa": "/ˈbrek.fəst/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "food",
+    "example": "We eat breakfast together.",
+    "exampleMeaning": "Chúng tôi ăn sáng cùng nhau."
+  },
+  {
+    "id": "voc-pre-009",
+    "word": "classroom",
+    "meaning": "Phòng học",
+    "ipa": "/ˈklɑːs.ruːm/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "Our classroom is on the second floor.",
+    "exampleMeaning": "Phòng học của chúng tôi ở tầng hai."
+  },
+  {
+    "id": "voc-pre-010",
+    "word": "listen",
+    "meaning": "Lắng nghe",
+    "ipa": "/ˈlɪs.ən/",
+    "partOfSpeech": "verb",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "Please listen to the teacher carefully.",
+    "exampleMeaning": "Vui lòng lắng nghe giáo viên một cách cẩn thận."
+  },
+  {
+    "id": "voc-pre-011",
+    "word": "write",
+    "meaning": "Viết",
+    "ipa": "/raɪt/",
+    "partOfSpeech": "verb",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "example": "I write five new words every day.",
+    "exampleMeaning": "Tôi viết năm từ mới mỗi ngày."
+  },
+  {
+    "id": "voc-pre-012",
+    "word": "morning",
+    "meaning": "Buổi sáng",
+    "ipa": "/ˈmɔː.nɪŋ/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "daily-life",
+    "example": "I drink warm water every morning.",
+    "exampleMeaning": "Tôi uống nước ấm vào mỗi buổi sáng."
+  },
+  {
+    "id": "voc-pre-013",
+    "word": "clean",
+    "meaning": "Sạch sẽ",
+    "ipa": "/kliːn/",
+    "partOfSpeech": "adjective",
+    "levelId": "pre-a1",
+    "topic": "places",
+    "example": "My desk is small and clean.",
+    "exampleMeaning": "Chiếc bàn của tôi nhỏ và sạch sẽ."
+  },
+  {
+    "id": "voc-pre-014",
+    "word": "hometown",
+    "meaning": "Quê hương",
+    "ipa": "/ˈhəʊm.taʊn/",
+    "partOfSpeech": "noun",
+    "levelId": "pre-a1",
+    "topic": "family",
+    "example": "My hometown is a peaceful city by the sea.",
+    "exampleMeaning": "Quê hương tôi là một thành phố yên bình bên bờ biển."
+  },
+  {
+    "id": "voc-pre-015",
+    "word": "together",
+    "meaning": "Cùng nhau",
+    "ipa": "/təˈɡeð.ər/",
+    "partOfSpeech": "adverb",
+    "levelId": "pre-a1",
+    "topic": "family",
+    "example": "We study English together on Sundays.",
+    "exampleMeaning": "Chúng tôi học tiếng Anh cùng nhau vào các ngày Chủ nhật."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "course-zero-to-hero",
+    "title": "Lộ trình Tiếng Anh Đọc Hiểu & Viết Toàn Diện",
+    "description": "Xây dựng nền tảng từ bảng chữ cái, từ vựng, ngữ pháp đến đọc hiểu văn bản và viết học thuật theo khung tham chiếu CEFR.",
+    "levelIds": ["pre-a1", "a1", "a2", "b1", "b2", "c1"]
+  }
+]

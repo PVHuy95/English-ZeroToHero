@@ -1,0 +1,212 @@
+[
+  {
+    "id": "writ-001",
+    "slug": "viet-5-cau-don-gioi-thieu-ban-than",
+    "title": "Viết 5 câu đơn cơ bản tự giới thiệu",
+    "levelId": "pre-a1",
+    "type": "sentence",
+    "prompt": "Hãy viết 5 câu đơn hoàn chỉnh (25 – 45 từ) giới thiệu tên, tuổi, quê hương, vai trò hiện tại (học sinh/người đi làm) và một món đồ học tập trên bàn của bạn.",
+    "minWords": 25,
+    "maxWords": 45,
+    "instructions": [
+      "Câu 1 & 2: Nêu tên và tuổi của bạn bằng 'My name is...' và 'I am ... years old.'",
+      "Câu 3: Cho biết quê hương của bạn ('My hometown is...').",
+      "Câu 4: Nêu nghề nghiệp hoặc vai trò hiện tại với mạo từ a/an đúng.",
+      "Câu 5: Giới thiệu một hoặc hai đồ vật trên bàn học ('On my desk, there is...')."
+    ],
+    "suggestedVocabulary": [
+      { "word": "hometown", "meaning": "quê hương" },
+      { "word": "student", "meaning": "học sinh, sinh viên" },
+      { "word": "dictionary", "meaning": "từ điển" },
+      { "word": "notebook", "meaning": "quyển vở" }
+    ],
+    "suggestedStructures": [
+      "My name is ..., and I am ... years old.",
+      "My hometown is ...",
+      "I am a/an ...",
+      "On my desk, there is a ... and ..."
+    ],
+    "sampleAnswer": "My name is Hoa, and I am twenty-two years old. My hometown is Nam Dinh. Currently, I am an office worker in Hanoi. My room is small and clean. On my desk, there is an English dictionary and two notebooks.",
+    "sampleTranslation": "Tên tôi là Hoa, và tôi 22 tuổi. Quê hương của tôi là Nam Định. Hiện tại, tôi là nhân viên văn phòng tại Hà Nội. Phòng của tôi nhỏ và sạch sẽ. Trên bàn của tôi có một cuốn từ điển tiếng Anh và hai quyển vở.",
+    "checklist": [
+      "Chữ cái đầu mỗi câu, tên riêng và chữ 'I' đều được viết hoa.",
+      "Tôi đã chia đúng động từ 'am / is / are' phù hợp với chủ ngữ.",
+      "Tôi dùng đúng 'a' hoặc 'an' trước danh từ số ít và thêm '-s' cho danh từ số nhiều.",
+      "Mỗi câu đều kết thúc bằng dấu chấm (.)."
+    ]
+  },
+  {
+    "id": "writ-002",
+    "slug": "gioi-thieu-ban-than-va-lich-trinh-hang-ngay",
+    "title": "Viết đoạn văn về bản thân & lịch trình hằng ngày",
+    "levelId": "a1",
+    "type": "paragraph",
+    "prompt": "Hãy viết một đoạn văn ngắn (45 – 75 từ) bằng tiếng Anh giới thiệu về nơi bạn sống, công việc hoặc trường học hiện tại và các hoạt động thường ngày của bạn từ sáng đến tối.",
+    "minWords": 45,
+    "maxWords": 75,
+    "instructions": [
+      "Mở đầu bằng tên, nơi sinh sống và công việc/trường học hiện tại.",
+      "Kể 2–3 hoạt động buổi sáng và ban ngày kèm giờ cụ thể (dùng giới từ at, in).",
+      "Kết đoạn bằng một thói quen tốt vào buổi tối hoặc thời gian rảnh."
+    ],
+    "suggestedVocabulary": [
+      { "word": "currently", "meaning": "hiện tại" },
+      { "word": "schedule", "meaning": "lịch trình" },
+      { "word": "usually", "meaning": "thường xuyên" },
+      { "word": "habit", "meaning": "thói quen" }
+    ],
+    "suggestedStructures": [
+      "Currently, I work as a ... / I study at ...",
+      "Every morning, my schedule starts at ...",
+      "In the evening, I usually ..."
+    ],
+    "sampleAnswer": "My name is Nam, and I live in Da Nang with my parents. Currently, I am a software student at a local university. Every morning, my schedule starts at 6:30 a.m. I have breakfast at home and ride my bike to school at 7:15 a.m. In the evening, I usually review my lessons and read English articles for thirty minutes.",
+    "sampleTranslation": "Tên tôi là Nam, và tôi sống ở Đà Nẵng cùng bố mẹ. Hiện tại, tôi là sinh viên phần mềm tại một trường đại học địa phương. Mỗi sáng, lịch trình của tôi bắt đầu lúc 6 giờ 30. Tôi ăn sáng ở nhà và đạp xe đến trường lúc 7 giờ 15. Vào buổi tối, tôi thường ôn bài và đọc các bài viết tiếng Anh trong 30 phút.",
+    "checklist": [
+      "Các động từ đều chia đúng ở thì Hiện tại đơn.",
+      "Tôi dùng đúng giới từ 'at' trước giờ giấc, 'in' trước buổi trong ngày và thành phố.",
+      "Các câu liên kết tự nhiên, không bị thiếu chủ ngữ hoặc động từ.",
+      "Độ dài đoạn văn đạt khoảng 45 – 75 từ."
+    ]
+  },
+  {
+    "id": "writ-003",
+    "slug": "mo-ta-goc-hoc-tap-hoac-lam-viec",
+    "title": "Mô tả góc học tập hoặc nơi làm việc yêu thích",
+    "levelId": "a1",
+    "type": "paragraph",
+    "prompt": "Viết một đoạn văn ngắn (50 – 80 từ) mô tả góc học tập tại nhà, thư viện hoặc quán cà phê yên tĩnh nơi bạn thích ngồi học/làm việc nhất.",
+    "minWords": 50,
+    "maxWords": 80,
+    "instructions": [
+      "Giới thiệu địa điểm đó ở đâu (trong phòng ngủ, gần nhà, ở trung tâm...).",
+      "Sử dụng 'There is / There are' để mô tả bàn ghế, ánh sáng hoặc đồ vật xung quanh.",
+      "Nêu cảm nhận của bạn vì sao bạn thích học/làm việc tại đó."
+    ],
+    "suggestedVocabulary": [
+      { "word": "quiet", "meaning": "yên tĩnh" },
+      { "word": "comfortable", "meaning": "thoải mái" },
+      { "word": "library", "meaning": "thư viện" },
+      { "word": "neighborhood", "meaning": "khu phố" }
+    ],
+    "suggestedStructures": [
+      "My favorite place to study is ...",
+      "Inside the room, there is ... and there are ...",
+      "I love this space because it is ..."
+    ],
+    "sampleAnswer": "My favorite place to study is the small desk near the window in my bedroom. On the desk, there is a bright reading lamp, my laptop, and three notebooks. Next to the desk, there are two bookshelves with my favorite books. In the morning, fresh air comes through the window. I really enjoy studying here because the space is quiet and comfortable.",
+    "sampleTranslation": "Nơi học tập yêu thích của tôi là chiếc bàn nhỏ cạnh cửa sổ trong phòng ngủ. Trên bàn có một chiếc đèn đọc sách sáng, chiếc laptop của tôi và ba quyển vở. Cạnh bàn có hai kệ sách chứa những cuốn sách tôi yêu thích. Vào buổi sáng, không khí trong lành thổi qua khung cửa sổ. Tôi rất thích học ở đây vì không gian yên tĩnh và thoải mái.",
+    "checklist": [
+      "Tôi phân biệt đúng 'There is' (danh từ số ít) và 'There are' (danh từ số nhiều).",
+      "Tính từ mô tả (quiet, comfortable, small, bright) được đặt đúng vị trí.",
+      "Có sử dụng cụm giới từ chỉ vị trí (on the desk, near the window, next to...).",
+      "Độ dài đoạn văn nằm trong khoảng 50 – 80 từ."
+    ]
+  },
+  {
+    "id": "writ-004",
+    "slug": "viet-email-hen-lich-hop-hoac-xin-doi-lich",
+    "title": "Viết Email ngắn hẹn lịch trao đổi công việc / học tập",
+    "levelId": "a2",
+    "type": "email",
+    "prompt": "Hãy viết một email ngắn gọn, lịch sự (60 – 95 từ) gửi cho đồng nghiệp hoặc giảng viên để xin đổi lịch một cuộc hẹn sang ngày khác vì bạn có việc bận đột xuất.",
+    "minWords": 60,
+    "maxWords": 95,
+    "instructions": [
+      "Viết dòng tiêu đề (Subject:) ngắn gọn, nêu rõ mục đích.",
+      "Chào hỏi lịch sự (Dear ...,) và nêu lý do bạn không thể tham dự buổi hẹn ban đầu.",
+      "Đề xuất một ngày/giờ mới cụ thể và hỏi xem người nhận có rảnh (available) không.",
+      "Kết thư lịch sự (Best regards, + Tên bạn)."
+    ],
+    "suggestedVocabulary": [
+      { "word": "appointment", "meaning": "cuộc hẹn" },
+      { "word": "available", "meaning": "rảnh, có mặt" },
+      { "word": "deadline", "meaning": "hạn chót" },
+      { "word": "convenient", "meaning": "thuận tiện" }
+    ],
+    "suggestedStructures": [
+      "Subject: Request to Reschedule ...",
+      "I am writing to ask if we could move our meeting on ...",
+      "Are you available on ... at ...?",
+      "Please let me know what time is convenient for you."
+    ],
+    "sampleAnswer": "Subject: Request to Reschedule Thursday's Project Meeting\n\nDear Ms. Linh,\n\nI hope you are having a productive week. I am writing to ask if we could reschedule our project meeting this Thursday afternoon because I have an urgent medical appointment at 2:00 p.m.\n\nAre you available this Friday morning at 9:30 a.m. instead? I will send you my draft report before Thursday's deadline so we can review it easily.\n\nPlease let me know if Friday morning is convenient for you.\n\nBest regards,\nMinh",
+    "sampleTranslation": "Tiêu đề: Đề nghị dời lịch họp dự án chiều Thứ Năm\n\nKính gửi chị Linh,\n\nEm hy vọng chị đang có một tuần làm việc hiệu quả. Em viết email này để xin phép dời buổi họp dự án chiều Thứ Năm tuần này vì em có lịch hẹn khám sức khỏe đột xuất lúc 2 giờ chiều.\n\nThay vào đó, sáng Thứ Sáu tuần này lúc 9 giờ 30 chị có rảnh không ạ? Em sẽ gửi bản thảo báo cáo trước hạn chót ngày Thứ Năm để chị em mình tiện xem qua.\n\nMong chị báo lại giúp em nếu sáng Thứ Sáu thuận tiện với chị.\n\nTrân trọng,\nMinh",
+    "checklist": [
+      "Email có đầy đủ dòng Subject, lời chào mở đầu và lời chào kết thư.",
+      "Mục đích chính được nêu rõ ràng ngay ở đoạn đầu tiên.",
+      "Sử dụng đúng liên từ chỉ lý do (because, so) và cấu trúc đề nghị lịch sự.",
+      "Thời gian đề xuất mới dùng đúng giới từ 'on' (ngày/thứ) và 'at' (giờ)."
+    ]
+  },
+  {
+    "id": "writ-005",
+    "slug": "ke-lai-mot-chuyen-di-hoac-ngay-dang-nho",
+    "title": "Kể lại một chuyến đi hoặc kỷ niệm đáng nhớ",
+    "levelId": "a2",
+    "type": "paragraph",
+    "prompt": "Viết một đoạn văn (75 – 110 từ) kể lại một chuyến du lịch hoặc một ngày cuối tuần đáng nhớ mà bạn đã trải qua cùng gia đình hoặc bạn bè.",
+    "minWords": 75,
+    "maxWords": 110,
+    "instructions": [
+      "Nêu thời điểm, địa điểm chuyến đi và người đi cùng bạn (dùng Quá khứ đơn).",
+      "Kể lại 2–3 hoạt động thú vị bạn đã làm, món ăn đã thử hoặc khung cảnh nơi đó.",
+      "Sử dụng ít nhất 2 liên từ (and, but, because, so) để kết nối các ý.",
+      "Kết luận bằng cảm nghĩ của bạn về trải nghiệm đó."
+    ],
+    "suggestedVocabulary": [
+      { "word": "ancient", "meaning": "cổ kính" },
+      { "word": "delicious", "meaning": "thơm ngon" },
+      { "word": "crowded", "meaning": "đông đúc" },
+      { "word": "memorable", "meaning": "đáng nhớ" }
+    ],
+    "suggestedStructures": [
+      "Last ..., I traveled to ... with ...",
+      "The weather was ..., so we ...",
+      "Although ..., it was a truly memorable experience."
+    ],
+    "sampleAnswer": "Last summer, I visited Da Lat with three close friends for a short holiday. We traveled by sleeper bus at night and arrived early in the morning. The air was cool and fresh, so we rented motorbikes to explore pine forests around Tuyen Lam Lake. In the evening, the night market was quite crowded, but we found a small stall with delicious hot soy milk and grilled corn. We talked for hours and took many funny photos together. That trip was a simple yet truly memorable experience for all of us.",
+    "sampleTranslation": "Mùa hè năm ngoái, tôi đã đến thăm Đà Lạt cùng ba người bạn thân trong một kỳ nghỉ ngắn. Chúng tôi đi xe khách giường nằm vào ban đêm và đến nơi vào sáng sớm. Không khí mát mẻ và trong lành, vì vậy chúng tôi thuê xe máy để khám phá những cánh rừng thông quanh hồ Tuyền Lâm. Buổi tối, chợ đêm khá đông đúc, nhưng chúng tôi đã tìm được một quầy nhỏ bán sữa đậu nành nóng và bắp nướng rất thơm ngon. Chúng tôi trò chuyện hàng giờ và chụp nhiều bức ảnh vui nhộn cùng nhau. Chuyến đi đó giản dị nhưng thực sự là một trải nghiệm đáng nhớ với tất cả chúng tôi.",
+    "checklist": [
+      "Toàn bộ các sự việc đã qua đều được chia nhất quán ở thì Quá khứ đơn (was/were, V-ed/V2).",
+      "Tôi không mắc lỗi dùng đồng thời cả 'because' và 'so' trong cùng một câu.",
+      "Có sử dụng các tính từ sinh động để mô tả thời tiết, đồ ăn hoặc không gian.",
+      "Độ dài đoạn văn đạt khoảng 75 – 110 từ."
+    ]
+  },
+  {
+    "id": "writ-006",
+    "slug": "bai-luan-ngan-loi-ich-tu-hoc-tieng-anh-moi-ngay",
+    "title": "Bài viết ngắn 3 đoạn: Lợi ích của thói quen tự học tiếng Anh mỗi ngày",
+    "levelId": "a2",
+    "type": "essay",
+    "prompt": "Hãy viết một bài ngắn gồm 3 đoạn rõ ràng — Mở bài, Thân bài, Kết bài (100 – 150 từ) trình bày lý do vì sao việc tự học tiếng Anh đều đặn 20–30 phút mỗi ngày lại hiệu quả hơn học dồn ép.",
+    "minWords": 100,
+    "maxWords": 150,
+    "instructions": [
+      "Đoạn 1 (Mở bài - 2 câu): Giới thiệu chủ đề và nêu quan điểm chính của bạn.",
+      "Đoạn 2 (Thân bài - 4 đến 5 câu): Đưa ra 2 lý do kèm ví dụ cụ thể (nhớ từ vựng lâu hơn, giảm căng thẳng, cải thiện đọc & viết từ từ). Dùng First, Second, For example.",
+      "Đoạn 3 (Kết bài - 1 đến 2 câu): Tóm lại thông điệp và lời khuyên hành động."
+    ],
+    "suggestedVocabulary": [
+      { "word": "regularly", "meaning": "đều đặn" },
+      { "word": "improve", "meaning": "cải thiện" },
+      { "word": "confident", "meaning": "tự tin" },
+      { "word": "communicate", "meaning": "giao tiếp" }
+    ],
+    "suggestedStructures": [
+      "In my opinion, studying English for a short time every day is more effective than ...",
+      "First, practicing regularly helps ...",
+      "Second, ... For example, ...",
+      "In conclusion, small daily efforts will ..."
+    ],
+    "sampleAnswer": "Many people try to study English for four hours on Sunday, but they forget most lessons during the week. In my opinion, learning for twenty to thirty minutes every day is a much better method.\n\nFirst, practicing regularly helps our brain remember vocabulary longer. When we read short passages and review words daily, new structures become natural habits. Second, short sessions are less tiring than long classes, so learners can stay focused easily. For example, reading one article after breakfast and writing five sentences in the evening can steadily improve both reading and writing skills.\n\nIn conclusion, building a small daily routine is the key to mastering English. Anyone who practices patiently every day will soon feel more confident when they communicate.",
+    "sampleTranslation": "Nhiều người cố học tiếng Anh suốt bốn tiếng vào ngày Chủ nhật, nhưng họ lại quên hầu hết bài học trong tuần. Theo quan điểm của tôi, học từ 20 đến 30 phút mỗi ngày là phương pháp tốt hơn nhiều.\n\nThứ nhất, luyện tập đều đặn giúp não bộ ghi nhớ từ vựng lâu hơn. Khi chúng ta đọc các đoạn văn ngắn và ôn từ hằng ngày, các cấu trúc mới sẽ trở thành thói quen tự nhiên. Thứ hai, các buổi học ngắn ít gây mệt mỏi hơn các buổi học kéo dài, vì vậy người học dễ duy trì sự tập trung. Ví dụ, đọc một bài viết sau bữa sáng và viết năm câu vào buổi tối có thể cải thiện vững chắc cả kỹ năng đọc lẫn viết.\n\nTóm lại, xây dựng một thói quen nhỏ hằng ngày là chìa khóa để làm chủ tiếng Anh. Bất kỳ ai kiên trì luyện tập mỗi ngày sẽ sớm cảm thấy tự tin hơn khi giao tiếp.",
+    "checklist": [
+      "Bài viết được tách thành 3 đoạn (Mở bài - Thân bài - Kết bài) rõ ràng bằng dòng trống.",
+      "Có sử dụng các từ nối dẫn dắt lập luận (First, Second, For example, In conclusion).",
+      "Sử dụng đúng cấu trúc so sánh hơn (better than, more effective than, less tiring than).",
+      "Độ dài bài viết đạt khoảng 100 – 150 từ."
+    ]
+  }
+]

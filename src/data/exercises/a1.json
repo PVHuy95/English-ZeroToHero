@@ -1,0 +1,91 @@
+[
+  {
+    "id": "ex-a1-001",
+    "levelId": "a1",
+    "lessonId": "les-a1-01",
+    "grammarId": "gram-002",
+    "type": "multiple-choice",
+    "prompt": "Chọn đáp án đúng để hoàn thành câu ở thì Hiện tại đơn: 'My sister ___ at a bank.'",
+    "options": ["work", "works", "working", "to work"],
+    "correctOptionIndex": 1,
+    "explanation": "Chủ ngữ 'My sister' là ngôi thứ ba số ít (tương đương She), nên động từ ở thì Hiện tại đơn phải thêm -s → 'works'."
+  },
+  {
+    "id": "ex-a1-002",
+    "levelId": "a1",
+    "lessonId": "les-a1-01",
+    "type": "fill-blank",
+    "prompt": "Điền trợ động từ phủ định phù hợp (don't hoặc doesn't):",
+    "sentenceTemplate": "He ___ drink coffee late at night.",
+    "acceptedAnswers": ["doesn't", "does not"],
+    "explanation": "Với chủ ngữ 'He' ở thì Hiện tại đơn, câu phủ định mượn trợ động từ 'does not' (viết tắt là 'doesn't')."
+  },
+  {
+    "id": "ex-a1-003",
+    "levelId": "a1",
+    "lessonId": "les-a1-02",
+    "type": "multiple-choice",
+    "prompt": "Chọn bộ giới từ đúng lần lượt cho câu: 'Our class starts ___ 8:00 a.m. ___ Monday.'",
+    "options": ["in / on", "at / on", "on / in", "at / in"],
+    "correctOptionIndex": 1,
+    "explanation": "Giờ cụ thể (8:00 a.m.) đi với 'at'; thứ trong tuần (Monday) đi với 'on'."
+  },
+  {
+    "id": "ex-a1-004",
+    "levelId": "a1",
+    "lessonId": "les-a1-03",
+    "type": "multiple-choice",
+    "prompt": "Câu hỏi nào dưới đây viết ĐÚNG ngữ pháp ở thì Hiện tại đơn?",
+    "options": [
+      "Where does she lives?",
+      "Where do she live?",
+      "Where does she live?",
+      "Where is she live?"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Khi đã mượn trợ động từ 'does' cho chủ ngữ 'she', động từ chính 'live' phải giữ nguyên mẫu không có -s."
+  },
+  {
+    "id": "ex-a1-005",
+    "levelId": "a1",
+    "lessonId": "les-a1-04",
+    "type": "fill-blank",
+    "prompt": "Điền 'is' hoặc 'are' vào cấu trúc There is / There are:",
+    "sentenceTemplate": "There ___ many quiet tables in our city library.",
+    "acceptedAnswers": ["are"],
+    "explanation": "Danh từ theo sau là 'many quiet tables' (số nhiều) nên ta phải dùng 'There are'."
+  },
+  {
+    "id": "ex-a1-006",
+    "levelId": "a1",
+    "lessonId": "les-a1-05",
+    "type": "multiple-choice",
+    "prompt": "Phân biệt Hiện tại đơn và Hiện tại tiếp diễn: 'Listen! Someone ___ the piano upstairs.'",
+    "options": ["plays", "play", "is playing", "are playing"],
+    "correctOptionIndex": 2,
+    "explanation": "Dấu hiệu 'Listen!' cho biết hành động đang diễn ra ngay lúc nói → dùng Hiện tại tiếp diễn. Chủ ngữ bất định 'Someone' luôn chia số ít ('is playing')."
+  },
+  {
+    "id": "ex-a1-007",
+    "levelId": "a1",
+    "lessonId": "les-a1-02",
+    "type": "matching",
+    "prompt": "Nối giới từ IN, ON, AT với cụm thời gian/địa điểm tương ứng:",
+    "pairs": [
+      { "id": "m-a1-1", "left": "AT (Điểm chính xác)", "right": "7:30 a.m. / the bus station" },
+      { "id": "m-a1-2", "left": "ON (Cấp độ ngày / Bề mặt)", "right": "Monday / May 15th" },
+      { "id": "m-a1-3", "left": "IN (Khoảng rộng)", "right": "the morning / Ho Chi Minh City" }
+    ],
+    "explanation": "Áp dụng tháp phạm vi: AT dùng cho giờ và điểm cụ thể; ON dùng cho thứ/ngày; IN dùng cho buổi/tháng/năm/thành phố."
+  },
+  {
+    "id": "ex-a1-008",
+    "levelId": "a1",
+    "lessonId": "les-a1-03",
+    "type": "word-ordering",
+    "prompt": "Sắp xếp các từ sau thành câu hỏi Wh- đúng ngữ pháp ở thì Hiện tại đơn:",
+    "tokens": ["your", "Where", "work?", "colleague", "does"],
+    "acceptedAnswers": ["Where does your colleague work"],
+    "explanation": "Công thức câu hỏi Wh-: Từ để hỏi (Where) + trợ động từ (does) + Chủ ngữ (your colleague) + Động từ nguyên mẫu (work)."
+  }
+]

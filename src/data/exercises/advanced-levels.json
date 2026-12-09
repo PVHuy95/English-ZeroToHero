@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ex-adv-001",
+    "levelId": "a2",
+    "grammarId": "gram-013",
+    "type": "multiple-choice",
+    "prompt": "Chọn cặp động từ đúng để hoàn thành câu: 'While we ___ dinner last night, the phone ___.'",
+    "options": [
+      "had / was ringing",
+      "were having / rang",
+      "was having / rang",
+      "are having / rings"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Hành động ăn tối đang diễn ra kéo dài làm nền (chia Quá khứ tiếp diễn: 'were having' với chủ ngữ 'we'); tiếng chuông điện thoại cắt ngang (chia Quá khứ đơn: 'rang')."
+  },
+  {
+    "id": "ex-adv-002",
+    "levelId": "a2",
+    "grammarId": "gram-013",
+    "type": "word-ordering",
+    "prompt": "Sắp xếp các từ sau thành câu hoàn chỉnh ở thì Quá khứ tiếp diễn:",
+    "tokens": ["studying", "At", "8 p.m.", "she", "was", "yesterday,", "grammar."],
+    "acceptedAnswers": [
+      "At 8 p.m. yesterday, she was studying grammar",
+      "She was studying grammar at 8 p.m. yesterday"
+    ],
+    "explanation": "Tại một thời điểm xác định trong quá khứ ('At 8 p.m. yesterday'), dùng cấu trúc 'she was studying grammar'."
+  },
+  {
+    "id": "ex-adv-003",
+    "levelId": "b1",
+    "lessonId": "les-b1-01",
+    "grammarId": "gram-011",
+    "type": "multiple-choice",
+    "prompt": "Select the most accurate sentence according to standard English tense rules:",
+    "options": [
+      "Our research group has published two papers last autumn.",
+      "Our research group published two papers last autumn, and we have drafted another one this month.",
+      "Our research group published another paper so far this month.",
+      "Our research group is publishing two papers since January."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "'Last autumn' is a finished past time frame (requiring Past Simple: 'published'), whereas 'this month' is still unfinished (requiring Present Perfect: 'have drafted')."
+  },
+  {
+    "id": "ex-adv-004",
+    "levelId": "b1",
+    "lessonId": "les-b1-01",
+    "grammarId": "gram-011",
+    "type": "fill-blank",
+    "prompt": "Complete the sentence using the Present Perfect form of 'know':",
+    "sentenceTemplate": "Dr. Minh and I ___ each other since our undergraduate years.",
+    "acceptedAnswers": ["have known"],
+    "hint": "Remember that 'know' is an irregular verb (know - knew - known) and a stative verb.",
+    "explanation": "The plural subject 'Dr. Minh and I' takes 'have' + the past participle 'known'. Stative verbs never use the continuous form."
+  },
+  {
+    "id": "ex-adv-005",
+    "levelId": "b1",
+    "lessonId": "les-b1-01",
+    "grammarId": "gram-012",
+    "type": "fill-blank",
+    "prompt": "Complete the sentence with the Present Perfect Continuous form of 'negotiate':",
+    "sentenceTemplate": "Both delegations ___ the trade agreement for six hours without a break.",
+    "acceptedAnswers": ["have been negotiating"],
+    "explanation": "To highlight uninterrupted duration up to the present ('for six hours'), use 'have been negotiating'."
+  },
+  {
+    "id": "ex-adv-006",
+    "levelId": "b1",
+    "lessonId": "les-b1-02",
+    "grammarId": "gram-014",
+    "type": "multiple-choice",
+    "prompt": "Choose the correct verb form: 'By the time the technician arrived, the backup system ___ automatically.'",
+    "options": [
+      "already restarted",
+      "has already restarted",
+      "had already restarted",
+      "was already restarting"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Because the restart occurred PRIOR to another past event ('arrived'), the Past Perfect ('had already restarted') clarifies the sequence."
+  },
+  {
+    "id": "ex-adv-007",
+    "levelId": "b1",
+    "lessonId": "les-b1-02",
+    "grammarId": "gram-016",
+    "type": "fill-blank",
+    "prompt": "Complete the sentence using the Future Continuous form of 'present':",
+    "sentenceTemplate": "At 10:30 tomorrow morning, our lead architect ___ the revised blueprint.",
+    "acceptedAnswers": ["will be presenting"],
+    "explanation": "An action in progress at an exact future moment ('At 10:30 tomorrow morning') uses 'will be + V-ing' ('will be presenting')."
+  },
+  {
+    "id": "ex-adv-008",
+    "levelId": "b2",
+    "lessonId": "les-b2-01",
+    "grammarId": "gram-015",
+    "type": "multiple-choice",
+    "prompt": "Identify the best completion: 'The commuters were frustrated because they ___ in freezing weather for forty-five minutes before the replacement bus appeared.'",
+    "options": [
+      "have been waiting",
+      "had been waiting",
+      "were waiting",
+      "will have waited"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Past Perfect Continuous ('had been waiting') measures the duration of an ongoing activity leading up to a past event ('appeared') and explains a past state ('were frustrated')."
+  },
+  {
+    "id": "ex-adv-009",
+    "levelId": "b2",
+    "lessonId": "les-b2-01",
+    "grammarId": "gram-017",
+    "type": "multiple-choice",
+    "prompt": "Select the grammatically sound forecast:",
+    "options": [
+      "By the time the fiscal year will end, we will have cleared the backlog.",
+      "By the time the fiscal year ends, we will have cleared the backlog.",
+      "By the time the fiscal year ends, we have cleared the backlog.",
+      "By the time the fiscal year ended, we will have cleared the backlog."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Future time clauses introduced by 'By the time' take the Present Simple ('ends'), paired with the Future Perfect ('will have cleared') in the main clause."
+  },
+  {
+    "id": "ex-adv-010",
+    "levelId": "c1",
+    "lessonId": "les-c1-01",
+    "grammarId": "gram-018",
+    "type": "fill-blank",
+    "prompt": "Complete the milestone statement using the Future Perfect Continuous form of 'operate':",
+    "sentenceTemplate": "By next December, the marine laboratory ___ continuously for half a century.",
+    "acceptedAnswers": ["will have been operating"],
+    "explanation": "To measure cumulative ongoing duration ('continuously for half a century') up to a future landmark ('By next December'), use 'will have been operating'."
+  },
+  {
+    "id": "ex-adv-011",
+    "levelId": "b1",
+    "lessonId": "les-b1-03",
+    "grammarId": "gram-019",
+    "type": "multiple-choice",
+    "prompt": "Which sentence uses the Passive Voice accurately?",
+    "options": [
+      "A power outage was occurred across three districts last night.",
+      "All safety inspections must be completed before the facility opens.",
+      "The quarterly figures are reviewing by the finance committee right now.",
+      "Several new scholarships have awarded to first-generation students."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "'must be completed' is a well-formed modal passive. Note that 'occur' is intransitive and cannot be passivized, while 'are reviewing' and 'have awarded' lack 'being' and 'been'."
+  },
+  {
+    "id": "ex-adv-012",
+    "levelId": "b2",
+    "lessonId": "les-b2-02",
+    "grammarId": "gram-020",
+    "type": "multiple-choice",
+    "prompt": "Choose the correct Mixed Conditional (Past condition → Present result):",
+    "options": [
+      "If she accepted the fellowship in 2023, she would work in Geneva right now.",
+      "If she had accepted the fellowship in 2023, she would be working in Geneva right now.",
+      "If she would have accepted the fellowship in 2023, she had worked in Geneva right now.",
+      "If she had accepted the fellowship in 2023, she will be working in Geneva right now."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "An unrealized past condition ('If she had accepted... in 2023') affecting an ongoing present situation ('right now') pairs 'had + V3' with 'would be + V-ing'."
+  },
+  {
+    "id": "ex-adv-013",
+    "levelId": "c1",
+    "lessonId": "les-c1-01",
+    "grammarId": "gram-021",
+    "type": "word-ordering",
+    "prompt": "Arrange the tokens to form a grammatically accurate C1 sentence with negative inversion:",
+    "tokens": [
+      "Seldom",
+      "have",
+      "economists",
+      "witnessed",
+      "such",
+      "a",
+      "rapid",
+      "shift."
+    ],
+    "acceptedAnswers": ["Seldom have economists witnessed such a rapid shift"],
+    "explanation": "Fronting the restrictive adverb 'Seldom' triggers subject-auxiliary inversion: 'Seldom' + auxiliary ('have') + subject ('economists') + main verb ('witnessed')."
+  },
+  {
+    "id": "ex-adv-014",
+    "levelId": "b1",
+    "lessonId": "les-b1-02",
+    "type": "matching",
+    "prompt": "Match each narrative verb clause on the left with its grammatical function on the right:",
+    "pairs": [
+      {
+        "id": "m-b1-1",
+        "left": "Snow was falling steadily outside.",
+        "right": "Background scene in progress (Past Continuous)"
+      },
+      {
+        "id": "m-b1-2",
+        "left": "She unlocked the cabin door.",
+        "right": "Main sequential storyline event (Past Simple)"
+      },
+      {
+        "id": "m-b1-3",
+        "left": "Someone had left firewood by the stove.",
+        "right": "Action completed prior to arrival (Past Perfect)"
+      },
+      {
+        "id": "m-b1-4",
+        "left": "At noon tomorrow, we will be hiking.",
+        "right": "Activity in progress at a future hour (Future Continuous)"
+      }
+    ],
+    "explanation": "Combining these four aspects gives writers full chronological control across past flashbacks, background atmosphere, and future snapshots."
+  },
+  {
+    "id": "ex-adv-015",
+    "levelId": "b1",
+    "lessonId": "les-b1-03",
+    "type": "true-false",
+    "prompt": "Evaluate the punctuation and relative pronoun rule in the following sentence:",
+    "statement": "The Kyoto Protocol, that was adopted in 1997, established binding emission targets.",
+    "correctAnswer": false,
+    "explanation": "False. Non-defining relative clauses (set off by commas) CANNOT use the pronoun 'that'. It must be written: 'The Kyoto Protocol, which was adopted in 1997, established...'."
+  },
+  {
+    "id": "ex-adv-016",
+    "levelId": "b2",
+    "lessonId": "les-b2-01",
+    "type": "matching",
+    "prompt": "Match each B2 time structure with its precise communicative meaning:",
+    "pairs": [
+      {
+        "id": "m-b2-1",
+        "left": "will have completed",
+        "right": "Finished prior to a stated future deadline"
+      },
+      {
+        "id": "m-b2-2",
+        "left": "had been negotiating",
+        "right": "Ongoing duration leading up to a past turning point"
+      },
+      {
+        "id": "m-b2-3",
+        "left": "will be reviewing",
+        "right": "In the middle of happening at a specific future moment"
+      }
+    ],
+    "explanation": "Aspect selection distinguishes completion before a cutoff (Perfect) from activity in progress at or up to a landmark (Continuous / Perfect Continuous)."
+  },
+  {
+    "id": "ex-adv-017",
+    "levelId": "b2",
+    "lessonId": "les-b2-02",
+    "type": "fill-blank",
+    "prompt": "Complete the formal conditional clause using a single conjunction meaning 'if... not':",
+    "sentenceTemplate": "___ urban transit becomes more reliable, private car ownership will continue to climb.",
+    "acceptedAnswers": ["Unless"],
+    "hint": "Starts with 'U' and replaces 'If... does not'.",
+    "explanation": "'Unless' means 'except if' / 'if... not' ('Unless urban transit becomes...' = 'If urban transit does not become...')."
+  },
+  {
+    "id": "ex-adv-018",
+    "levelId": "b2",
+    "lessonId": "les-b2-03",
+    "type": "multiple-choice",
+    "prompt": "Which sentence demonstrates appropriate academic hedging rather than an indefensible overgeneralization?",
+    "options": [
+      "Working from home always ruins employee creativity in every industry.",
+      "Preliminary longitudinal data suggest that hybrid schedules may enhance retention in knowledge-intensive sectors.",
+      "Hybrid schedules definitely solve every retention problem worldwide.",
+      "Nobody in modern companies ever wants to commute anymore."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Using evidence framing ('Preliminary longitudinal data suggest...') and modal hedging ('may enhance... in knowledge-intensive sectors') produces a rigorous, defensible claim."
+  },
+  {
+    "id": "ex-adv-019",
+    "levelId": "b2",
+    "lessonId": "les-b2-03",
+    "type": "word-ordering",
+    "prompt": "Order the words to build a well-structured concessive transition:",
+    "tokens": [
+      "While",
+      "automation",
+      "accelerates",
+      "routine",
+      "tasks,",
+      "human",
+      "judgment",
+      "remains",
+      "indispensable."
+    ],
+    "acceptedAnswers": [
+      "While automation accelerates routine tasks, human judgment remains indispensable"
+    ],
+    "explanation": "'While' introduces the conceded point in the subordinate clause, pivoting after the comma to the writer's core thesis."
+  },
+  {
+    "id": "ex-adv-020",
+    "levelId": "c1",
+    "lessonId": "les-c1-01",
+    "type": "multiple-choice",
+    "prompt": "Select the sentence that applies delayed inversion after 'Only when' accurately:",
+    "options": [
+      "Only when did the archive release the correspondence historians uncovered the motive.",
+      "Only when the archive released the correspondence did historians uncover the motive.",
+      "Only when the archive released the correspondence historians did uncover the motive.",
+      "Only when did the archive release the correspondence did historians uncover the motive."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "When 'Only when / Only after / Not until' introduces a subordinate clause, the subordinate clause retains normal word order ('the archive released'), and inversion occurs strictly in the main clause ('did historians uncover')."
+  },
+  {
+    "id": "ex-adv-021",
+    "levelId": "c1",
+    "lessonId": "les-c1-02",
+    "type": "multiple-choice",
+    "prompt": "Identify the sentence that is FREE of a dangling participle error:",
+    "options": [
+      "Having reviewed three decades of satellite imagery, a clear pattern of coastal erosion emerged.",
+      "Having reviewed three decades of satellite imagery, the oceanographers documented a clear pattern of coastal erosion.",
+      "Examining the statistical anomalies, the hypothesis proved untenable.",
+      "Driven by speculative capital, analysts warned that asset prices were unsustainable."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "The subject of the main clause ('the oceanographers') must be the agent who performed the participle action ('Having reviewed...'). Patterns, hypotheses, and analysts were not the ones reviewing imagery or being driven by speculative capital."
+  },
+  {
+    "id": "ex-adv-022",
+    "levelId": "c1",
+    "lessonId": "les-c1-02",
+    "type": "matching",
+    "prompt": "Match each conversational verb clause with its nominalized C1 academic equivalent:",
+    "pairs": [
+      {
+        "id": "m-c1-1",
+        "left": "Because antibiotics were prescribed too often...",
+        "right": "The overprescription of antibiotics..."
+      },
+      {
+        "id": "m-c1-2",
+        "left": "How quickly ecosystems recover from drought...",
+        "right": "Ecological resilience following prolonged drought..."
+      },
+      {
+        "id": "m-c1-3",
+        "left": "Researchers analyzed why voters participated less...",
+        "right": "An analysis of declining electoral turnout..."
+      }
+    ],
+    "explanation": "Nominalization packs clausal processes into dense noun phrases, enabling cleaner causal verbs and formal academic register."
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ex-pre-a1-001",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-01",
+    "type": "multiple-choice",
+    "prompt": "Bảng chữ cái tiếng Anh gồm bao nhiêu chữ cái và có bao nhiêu chữ cái nguyên âm?",
+    "options": [
+      "24 chữ cái (5 nguyên âm)",
+      "26 chữ cái (5 nguyên âm)",
+      "26 chữ cái (6 nguyên âm)",
+      "29 chữ cái (5 nguyên âm)"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Tiếng Anh có tất cả 26 chữ cái, gồm 5 chữ cái nguyên âm (A, E, I, O, U) và 21 phụ âm."
+  },
+  {
+    "id": "ex-pre-a1-002",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-01",
+    "type": "fill-blank",
+    "prompt": "Điền mạo từ thích hợp (a hoặc an) vào chỗ trống:",
+    "sentenceTemplate": "Please bring ___ umbrella because it is cloudy.",
+    "acceptedAnswers": ["an"],
+    "hint": "Từ 'umbrella' bắt đầu bằng âm nguyên âm /ʌ/.",
+    "explanation": "'Umbrella' bắt đầu bằng âm nguyên âm /ʌmˈbrel.ə/ nên phải dùng mạo từ 'an'."
+  },
+  {
+    "id": "ex-pre-a1-003",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-02",
+    "type": "multiple-choice",
+    "prompt": "Dạng số nhiều đúng của danh từ 'watch' (đồng hồ đeo tay) là gì?",
+    "options": ["watchs", "watches", "watchies", "watch"],
+    "correctOptionIndex": 1,
+    "explanation": "Danh từ kết thúc bằng đuôi -ch (watch) khi sang số nhiều phải thêm -es → watches."
+  },
+  {
+    "id": "ex-pre-a1-004",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-02",
+    "type": "fill-blank",
+    "prompt": "Viết dạng số nhiều của từ trong ngoặc vào chỗ trống:",
+    "sentenceTemplate": "I have three ___ (notebook) on my desk.",
+    "acceptedAnswers": ["notebooks"],
+    "explanation": "'Notebook' là danh từ đếm được thông thường, khi đi với số lượng 3 (three) ta thêm -s thành 'notebooks'."
+  },
+  {
+    "id": "ex-pre-a1-005",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-03",
+    "grammarId": "gram-001",
+    "type": "fill-blank",
+    "prompt": "Điền dạng đúng của động từ To Be (am / is / are) vào câu sau:",
+    "sentenceTemplate": "Minh and Hoa ___ close friends.",
+    "acceptedAnswers": ["are"],
+    "explanation": "'Minh and Hoa' là chủ ngữ số nhiều (2 người, tương đương đại từ 'They') nên dùng 'are'."
+  },
+  {
+    "id": "ex-pre-a1-006",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-03",
+    "type": "true-false",
+    "prompt": "Xác định câu tiếng Anh dưới đây đúng hay sai ngữ pháp:",
+    "statement": "She are a first-year student.",
+    "correctAnswer": false,
+    "explanation": "Sai ngữ pháp vì chủ ngữ ngôi thứ ba số ít 'She' phải đi với 'is' (She is a first-year student)."
+  },
+  {
+    "id": "ex-pre-a1-007",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-04",
+    "type": "multiple-choice",
+    "prompt": "Chọn từ phù hợp điền vào chỗ trống: '___ dictionary is very useful.'",
+    "options": ["This", "These", "Those", "They"],
+    "correctOptionIndex": 0,
+    "explanation": "'Dictionary' là danh từ số ít (is) nên đi với đại từ chỉ định số ít 'This' (cuốn từ điển này)."
+  },
+  {
+    "id": "ex-pre-a1-008",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-05",
+    "type": "multiple-choice",
+    "prompt": "Trật tự từ nào đúng với cấu trúc câu đơn S + V + O trong tiếng Anh?",
+    "options": [
+      "We breakfast eat every day.",
+      "We eat breakfast every day.",
+      "Eat we breakfast every day.",
+      "Breakfast eat we every day."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Câu khẳng định chuẩn bắt đầu bằng Chủ ngữ (We) + Động từ (eat) + Tân ngữ (breakfast) + Trạng ngữ thời gian (every day)."
+  },
+  {
+    "id": "ex-pre-a1-009",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-03",
+    "type": "matching",
+    "prompt": "Nối mỗi chủ ngữ ở cột bên trái với dạng động từ To Be đúng ở cột bên phải:",
+    "pairs": [
+      { "id": "m-pre-1", "left": "I", "right": "am a new student." },
+      { "id": "m-pre-2", "left": "She", "right": "is very friendly." },
+      { "id": "m-pre-3", "left": "They", "right": "are in the classroom." }
+    ],
+    "explanation": "'I' đi với 'am'; 'She' (ngôi thứ ba số ít) đi với 'is'; 'They' (số nhiều) đi với 'are'."
+  },
+  {
+    "id": "ex-pre-a1-010",
+    "levelId": "pre-a1",
+    "lessonId": "les-pre-a1-05",
+    "type": "word-ordering",
+    "prompt": "Nhấn chọn các từ theo đúng thứ tự S + V + O để tạo thành câu hoàn chỉnh:",
+    "tokens": ["dictionary", "use", "I", "an", "English", "every day."],
+    "acceptedAnswers": ["I use an English dictionary every day"],
+    "explanation": "Trật tự chuẩn: Chủ ngữ (I) + Động từ (use) + Cụm tân ngữ có tính từ đứng trước danh từ (an English dictionary) + Thời gian (every day)."
+  }
+]

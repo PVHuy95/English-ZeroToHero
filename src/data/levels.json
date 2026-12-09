@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pre-a1",
+    "code": "Pre-A1",
+    "title": "Làm quen từ con số 0",
+    "subtitle": "Dành cho người mất gốc hoàn toàn",
+    "description": "Nhận diện bảng chữ cái, cách ghép âm cơ bản, số đếm, đại từ nhân xưng và tạo câu đơn ngắn đầu tiên.",
+    "targetSkills": [
+      "Nhận biết 26 chữ cái, nguyên âm, phụ âm và số đếm cơ bản",
+      "Hiểu cấu trúc câu đơn S + V / S + be + N/Adj",
+      "Đọc và tự viết các câu giới thiệu bản thân ngắn gọn"
+    ],
+    "isMvpAvailable": true,
+    "order": 1
+  },
+  {
+    "id": "a1",
+    "code": "A1",
+    "title": "Nền tảng Sơ cấp",
+    "subtitle": "Từ vựng thông dụng & câu giao tiếp đời sống",
+    "description": "Nắm vững các thì cơ bản, danh từ đếm được/không đếm được, đọc đoạn văn ngắn về gia đình, công việc và viết đoạn 40–60 từ.",
+    "targetSkills": [
+      "Sử dụng thành thạo thì Hiện tại đơn và Hiện tại tiếp diễn",
+      "Đọc hiểu tin nhắn, bảng thông báo và đoạn văn mô tả ngắn",
+      "Viết đoạn văn ngắn giới thiệu gia đình, thói quen hằng ngày"
+    ],
+    "isMvpAvailable": true,
+    "order": 2
+  },
+  {
+    "id": "a2",
+    "code": "A2",
+    "title": "Sơ Trung cấp",
+    "subtitle": "Kết nối câu & kể lại trải nghiệm quen thuộc",
+    "description": "Mở rộng sang thì Quá khứ đơn, Tương lai, cấu trúc so sánh; đọc hiểu bài viết quen thuộc và viết email/đoạn văn có từ nối.",
+    "targetSkills": [
+      "Kể lại sự việc đã qua và trình bày kế hoạch tương lai",
+      "Đọc hiểu email công việc đơn giản, bài kể chuyện ngắn",
+      "Viết đoạn văn 80–100 từ có sử dụng liên từ (and, but, because, so)"
+    ],
+    "isMvpAvailable": true,
+    "order": 3
+  },
+  {
+    "id": "b1",
+    "code": "B1",
+    "title": "Intermediate (100% English)",
+    "subtitle": "Bridge to independent English reading & structured writing",
+    "description": "Master Present/Past Perfect, Future Continuous, Passive Voice, and write cohesive multi-paragraph texts entirely in English.",
+    "targetSkills": [
+      "Distinguish Present Perfect, Past Simple, and Past Perfect in narratives",
+      "Use Passive Voice and relative clauses for formal clarity",
+      "Read general interest articles and write structured 150-word responses"
+    ],
+    "isMvpAvailable": true,
+    "order": 4
+  },
+  {
+    "id": "b2",
+    "code": "B2",
+    "title": "Upper-Intermediate (100% English)",
+    "subtitle": "Analytical reading, complex aspect & argumentative prose",
+    "description": "Navigate Future Perfect, Past Perfect Continuous, Mixed Conditionals, and craft persuasive essays with nuanced hedging.",
+    "targetSkills": [
+      "Control complex tense-aspect combinations across past and future deadlines",
+      "Deploy Second, Third, and Mixed Conditionals for analytical reasoning",
+      "Compose well-supported argumentative essays (220–260 words)"
+    ],
+    "isMvpAvailable": true,
+    "order": 5
+  },
+  {
+    "id": "c1",
+    "code": "C1",
+    "title": "Advanced Proficiency (100% English)",
+    "subtitle": "Academic rhetoric, inversion, nominalization & precision",
+    "description": "Command negative inversion, cleft sentences, participle clauses, and academic register for research and executive communication.",
+    "targetSkills": [
+      "Apply subject-auxiliary inversion and cleft structures for rhetorical focus",
+      "Transform informal clauses into concise nominalized academic prose",
+      "Evaluate dense research texts and synthesize counterarguments"
+    ],
+    "isMvpAvailable": true,
+    "order": 6
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "les-b2-01",
+    "slug": "future-perfect-and-past-perfect-continuous-b2",
+    "title": "Precision Across Deadlines: Future Perfect & Past Perfect Continuous",
+    "subtitle": "Express cumulative duration and completed milestones in analytical reports",
+    "levelId": "b2",
+    "chapterId": "chap-b2-01",
+    "order": 1,
+    "durationMinutes": 25,
+    "summary": "Master upper-intermediate tense combinations (will have + V3 and had been + V-ing) to describe project forecasts and pre-event processes.",
+    "sections": [
+      {
+        "id": "sec-b2-01-1",
+        "type": "theory",
+        "title": "1. Looking Backward from Past and Future Landmarks",
+        "content": "Upper-intermediate writers control reader perspective by anchoring an event relative to another reference point rather than simply relative to 'now':",
+        "bulletPoints": [
+          "Past Perfect Continuous (had + been + V-ing): Measures how long an activity had been running prior to a past turning point, or highlights the effort that produced a past outcome.",
+          "Future Perfect Simple (will + have + V3): Projects forward to a deadline ('by 2030', 'by the time the audit begins') and views an action as already completed.",
+          "Time-clause constraint: Subordinate clauses beginning with 'by the time', 'as soon as', 'once', or 'until' take Present Simple (not 'will') when referring to the future."
+        ]
+      },
+      {
+        "id": "sec-b2-01-2",
+        "type": "example",
+        "title": "2. Analytical Examples",
+        "items": [
+          {
+            "english": "The negotiations had been stalling for months before an independent mediator proposed a compromise.",
+            "note": "Stresses sustained duration leading right up to a decisive past event."
+          },
+          {
+            "english": "By the time the new terminal opens next autumn, engineers will have upgraded every signalling corridor.",
+            "note": "Notice 'opens' (Present Simple) in the time clause paired with 'will have upgraded' (Future Perfect)."
+          }
+        ]
+      },
+      {
+        "id": "sec-b2-01-3",
+        "type": "exercise",
+        "title": "3. Level B2 Practice Tasks",
+        "exerciseIds": ["ex-adv-008", "ex-adv-009", "ex-adv-016"]
+      }
+    ]
+  },
+  {
+    "id": "les-b2-02",
+    "slug": "advanced-conditionals-and-mixed-hypotheticals-b2",
+    "title": "Counterfactual Analysis: Third & Mixed Conditionals",
+    "subtitle": "Evaluate past decisions, alternative histories, and their present repercussions",
+    "levelId": "b2",
+    "chapterId": "chap-b2-01",
+    "order": 2,
+    "durationMinutes": 28,
+    "summary": "Move beyond basic 'if'-clauses by combining Third and Mixed Conditionals with formal connectors (provided that, unless, otherwise, supposing).",
+    "sections": [
+      {
+        "id": "sec-b2-02-1",
+        "type": "theory",
+        "title": "1. Pure Counterfactuals vs. Mixed Time Frames",
+        "content": "In policy reviews, historical analysis, and argumentative essays, causes and consequences frequently span different time zones:",
+        "bulletPoints": [
+          "Third Conditional (Past Cause → Past Result): If + S + had + V3, S + would/might/could + have + V3.",
+          "Mixed Type A (Past Cause → Present Result): If + S + had + V3, S + would + V (now).",
+          "Mixed Type B (Ongoing State → Past Result): If + S + Past Simple, S + would + have + V3.",
+          "Alternative Conditional Markers: 'Provided that' / 'On condition that' (strict requirement), 'Unless' (if... not), 'Otherwise' (if that does not happen)."
+        ]
+      },
+      {
+        "id": "sec-b2-02-2",
+        "type": "example",
+        "title": "2. Contrastive Hypotheticals",
+        "items": [
+          {
+            "english": "If the municipality had invested in flood barriers a decade ago, downtown businesses would not be paying exorbitant insurance premiums today.",
+            "note": "Past unrealized action ('had invested') producing a present reality ('would not be paying... today')."
+          },
+          {
+            "english": "Renewable storage is viable provided that grid infrastructure expands at a comparable pace."
+          }
+        ]
+      },
+      {
+        "id": "sec-b2-02-3",
+        "type": "exercise",
+        "title": "3. Level B2 Practice Tasks",
+        "exerciseIds": ["ex-adv-012", "ex-adv-017"]
+      }
+    ]
+  },
+  {
+    "id": "les-b2-03",
+    "slug": "cohesion-hedging-and-counterarguments-b2",
+    "title": "Academic Hedging, Concession & Paragraph Cohesion",
+    "subtitle": "Avoid sweeping generalizations and integrate opposing viewpoints persuasively",
+    "levelId": "b2",
+    "chapterId": "chap-b2-01",
+    "order": 3,
+    "durationMinutes": 25,
+    "summary": "Replace absolute claims with cautious academic hedging (tend to, appear to, arguably) and structure concessive transitions (while, whereas, notwithstanding).",
+    "sections": [
+      {
+        "id": "sec-b2-03-1",
+        "type": "theory",
+        "title": "1. Why Strong Arguments Use Cautious Language (Hedging)",
+        "content": "Novice essayists often rely on absolute statements ('Remote work destroys team culture' or 'Technology solves every educational gap'), which are easy to refute. B2–C1 writers qualify their claims proportionately to the evidence:",
+        "bulletPoints": [
+          "Lexical Verbs & Modals: may / might / could contribute to; tends to correlate with; appears to suggest.",
+          "Adverbial & Adjectival Hedges: arguably, predominantly, relatively, a plausible explanation.",
+          "Concession-Refutation Pattern: Acknowledge a valid point on the opposing side using 'While it is undeniable that...' or 'Granted,...', then pivot cleanly to your primary claim with 'nevertheless' or 'yet'."
+        ]
+      },
+      {
+        "id": "sec-b2-03-2",
+        "type": "reading",
+        "title": "2. Model Analytical Paragraph",
+        "passage": "While critics rightly point out that automated translation tools can handle routine correspondence, assuming they render language study obsolete overlooks a deeper cognitive reality. Mastering a second language does far more than convert words between dictionaries; it trains writers to structure ambiguity, calibrate tone across cultures, and interrogate sources directly. Consequently, automation appears to complement—rather than replace—disciplined human literacy."
+      },
+      {
+        "id": "sec-b2-03-3",
+        "type": "exercise",
+        "title": "3. Level B2 Practice Tasks",
+        "exerciseIds": ["ex-adv-018", "ex-adv-019"]
+      }
+    ]
+  }
+]

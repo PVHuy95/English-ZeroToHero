@@ -1,0 +1,276 @@
+[
+  {
+    "id": "les-a1-01",
+    "slug": "thi-hien-tai-don-thoi-quen-va-su-that",
+    "title": "Thì Hiện tại đơn: Diễn tả thói quen & sự thật",
+    "subtitle": "Cách chia động từ thường với I/You/We/They và He/She/It",
+    "levelId": "a1",
+    "chapterId": "chap-a1-01",
+    "order": 1,
+    "durationMinutes": 25,
+    "summary": "Sử dụng thì Hiện tại đơn (Present Simple) để viết về công việc, lịch sinh hoạt hằng ngày và tránh lỗi quên chia động từ ngôi thứ ba số ít.",
+    "sections": [
+      {
+        "id": "sec-a1-01-1",
+        "type": "theory",
+        "title": "1. Khi nào dùng thì Hiện tại đơn?",
+        "content": "Thì Hiện tại đơn là thì xuất hiện nhiều nhất khi bạn giới thiệu bản thân, mô tả công việc hoặc lịch trình lặp đi lặp lại.",
+        "bulletPoints": [
+          "Khẳng định với I / You / We / They / Danh từ số nhiều: Chủ ngữ + Động từ nguyên mẫu (V).",
+          "Khẳng định với He / She / It / Danh từ số ít: Chủ ngữ + Động từ thêm -s hoặc -es (V-s/es).",
+          "Phủ định: Dùng do not (don't) cho nhóm 1, hoặc does not (doesn't) cho nhóm 2 + Động từ nguyên mẫu.",
+          "Trạng từ tần suất thường gặp: always (luôn luôn), usually (thường xuyên), often (hay), sometimes (thỉnh thoảng), never (không bao giờ)."
+        ]
+      },
+      {
+        "id": "sec-a1-01-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng chủ đề Công việc & Lịch trình",
+        "wordIds": ["voc-a1-001", "voc-a1-002", "voc-a1-003", "voc-a1-004"]
+      },
+      {
+        "id": "sec-a1-01-3",
+        "type": "example",
+        "title": "3. Ví dụ song ngữ",
+        "items": [
+          {
+            "english": "I work in an office, and my sister works at a hospital.",
+            "vietnamese": "Tôi làm việc ở văn phòng, còn chị gái tôi làm việc tại một bệnh viện.",
+            "note": "'I' đi với 'work'; 'my sister' (ngôi thứ ba số ít) đi với 'works'."
+          },
+          {
+            "english": "She usually checks her schedule before 8 a.m.",
+            "vietnamese": "Cô ấy thường kiểm tra lịch trình của mình trước 8 giờ sáng.",
+            "note": "Trạng từ tần suất 'usually' đứng trước động từ thường 'checks'."
+          },
+          {
+            "english": "He doesn't drink coffee late at night.",
+            "vietnamese": "Anh ấy không uống cà phê vào đêm muộn.",
+            "note": "Sau trợ động từ 'doesn't', động từ 'drink' quay về nguyên mẫu."
+          }
+        ]
+      },
+      {
+        "id": "sec-a1-01-4",
+        "type": "note",
+        "title": "Tuyệt đối không ghép am/is/are trực tiếp với động từ nguyên mẫu!",
+        "variant": "warning",
+        "content": "Người mới học rất hay viết 'I am work in Hanoi' (vì dịch từng chữ 'Tôi là làm việc...'). Câu này SAI. Khi đã có động từ chỉ hành động ('work'), chỉ viết 'I work in Hanoi' — không thêm 'am/is/are'."
+      },
+      {
+        "id": "sec-a1-01-5",
+        "type": "exercise",
+        "title": "4. Bài tập thực hành",
+        "exerciseIds": ["ex-a1-001", "ex-a1-002"]
+      }
+    ]
+  },
+  {
+    "id": "les-a1-02",
+    "slug": "gioi-tu-chi-thoi-gian-va-noi-chon-in-on-at",
+    "title": "Giới từ chỉ thời gian & nơi chốn: IN, ON, AT",
+    "subtitle": "Quy tắc tháp từ lớn đến nhỏ giúp không bao giờ nhầm lẫn in, on, at",
+    "levelId": "a1",
+    "chapterId": "chap-a1-02",
+    "order": 3,
+    "durationMinutes": 20,
+    "summary": "Phân biệt rõ cách dùng in (tháng, năm, buổi, thành phố), on (ngày, thứ, bề mặt) và at (giờ cụ thể, địa điểm xác định).",
+    "sections": [
+      {
+        "id": "sec-a1-02-1",
+        "type": "theory",
+        "title": "1. Quy tắc tháp: IN (Rộng) → ON (Vừa) → AT (Điểm cụ thể)",
+        "content": "Thay vì học vẹt hàng chục trường hợp rời rạc, bạn chỉ cần áp dụng quy tắc thu hẹp dần phạm vi cho cả thời gian lẫn không gian:",
+        "bulletPoints": [
+          "IN (Khoảng rộng / Không gian khép kín): thế kỷ, năm (in 2026), mùa (in summer), tháng (in May), buổi (in the morning); quốc gia (in Vietnam), thành phố (in Hanoi), trong phòng (in the room).",
+          "ON (Cấp độ ngày / Trên bề mặt): thứ trong tuần (on Monday), ngày cụ thể (on June 5th, on my birthday); tên đường không kèm số nhà (on Le Loi Street), trên mặt bàn/tường (on the table).",
+          "AT (Điểm thời gian / Tọa độ chính xác): giờ giấc (at 7:30 a.m.), thời điểm ngắn (at noon, at night); địa chỉ cụ thể, điểm hẹn (at the bus station, at home, at work)."
+        ]
+      },
+      {
+        "id": "sec-a1-02-2",
+        "type": "image",
+        "title": "2. Sơ đồ tháp ghi nhớ IN – ON – AT",
+        "imageUrl": "/images/lessons/prepositions-in-on-at.svg",
+        "alt": "Sơ đồ tháp 3 tầng từ rộng đến hẹp của giới từ IN, ON và AT",
+        "caption": "Phạm vi càng cụ thể và chính xác thì chuyển dần từ IN → ON → AT."
+      },
+      {
+        "id": "sec-a1-02-3",
+        "type": "vocabulary",
+        "title": "3. Từ vựng xuất hiện trong bài",
+        "wordIds": ["voc-a1-005"]
+      },
+      {
+        "id": "sec-a1-02-4",
+        "type": "example",
+        "title": "4. Ví dụ kết hợp trong cùng một câu",
+        "items": [
+          {
+            "english": "Our meeting starts at 9:00 a.m. on Tuesday in Room 302.",
+            "vietnamese": "Cuộc họp của chúng ta bắt đầu lúc 9 giờ sáng Thứ Ba tại Phòng 302."
+          },
+          {
+            "english": "I wait for my colleague at the bus station in the morning.",
+            "vietnamese": "Tôi đợi đồng nghiệp tại trạm xe buýt vào buổi sáng."
+          }
+        ]
+      },
+      {
+        "id": "sec-a1-02-5",
+        "type": "exercise",
+        "title": "5. Bài tập kiểm tra",
+        "exerciseIds": ["ex-a1-003", "ex-a1-007"]
+      }
+    ]
+  },
+  {
+    "id": "les-a1-03",
+    "slug": "dat-cau-hoi-yes-no-va-wh-hien-tai-don",
+    "title": "Đặt câu hỏi Yes/No & Wh- ở thì Hiện tại đơn",
+    "subtitle": "Cách dùng trợ động từ Do/Does và từ để hỏi What, Where, When, Why, How",
+    "levelId": "a1",
+    "chapterId": "chap-a1-01",
+    "order": 2,
+    "durationMinutes": 20,
+    "summary": "Nắm công thức đặt câu hỏi chuẩn xác với động từ thường để đọc hiểu hội thoại, phỏng vấn và viết email hỏi thông tin.",
+    "sections": [
+      {
+        "id": "sec-a1-03-1",
+        "type": "theory",
+        "title": "1. Công thức câu hỏi với động từ thường",
+        "content": "Khác với động từ 'to be' (chỉ cần đảo Am/Is/Are lên đầu), với động từ thường bạn bắt buộc phải mượn trợ động từ Do hoặc Does:",
+        "bulletPoints": [
+          "Câu hỏi Yes/No: Do + I/you/we/they + V(nguyên mẫu)? | Does + he/she/it + V(nguyên mẫu)?",
+          "Câu hỏi lấy thông tin (Wh-): Từ để hỏi (What / Where / When / Why / How) + do / does + Chủ ngữ + V(nguyên mẫu)?"
+        ]
+      },
+      {
+        "id": "sec-a1-03-2",
+        "type": "example",
+        "title": "2. Ví dụ thực tế",
+        "items": [
+          {
+            "english": "Do you read English articles every day? — Yes, I do.",
+            "vietnamese": "Bạn có đọc bài viết tiếng Anh mỗi ngày không? — Có."
+          },
+          {
+            "english": "Where does your brother work?",
+            "vietnamese": "Anh trai của bạn làm việc ở đâu?",
+            "note": "Trợ động từ 'does' đứng trước chủ ngữ 'your brother', động từ 'work' giữ nguyên mẫu."
+          }
+        ]
+      },
+      {
+        "id": "sec-a1-03-3",
+        "type": "note",
+        "title": "Mẹo kiểm tra nhanh câu hỏi",
+        "variant": "tip",
+        "content": "Đã có 'Does' ở đầu câu hỏi thì động từ chính phía sau KHÔNG bao giờ còn đuôi -s/-es nữa."
+      },
+      {
+        "id": "sec-a1-03-4",
+        "type": "exercise",
+        "title": "3. Bài tập tự kiểm tra",
+        "exerciseIds": ["ex-a1-004", "ex-a1-008"]
+      }
+    ]
+  },
+  {
+    "id": "les-a1-04",
+    "slug": "mo-ta-khong-gian-voi-there-is-there-are",
+    "title": "Mô tả nơi chốn với There is / There are",
+    "subtitle": "Cách viết đoạn văn giới thiệu căn phòng, văn phòng hoặc thành phố của bạn",
+    "levelId": "a1",
+    "chapterId": "chap-a1-02",
+    "order": 4,
+    "durationMinutes": 20,
+    "summary": "Sử dụng cấu trúc There is / There are kết hợp lượng từ (a/an, some, any, many) để mô tả sự tồn tại của sự vật trong không gian.",
+    "sections": [
+      {
+        "id": "sec-a1-04-1",
+        "type": "theory",
+        "title": "1. Phân biệt 'There is/are' và 'Have/Has'",
+        "content": "Trong tiếng Việt cả hai đều dịch là 'có', nhưng trong tiếng Anh chúng khác nhau hoàn toàn: 'Have/Has' chỉ quyền sở hữu của ai đó (I have a laptop), còn 'There is / There are' giới thiệu sự có mặt của vật ở một nơi chốn.",
+        "bulletPoints": [
+          "There is + Danh từ đếm được số ít / Danh từ không đếm được.",
+          "There are + Danh từ đếm được số nhiều (thường đi kèm some, many, two, three...).",
+          "Câu phủ định/câu hỏi thường dùng 'any' với danh từ số nhiều hoặc không đếm được (There aren't any chairs)."
+        ]
+      },
+      {
+        "id": "sec-a1-04-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng chủ đề Không gian học tập",
+        "wordIds": ["voc-a1-007", "voc-a1-008"]
+      },
+      {
+        "id": "sec-a1-04-3",
+        "type": "reading",
+        "title": "3. Đoạn văn mẫu mô tả thư viện",
+        "passage": "Near my house, there is a modern public library. Inside the building, there are three large reading rooms and a small café on the first floor. On weekdays, there are not many visitors in the morning, so the space is very quiet. On every table, there is a reading lamp and a power outlet for laptops.",
+        "translation": "Gần nhà tôi có một thư viện công cộng hiện đại. Bên trong tòa nhà có ba phòng đọc lớn và một quán cà phê nhỏ ở tầng một. Vào các ngày trong tuần, không có nhiều khách vào buổi sáng nên không gian rất yên tĩnh. Trên mỗi chiếc bàn đều có một chiếc đèn đọc sách và ổ cắm điện cho máy tính xách tay."
+      },
+      {
+        "id": "sec-a1-04-4",
+        "type": "exercise",
+        "title": "4. Bài tập áp dụng",
+        "exerciseIds": ["ex-a1-005"]
+      }
+    ]
+  },
+  {
+    "id": "les-a1-05",
+    "slug": "thi-hien-tai-tiep-dien-va-so-sanh-hien-tai-don",
+    "title": "Thì Hiện tại tiếp diễn & So sánh với Hiện tại đơn",
+    "subtitle": "Phân biệt việc làm thường xuyên (every day) và việc đang diễn ra (right now)",
+    "levelId": "a1",
+    "chapterId": "chap-a1-02",
+    "order": 5,
+    "durationMinutes": 22,
+    "summary": "Hiểu cấu trúc am/is/are + V-ing và biết khi nào KHÔNG được dùng thì tiếp diễn với các động từ chỉ trạng thái, nhận thức.",
+    "sections": [
+      {
+        "id": "sec-a1-05-1",
+        "type": "theory",
+        "title": "1. Cấu trúc và cách dùng Hiện tại tiếp diễn",
+        "content": "Thì Hiện tại tiếp diễn (Present Continuous) mô tả hành động đang diễn ra ngay lúc nói hoặc xung quanh thời điểm hiện tại (trong tuần này, tháng này).",
+        "bulletPoints": [
+          "Công thức: S + am / is / are + V-ing.",
+          "Dấu hiệu thường gặp: now, right now, at the moment, currently, Look!, Listen!."
+        ]
+      },
+      {
+        "id": "sec-a1-05-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng trọng tâm",
+        "wordIds": ["voc-a1-006"]
+      },
+      {
+        "id": "sec-a1-05-3",
+        "type": "example",
+        "title": "3. Đặt cạnh nhau để thấy rõ sự khác biệt",
+        "items": [
+          {
+            "english": "Minh usually works in Hanoi, but this week he is working in Da Nang.",
+            "vietnamese": "Minh thường làm việc ở Hà Nội, nhưng tuần này anh ấy đang làm việc tại Đà Nẵng.",
+            "note": "Thói quen cố định dùng Hiện tại đơn (works); tình huống tạm thời trong tuần này dùng Hiện tại tiếp diễn (is working)."
+          }
+        ]
+      },
+      {
+        "id": "sec-a1-05-4",
+        "type": "note",
+        "title": "Các động từ trạng thái KHÔNG chia V-ing",
+        "variant": "warning",
+        "content": "Các động từ chỉ nhận thức, cảm xúc, sở hữu như know (biết), understand (hiểu), like, love, want (muốn), need (cần), have (sở hữu) thường KHÔNG dùng ở thì tiếp diễn. Hãy viết 'I understand this lesson now' (KHÔNG viết 'I am understanding')."
+      },
+      {
+        "id": "sec-a1-05-5",
+        "type": "exercise",
+        "title": "4. Bài tập phân biệt",
+        "exerciseIds": ["ex-a1-006"]
+      }
+    ]
+  }
+]

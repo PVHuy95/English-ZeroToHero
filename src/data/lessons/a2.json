@@ -1,0 +1,216 @@
+[
+  {
+    "id": "les-a2-01",
+    "slug": "thi-qua-khu-don-ke-lai-su-viec-da-qua",
+    "title": "Thì Quá khứ đơn: Kể lại trải nghiệm & sự việc đã kết thúc",
+    "subtitle": "Cách dùng was/were, động từ thêm -ed và động từ bất quy tắc thông dụng",
+    "levelId": "a2",
+    "chapterId": "chap-a2-01",
+    "order": 1,
+    "durationMinutes": 25,
+    "summary": "Làm chủ thì Quá khứ đơn (Past Simple) để đọc hiểu các bài kể chuyện, tiểu sử và tự viết đoạn văn kể về chuyến đi đã qua.",
+    "sections": [
+      {
+        "id": "sec-a2-01-1",
+        "type": "theory",
+        "title": "1. Cấu trúc cốt lõi của thì Quá khứ đơn",
+        "content": "Thì Quá khứ đơn diễn tả hành động đã xảy ra và kết thúc hoàn toàn tại một thời điểm xác định trong quá khứ (yesterday, last week, two years ago, in 2022).",
+        "bulletPoints": [
+          "Động từ To Be ở quá khứ: was (đi với I, He, She, It, danh từ số ít) và were (đi với You, We, They, danh từ số nhiều).",
+          "Động từ thường (Khẳng định): Thêm -ed (visited, worked, stayed) hoặc dùng dạng bất quy tắc cột 2 (go → went, see → saw, take → took, eat → ate).",
+          "Phủ định & Câu hỏi động từ thường: Mượn trợ động từ did / didn't + Động từ nguyên mẫu."
+        ]
+      },
+      {
+        "id": "sec-a2-01-2",
+        "type": "image",
+        "title": "2. Vị trí Quá khứ đơn trên trục thời gian",
+        "imageUrl": "/images/lessons/past-present-future-timeline.svg",
+        "alt": "Trục thời gian so sánh Quá khứ (visited), Hiện tại (study) và Tương lai (am going to travel)",
+        "caption": "Mọi sự việc có mốc thời gian đã khép lại (như yesterday, last summer) đều nằm ở nhánh PAST bên trái."
+      },
+      {
+        "id": "sec-a2-01-3",
+        "type": "vocabulary",
+        "title": "3. Từ vựng chủ đề Du lịch & Trải nghiệm",
+        "wordIds": ["voc-a2-001", "voc-a2-002"]
+      },
+      {
+        "id": "sec-a2-01-4",
+        "type": "reading",
+        "title": "4. Bài đọc ngắn: Chuyến thăm phố cổ Hội An",
+        "passage": "Last summer, my friends and I visited Hoi An, an ancient town in Central Vietnam. The weather was sunny and pleasant. In the afternoon, we walked along the small streets and took many photos of old yellow houses. In the evening, we tried local noodles by the river. It was a truly memorable experience.",
+        "translation": "Mùa hè năm ngoái, các bạn tôi và tôi đã đến thăm Hội An, một phố cổ ở miền Trung Việt Nam. Thời tiết nắng đẹp và dễ chịu. Vào buổi chiều, chúng tôi đi dạo dọc những con phố nhỏ và chụp nhiều bức ảnh về những ngôi nhà cổ màu vàng. Buổi tối, chúng tôi thưởng thức món mì địa phương bên bờ sông. Đó thực sự là một trải nghiệm đáng nhớ."
+      },
+      {
+        "id": "sec-a2-01-5",
+        "type": "exercise",
+        "title": "5. Thực hành chia Quá khứ đơn",
+        "exerciseIds": ["ex-a2-001", "ex-a2-002"]
+      }
+    ]
+  },
+  {
+    "id": "les-a2-02",
+    "slug": "lien-tu-ket-noi-cau-and-but-because-so",
+    "title": "Viết câu mạch lạc với Liên từ: and, but, because, so",
+    "subtitle": "Kỹ thuật nối các câu đơn rời rạc thành đoạn văn tự nhiên, đúng dấu câu",
+    "levelId": "a2",
+    "chapterId": "chap-a2-02",
+    "order": 2,
+    "durationMinutes": 20,
+    "summary": "Biết cách ghép ý bổ sung (and), đối lập (but), nguyên nhân (because) và kết quả (so) kèm quy tắc tránh lỗi ghép thừa because + so.",
+    "sections": [
+      {
+        "id": "sec-a2-02-1",
+        "type": "theory",
+        "title": "1. Bốn liên từ nền tảng trong kỹ năng Viết",
+        "content": "Sử dụng liên từ đúng chỗ giúp người đọc hiểu ngay mối quan hệ logic giữa hai mệnh đề:",
+        "bulletPoints": [
+          "and (và): Nối hai thông tin bổ sung cùng chiều.",
+          "but (nhưng): Nối hai ý đối lập, tương phản.",
+          "because (bởi vì): Mở đầu mệnh đề chỉ NGUYÊN NHÂN (không đặt dấu phẩy trước because khi nó đứng giữa câu).",
+          "so (vì vậy, cho nên): Mở đầu mệnh đề chỉ KẾT QUẢ (thường có dấu phẩy đứng trước so)."
+        ]
+      },
+      {
+        "id": "sec-a2-02-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng trong bài",
+        "wordIds": ["voc-a2-005", "voc-a2-006"]
+      },
+      {
+        "id": "sec-a2-02-3",
+        "type": "note",
+        "title": "Lỗi kinh điển của người Việt: Dùng cả 'Because... so...'",
+        "variant": "warning",
+        "content": "Trong tiếng Việt ta nói 'Vì trời mưa nên tôi ở nhà'. Nhưng trong tiếng Anh, MỘT câu chỉ được phép dùng HOẶC 'because', HOẶC 'so', tuyệt đối không dùng cả hai cùng lúc! Đúng: 'Because it rained, I stayed home.' hoặc 'It rained, so I stayed home.'"
+      },
+      {
+        "id": "sec-a2-02-4",
+        "type": "example",
+        "title": "3. Ví dụ chuẩn dấu câu",
+        "items": [
+          {
+            "english": "The main road was crowded, so we took another route.",
+            "vietnamese": "Đường chính rất đông đúc, vì vậy chúng tôi đã đi tuyến đường khác."
+          },
+          {
+            "english": "She practices every day because she wants to improve her writing.",
+            "vietnamese": "Cô ấy luyện tập mỗi ngày bởi vì cô ấy muốn cải thiện kỹ năng viết."
+          }
+        ]
+      },
+      {
+        "id": "sec-a2-02-5",
+        "type": "exercise",
+        "title": "4. Bài tập chọn từ nối",
+        "exerciseIds": ["ex-a2-003"]
+      }
+    ]
+  },
+  {
+    "id": "les-a2-03",
+    "slug": "ke-hoach-tuong-lai-be-going-to-va-will",
+    "title": "Diễn đạt Tương lai: Phân biệt be going to và will",
+    "subtitle": "Viết email thông báo kế hoạch, dự định cá nhân và lời hứa",
+    "levelId": "a2",
+    "chapterId": "chap-a2-02",
+    "order": 3,
+    "durationMinutes": 20,
+    "summary": "Hiểu rõ khi nào dùng 'am/is/are going to + V' (dự định có sẵn, dự đoán có căn cứ) và khi nào dùng 'will + V' (quyết định tức thì, lời hứa).",
+    "sections": [
+      {
+        "id": "sec-a2-03-1",
+        "type": "theory",
+        "title": "1. Khi nào dùng be going to, khi nào dùng will?",
+        "content": "Cả hai cấu trúc đều nói về tương lai, nhưng khác nhau ở thời điểm ra quyết định:",
+        "bulletPoints": [
+          "S + am/is/are + going to + V: Dự định, kế hoạch ĐÃ quyết định từ trước khi nói; hoặc dự đoán có dấu hiệu rõ ràng trước mắt (Look at those dark clouds! It is going to rain).",
+          "S + will + V (phủ định: won't + V): Quyết định nảy ra ngay lúc đang nói, lời hứa, đề nghị giúp đỡ, hoặc dự đoán chủ quan (I think, I believe, probably)."
+        ]
+      },
+      {
+        "id": "sec-a2-03-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng chủ đề Kế hoạch",
+        "wordIds": ["voc-a2-003"]
+      },
+      {
+        "id": "sec-a2-03-3",
+        "type": "example",
+        "title": "3. Đối chiếu ngữ cảnh thực tế",
+        "items": [
+          {
+            "english": "I saved enough money. I am going to buy a new laptop this weekend.",
+            "vietnamese": "Tôi đã tiết kiệm đủ tiền. Tôi dự định mua một chiếc laptop mới vào cuối tuần này.",
+            "note": "Kế hoạch đã được chuẩn bị từ trước → dùng 'am going to buy'."
+          },
+          {
+            "english": "Your bag looks heavy. I will carry it for you.",
+            "vietnamese": "Túi của bạn trông nặng quá. Để tôi xách giúp bạn nhé.",
+            "note": "Lời đề nghị giúp đỡ bột phát ngay lúc nói → dùng 'will carry'."
+          }
+        ]
+      },
+      {
+        "id": "sec-a2-03-4",
+        "type": "exercise",
+        "title": "4. Bài tập kiểm tra",
+        "exerciseIds": ["ex-a2-004"]
+      }
+    ]
+  },
+  {
+    "id": "les-a2-04",
+    "slug": "cau-truc-so-sanh-hon-va-so-sanh-nhat",
+    "title": "Cấu trúc So sánh hơn & So sánh nhất trong Đọc – Viết",
+    "subtitle": "Quy tắc chia tính từ ngắn, tính từ dài và các từ bất quy tắc good/bad/far",
+    "levelId": "a2",
+    "chapterId": "chap-a2-02",
+    "order": 4,
+    "durationMinutes": 22,
+    "summary": "Áp dụng chuẩn xác cấu trúc so sánh (fast → faster, convenient → more convenient, good → better → the best) khi viết đoạn văn đánh giá, nhận xét.",
+    "sections": [
+      {
+        "id": "sec-a2-04-1",
+        "type": "theory",
+        "title": "1. Phân loại tính từ ngắn và tính từ dài",
+        "content": "Trong phép so sánh tiếng Anh, cách biến đổi phụ thuộc vào số âm tiết của tính từ:",
+        "bulletPoints": [
+          "Tính từ ngắn (1 âm tiết, hoặc 2 âm tiết tận cùng bằng -y như happy, easy): So sánh hơn thêm -er + than (faster than, easier than); So sánh nhất dùng the + adj-est (the fastest, the easiest).",
+          "Tính từ dài (từ 2 âm tiết trở lên như modern, convenient, expensive): So sánh hơn dùng more + adj + than; So sánh nhất dùng the most + adj.",
+          "3 trường hợp bất quy tắc bắt buộc thuộc lòng: good → better → the best | bad → worse → the worst | far → farther/further → the farthest/furthest."
+        ]
+      },
+      {
+        "id": "sec-a2-04-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng trọng tâm",
+        "wordIds": ["voc-a2-004"]
+      },
+      {
+        "id": "sec-a2-04-3",
+        "type": "example",
+        "title": "3. Ví dụ trong bài viết so sánh",
+        "items": [
+          {
+            "english": "Public transport is cheaper and more convenient than driving a car in big cities.",
+            "vietnamese": "Giao thông công cộng rẻ hơn và tiện lợi hơn lái ô tô ở các thành phố lớn.",
+            "note": "'cheap' (1 âm tiết) → 'cheaper'; 'convenient' (3 âm tiết) → 'more convenient'."
+          },
+          {
+            "english": "This is the best English book in my collection.",
+            "vietnamese": "Đây là cuốn sách tiếng Anh hay nhất trong bộ sưu tập của tôi."
+          }
+        ]
+      },
+      {
+        "id": "sec-a2-04-4",
+        "type": "exercise",
+        "title": "4. Bài tập vận dụng",
+        "exerciseIds": ["ex-a2-005"]
+      }
+    ]
+  }
+]

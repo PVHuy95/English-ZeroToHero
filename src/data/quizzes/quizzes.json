@@ -1,0 +1,102 @@
+[
+  {
+    "id": "quiz-pre-a1",
+    "title": "Kiểm tra Cấp độ Pre-A1: Nền tảng Chữ cái, Mạo từ & Câu đơn",
+    "description": "Đánh giá kiến thức mở đầu: nguyên âm/phụ âm, danh từ số nhiều, động từ To Be và trật tự câu S + V + O.",
+    "levelId": "pre-a1",
+    "durationMinutes": 10,
+    "passingScorePercent": 70,
+    "exerciseIds": [
+      "ex-pre-a1-001",
+      "ex-pre-a1-002",
+      "ex-pre-a1-003",
+      "ex-pre-a1-005",
+      "ex-pre-a1-009",
+      "ex-pre-a1-010"
+    ]
+  },
+  {
+    "id": "quiz-a1",
+    "title": "Kiểm tra Cấp độ A1: Hiện tại đơn, Tiếp diễn & Giới từ IN/ON/AT",
+    "description": "Kiểm tra khả năng chia thì Hiện tại đơn, Hiện tại tiếp diễn, đặt câu hỏi Do/Does và sử dụng giới từ.",
+    "levelId": "a1",
+    "durationMinutes": 12,
+    "passingScorePercent": 70,
+    "exerciseIds": [
+      "ex-a1-001",
+      "ex-a1-002",
+      "ex-a1-003",
+      "ex-a1-005",
+      "ex-a1-006",
+      "ex-a1-007",
+      "ex-a1-008"
+    ]
+  },
+  {
+    "id": "quiz-a2",
+    "title": "Kiểm tra Cấp độ A2: Quá khứ đơn, Quá khứ tiếp diễn, Tương lai & Liên từ",
+    "description": "Tổng hợp các thì quá khứ, dự định tương lai, cấu trúc so sánh và cách nối câu mạch lạc.",
+    "levelId": "a2",
+    "durationMinutes": 12,
+    "passingScorePercent": 70,
+    "exerciseIds": [
+      "ex-a2-001",
+      "ex-a2-002",
+      "ex-a2-003",
+      "ex-a2-004",
+      "ex-a2-005",
+      "ex-adv-001",
+      "ex-adv-002"
+    ]
+  },
+  {
+    "id": "quiz-b1-immersion",
+    "title": "B1 Proficiency Assessment: Perfect Aspects, Future Continuous & Passive Voice",
+    "description": "100% English assessment covering Present Perfect, Past Perfect, Future Continuous, Passive Voice, and Relative Clauses.",
+    "levelId": "b1",
+    "durationMinutes": 15,
+    "passingScorePercent": 75,
+    "exerciseIds": [
+      "ex-adv-003",
+      "ex-adv-004",
+      "ex-adv-005",
+      "ex-adv-006",
+      "ex-adv-007",
+      "ex-adv-011",
+      "ex-adv-014",
+      "ex-adv-015"
+    ]
+  },
+  {
+    "id": "quiz-b2-immersion",
+    "title": "B2 Upper-Intermediate Assessment: Deadlines, Conditionals & Hedging",
+    "description": "100% English assessment testing Future Perfect, Past Perfect Continuous, Mixed Conditionals, and Academic Hedging.",
+    "levelId": "b2",
+    "durationMinutes": 15,
+    "passingScorePercent": 75,
+    "exerciseIds": [
+      "ex-adv-008",
+      "ex-adv-009",
+      "ex-adv-012",
+      "ex-adv-016",
+      "ex-adv-017",
+      "ex-adv-018",
+      "ex-adv-019"
+    ]
+  },
+  {
+    "id": "quiz-c1-immersion",
+    "title": "C1 Advanced Rhetoric Assessment: Inversion, Participle Clauses & Nominalization",
+    "description": "100% English mastery test on Negative/Delayed Inversion, Future Perfect Continuous, Dangling Modifiers, and Nominalization.",
+    "levelId": "c1",
+    "durationMinutes": 15,
+    "passingScorePercent": 80,
+    "exerciseIds": [
+      "ex-adv-010",
+      "ex-adv-013",
+      "ex-adv-020",
+      "ex-adv-021",
+      "ex-adv-022"
+    ]
+  }
+]

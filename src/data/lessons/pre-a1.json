@@ -1,0 +1,312 @@
+[
+  {
+    "id": "les-pre-a1-01",
+    "slug": "bang-chu-cai-va-nguyen-am-phu-am",
+    "title": "Bảng chữ cái tiếng Anh & Nguyên âm – Phụ âm",
+    "subtitle": "Nền tảng đầu tiên để đọc đúng mặt chữ và dùng mạo từ a/an",
+    "levelId": "pre-a1",
+    "chapterId": "chap-pre-a1-01",
+    "order": 1,
+    "durationMinutes": 15,
+    "summary": "Làm quen 26 chữ cái tiếng Anh, phân biệt 5 chữ cái nguyên âm (u, e, o, a, i) với 21 phụ âm để dùng đúng a/an và quy tắc viết hoa.",
+    "sections": [
+      {
+        "id": "sec-pre-01-1",
+        "type": "theory",
+        "title": "1. Tổng quan 26 chữ cái tiếng Anh",
+        "content": "Bảng chữ cái tiếng Anh (The English Alphabet) gồm 26 chữ cái Latinh, chia thành chữ viết hoa (A, B, C...) và chữ viết thường (a, b, c...). Tiếng Anh không có dấu thanh như tiếng Việt và không có các chữ cái đặc thù như ă, â, đ, ê, ô, ơ, ư.",
+        "bulletPoints": [
+          "5 chữ cái nguyên âm (Vowels): A, E, I, O, U (Mẹo nhớ nhanh: Uể Oải).",
+          "21 chữ cái phụ âm (Consonants): B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z.",
+          "Quy tắc viết hoa bắt buộc: Chữ cái đầu câu, tên riêng (Minh, Hanoi, Vietnam) và đại từ nhân xưng 'I' (tôi) dù đứng ở đâu trong câu."
+        ]
+      },
+      {
+        "id": "sec-pre-01-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng trọng tâm trong bài",
+        "wordIds": ["voc-pre-001", "voc-pre-002"]
+      },
+      {
+        "id": "sec-pre-01-3",
+        "type": "example",
+        "title": "3. Ví dụ cách dùng mạo từ a / an và viết hoa",
+        "items": [
+          {
+            "english": "an apple / an umbrella / an orange",
+            "vietnamese": "một quả táo / một chiếc ô / một quả cam",
+            "note": "Dùng 'an' trước danh từ đếm được số ít bắt đầu bằng âm nguyên âm."
+          },
+          {
+            "english": "a book / a student / a notebook",
+            "vietnamese": "một quyển sách / một học sinh / một quyển vở",
+            "note": "Dùng 'a' trước danh từ đếm được số ít bắt đầu bằng âm phụ âm."
+          },
+          {
+            "english": "My friend and I live in Vietnam.",
+            "vietnamese": "Bạn tôi và tôi sống ở Việt Nam.",
+            "note": "Đại từ 'I' đứng giữa câu vẫn luôn viết hoa."
+          }
+        ]
+      },
+      {
+        "id": "sec-pre-01-4",
+        "type": "note",
+        "title": "Mẹo phân biệt a / an chuẩn xác",
+        "variant": "tip",
+        "content": "Việc chọn 'a' hay 'an' dựa vào ÂM phát âm đầu tiên chứ không chỉ nhìn mặt chữ. Ví dụ: 'an hour' (một giờ) dùng 'an' vì chữ 'h' bị câm, âm đầu tiên là nguyên âm /aʊ/. Ngược lại, 'a university' dùng 'a' vì chữ 'u' phát âm là /juː/ (âm phụ âm /j/)."
+      },
+      {
+        "id": "sec-pre-01-5",
+        "type": "exercise",
+        "title": "4. Kiểm tra nhanh kiến thức",
+        "exerciseIds": ["ex-pre-a1-001", "ex-pre-a1-002"]
+      }
+    ]
+  },
+  {
+    "id": "les-pre-a1-02",
+    "slug": "so-dem-va-danh-tu-so-it-so-nhieu",
+    "title": "Số đếm cơ bản & Danh từ số ít – số nhiều",
+    "subtitle": "Cách đếm số lượng và quy tắc thêm -s/-es sau danh từ",
+    "levelId": "pre-a1",
+    "chapterId": "chap-pre-a1-01",
+    "order": 2,
+    "durationMinutes": 15,
+    "summary": "Nắm vững cách viết số lượng bằng chữ và quy tắc biến đổi danh từ đếm được từ số ít (1 vật) sang số nhiều (từ 2 vật trở lên).",
+    "sections": [
+      {
+        "id": "sec-pre-02-1",
+        "type": "theory",
+        "title": "1. Sự khác biệt giữa danh từ tiếng Anh và tiếng Việt",
+        "content": "Trong tiếng Việt, chữ 'quyển vở' giữ nguyên dù bạn nói 'một quyển vở' hay 'năm quyển vở'. Trong tiếng Anh, khi số lượng từ 2 trở lên, danh từ đếm được bắt buộc phải chuyển sang dạng số nhiều.",
+        "bulletPoints": [
+          "Quy tắc phổ biến nhất: Thêm -s vào cuối danh từ (one book → two books, one notebook → three notebooks).",
+          "Danh từ tận cùng bằng -s, -ss, -sh, -ch, -x, -z: Thêm -es (one box → two boxes, one watch → two watches).",
+          "Danh từ tận cùng bằng phụ âm + y: Đổi y thành i rồi thêm -es (one dictionary → two dictionaries)."
+        ]
+      },
+      {
+        "id": "sec-pre-02-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng thực hành số ít – số nhiều",
+        "wordIds": ["voc-pre-003", "voc-pre-004", "voc-pre-007"]
+      },
+      {
+        "id": "sec-pre-02-3",
+        "type": "example",
+        "title": "3. Ví dụ trong câu hoàn chỉnh",
+        "items": [
+          {
+            "english": "I have one dictionary and four notebooks.",
+            "vietnamese": "Tôi có một cuốn từ điển và bốn quyển vở.",
+            "note": "'one' đi với danh từ số ít (dictionary); 'four' đi với danh từ số nhiều (notebooks)."
+          },
+          {
+            "english": "There are two buses at the gate.",
+            "vietnamese": "Có hai chiếc xe buýt ở cổng.",
+            "note": "'bus' kết thúc bằng -s nên thêm -es thành 'buses'."
+          }
+        ]
+      },
+      {
+        "id": "sec-pre-02-4",
+        "type": "note",
+        "title": "Lỗi người Việt rất hay quên khi viết",
+        "variant": "warning",
+        "content": "Không bao giờ dùng mạo từ 'a' hoặc 'an' trước danh từ số nhiều. Viết 'a books' là sai ngữ pháp; chỉ viết 'a book' (một quyển) hoặc 'books / two books' (những quyển / hai quyển)."
+      },
+      {
+        "id": "sec-pre-02-5",
+        "type": "exercise",
+        "title": "4. Bài tập vận dụng",
+        "exerciseIds": ["ex-pre-a1-003", "ex-pre-a1-004"]
+      }
+    ]
+  },
+  {
+    "id": "les-pre-a1-03",
+    "slug": "dai-tu-nhan-xung-va-dong-tu-to-be",
+    "title": "Đại từ nhân xưng & Động từ To Be (am / is / are)",
+    "subtitle": "Ghép câu hoàn chỉnh đầu tiên: Tôi là..., Cô ấy là..., Họ ở...",
+    "levelId": "pre-a1",
+    "chapterId": "chap-pre-a1-02",
+    "order": 3,
+    "durationMinutes": 20,
+    "summary": "Nắm vững 7 đại từ làm chủ ngữ (I, You, We, They, He, She, It) và cách chia động từ to be trong câu khẳng định, phủ định và nghi vấn.",
+    "sections": [
+      {
+        "id": "sec-pre-03-1",
+        "type": "theory",
+        "title": "1. Bảy đại từ chủ ngữ và 3 dạng của To Be",
+        "content": "Động từ 'to be' kết nối chủ ngữ với danh từ (nghề nghiệp, vai trò), tính từ (đặc điểm, cảm xúc) hoặc cụm giới từ (nơi chốn). Ở hiện tại, 'to be' có 3 dạng:",
+        "bulletPoints": [
+          "I (Tôi) + am → Phủ định: I am not (I'm not).",
+          "He (Anh ấy) / She (Cô ấy) / It (Nó) / Danh từ số ít + is → Phủ định: is not (isn't).",
+          "You (Bạn/Các bạn) / We (Chúng tôi) / They (Họ/Chúng) / Danh từ số nhiều + are → Phủ định: are not (aren't).",
+          "Câu hỏi Yes/No: Đảo Am / Is / Are lên trước chủ ngữ (Ví dụ: Are you ready?)."
+        ]
+      },
+      {
+        "id": "sec-pre-03-2",
+        "type": "vocabulary",
+        "title": "2. Từ vựng mở rộng để ghép câu với To Be",
+        "wordIds": ["voc-pre-005", "voc-pre-006"]
+      },
+      {
+        "id": "sec-pre-03-3",
+        "type": "example",
+        "title": "3. Ví dụ câu khẳng định, phủ định và câu hỏi",
+        "items": [
+          {
+            "english": "I am a new student. I am not a teacher.",
+            "vietnamese": "Tôi là học sinh mới. Tôi không phải là giáo viên."
+          },
+          {
+            "english": "She is very friendly, and her friends are friendly too.",
+            "vietnamese": "Cô ấy rất thân thiện, và các bạn của cô ấy cũng thân thiện.",
+            "note": "'She' số ít dùng 'is'; 'her friends' số nhiều dùng 'are'."
+          },
+          {
+            "english": "Is he from Da Nang? — Yes, he is.",
+            "vietnamese": "Anh ấy đến từ Đà Nẵng phải không? — Đúng vậy."
+          }
+        ]
+      },
+      {
+        "id": "sec-pre-03-4",
+        "type": "reading",
+        "title": "4. Đọc đoạn văn ngắn ứng dụng",
+        "passage": "Hello! My name is Mai. I am twenty years old, and I am from Hue. Currently, I am a university student in Da Nang. My roommates are Linh and Trang. They are nineteen years old. They are very kind and friendly. Our room is small, but it is clean and bright.",
+        "translation": "Xin chào! Tên tôi là Mai. Tôi 20 tuổi và tôi đến từ Huế. Hiện tại, tôi là sinh viên đại học ở Đà Nẵng. Bạn cùng phòng của tôi là Linh và Trang. Họ 19 tuổi. Họ rất tốt bụng và thân thiện. Phòng của chúng tôi nhỏ, nhưng nó sạch sẽ và sáng sủa."
+      },
+      {
+        "id": "sec-pre-03-5",
+        "type": "exercise",
+        "title": "5. Thực hành chia To Be",
+        "exerciseIds": ["ex-pre-a1-005", "ex-pre-a1-006", "ex-pre-a1-009"]
+      }
+    ]
+  },
+  {
+    "id": "les-pre-a1-04",
+    "slug": "dai-tu-chi-dinh-va-tinh-tu-so-huu",
+    "title": "Chỉ định This / That / These / Those & Tính từ sở hữu",
+    "subtitle": "Cách chỉ đồ vật ở gần – ở xa và nói 'của tôi, của bạn, của cô ấy'",
+    "levelId": "pre-a1",
+    "chapterId": "chap-pre-a1-02",
+    "order": 4,
+    "durationMinutes": 18,
+    "summary": "Phân biệt rõ 4 từ chỉ định theo khoảng cách & số lượng, đồng thời nắm vững 7 tính từ sở hữu (my, your, our, their, his, her, its).",
+    "sections": [
+      {
+        "id": "sec-pre-04-1",
+        "type": "theory",
+        "title": "1. Bảng phân biệt This / That / These / Those",
+        "content": "Khi muốn chỉ vào người hoặc vật, tiếng Anh kết hợp 2 yếu tố: Khoảng cách (Gần hay Xa người nói) và Số lượng (Số ít hay Số nhiều):",
+        "bulletPoints": [
+          "This (này - gần, số ít): This book is new. (Quyển sách này mới.)",
+          "That (kia/đó - xa, số ít): That house is big. (Ngôi nhà kia lớn.)",
+          "These (những cái này - gần, số nhiều): These notebooks are mine.",
+          "Those (những cái kia - xa, số nhiều): Those trees are tall."
+        ]
+      },
+      {
+        "id": "sec-pre-04-2",
+        "type": "theory",
+        "title": "2. Tính từ sở hữu (Possessive Adjectives)",
+        "content": "Tính từ sở hữu luôn đứng TRƯỚC một danh từ để cho biết danh từ đó thuộc về ai:",
+        "bulletPoints": [
+          "I → my (của tôi) | You → your (của bạn) | We → our (của chúng tôi) | They → their (của họ)",
+          "He → his (của anh ấy) | She → her (của cô ấy) | It → its (của nó)"
+        ]
+      },
+      {
+        "id": "sec-pre-04-3",
+        "type": "note",
+        "title": "Cẩn thận nhầm 'its' và 'it's'",
+        "variant": "warning",
+        "content": "'its' (không có dấu nháy đơn) là tính từ sở hữu nghĩa là 'của nó' (Ví dụ: The cat eats its food). Còn 'it's' (có dấu nháy đơn) là viết tắt của 'it is' (Nó là...)."
+      },
+      {
+        "id": "sec-pre-04-4",
+        "type": "example",
+        "title": "3. Ví dụ kết hợp",
+        "items": [
+          {
+            "english": "This is my dictionary, and those are her notebooks.",
+            "vietnamese": "Đây là cuốn từ điển của tôi, còn kia là những quyển vở của cô ấy."
+          }
+        ]
+      },
+      {
+        "id": "sec-pre-04-5",
+        "type": "exercise",
+        "title": "4. Bài tập kiểm tra",
+        "exerciseIds": ["ex-pre-a1-007"]
+      }
+    ]
+  },
+  {
+    "id": "les-pre-a1-05",
+    "slug": "cau-truc-cau-don-dau-tien-svo",
+    "title": "Cấu trúc câu đơn đầu tiên (S + V + O)",
+    "subtitle": "Hiểu khung xương của mọi câu tiếng Anh để tự đọc và tự viết câu chuẩn",
+    "levelId": "pre-a1",
+    "chapterId": "chap-pre-a1-02",
+    "order": 5,
+    "durationMinutes": 20,
+    "summary": "Nhận diện Chủ ngữ (Subject), Động từ (Verb), Tân ngữ (Object) và vị trí trạng ngữ chỉ thời gian/nơi chốn trong câu đơn.",
+    "sections": [
+      {
+        "id": "sec-pre-05-1",
+        "type": "theory",
+        "title": "1. Khung xương S + V + O trong tiếng Anh",
+        "content": "Một câu tiếng Anh hoàn chỉnh luôn cần ít nhất một Chủ ngữ (Subject) và một Động từ được chia thì (Verb). Khi hành động tác động lên một đối tượng, đối tượng đó đứng ngay sau động từ làm Tân ngữ (Object).",
+        "bulletPoints": [
+          "Subject (S): Người hoặc vật thực hiện hành động (I, We, Nam, My mother...).",
+          "Verb (V): Động từ chỉ hành động (read, eat, study, like...).",
+          "Object (O): Người hoặc vật nhận tác động (books, breakfast, English...).",
+          "Cụm chỉ nơi chốn và thời gian thường đặt ở cuối câu (Nơi chốn trước, Thời gian sau)."
+        ]
+      },
+      {
+        "id": "sec-pre-05-2",
+        "type": "image",
+        "title": "2. Sơ đồ trực quan trật tự câu S + V + O",
+        "imageUrl": "/images/lessons/sentence-structure.svg",
+        "alt": "Sơ đồ 3 khối Chủ ngữ (Subject) + Động từ (Verb) + Tân ngữ (Object)",
+        "caption": "Trật tự vàng khi viết câu khẳng định: Chủ ngữ đứng đầu → Động từ ở giữa → Tân ngữ theo sau."
+      },
+      {
+        "id": "sec-pre-05-3",
+        "type": "vocabulary",
+        "title": "3. Từ vựng trong bài",
+        "wordIds": ["voc-pre-007", "voc-pre-008"]
+      },
+      {
+        "id": "sec-pre-05-4",
+        "type": "example",
+        "title": "4. Phân tích thành phần câu thực tế",
+        "items": [
+          {
+            "english": "We eat breakfast at home every morning.",
+            "vietnamese": "Chúng tôi ăn sáng ở nhà vào mỗi buổi sáng.",
+            "note": "S = We | V = eat | O = breakfast | Nơi chốn = at home | Thời gian = every morning."
+          },
+          {
+            "english": "I use an English dictionary in class.",
+            "vietnamese": "Tôi dùng một cuốn từ điển tiếng Anh ở trên lớp.",
+            "note": "Tính từ 'English' đứng TRƯỚC danh từ 'dictionary' (ngược với tiếng Việt)."
+          }
+        ]
+      },
+      {
+        "id": "sec-pre-05-5",
+        "type": "exercise",
+        "title": "5. Bài tập trật tự câu",
+        "exerciseIds": ["ex-pre-a1-008", "ex-pre-a1-010"]
+      }
+    ]
+  }
+]

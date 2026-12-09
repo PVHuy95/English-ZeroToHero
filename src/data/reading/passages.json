@@ -1,0 +1,153 @@
+[
+  {
+    "id": "read-001",
+    "slug": "lop-hoc-tieng-anh-buoi-sang-cua-minh",
+    "title": "Minh's Morning English Class",
+    "levelId": "pre-a1",
+    "topic": "education",
+    "estimatedMinutes": 4,
+    "summary": "Đoạn văn rất ngắn và rõ ràng dành cho người mới bắt đầu về lớp học buổi sáng, đồ dùng học tập và bạn bè cùng lớp của Minh.",
+    "paragraphs": [
+      "Hello! My name is Minh, and my hometown is Hai Phong. Now I am a first-year student in Hanoi.",
+      "Every morning, my English class is in a clean classroom on the second floor. On my desk, there is a dictionary and two notebooks.",
+      "My classmates are friendly. In class, we listen to our teacher and write short sentences together."
+    ],
+    "vocabularyIds": [
+      "voc-pre-014",
+      "voc-pre-005",
+      "voc-pre-012",
+      "voc-pre-009",
+      "voc-pre-013",
+      "voc-pre-007",
+      "voc-pre-003",
+      "voc-pre-006",
+      "voc-pre-010",
+      "voc-pre-011",
+      "voc-pre-015"
+    ],
+    "questionIds": ["ex-read-001-1", "ex-read-001-2", "ex-read-001-3"]
+  },
+  {
+    "id": "read-002",
+    "slug": "mot-ngay-lam-viec-cua-lan",
+    "title": "A Busy Day in Lan's Life",
+    "levelId": "a1",
+    "topic": "work",
+    "estimatedMinutes": 5,
+    "summary": "Đọc đoạn văn mô tả lịch trình buổi sáng, công việc thiết kế và thói quen tự học buổi tối của Lan tại TP.HCM.",
+    "paragraphs": [
+      "My name is Lan, and I live in a quiet neighborhood in Ho Chi Minh City with my family. Currently, I work as a graphic designer for a small company.",
+      "Every morning, my schedule starts at 6:15 a.m. I prepare a healthy breakfast for my family and drink a glass of warm water. At 7:30 a.m., I walk to the bus station near my house.",
+      "At the office, my colleagues are helpful and kind. In the evening, I usually finish work on time. Reading English stories before bed is my favorite daily habit."
+    ],
+    "vocabularyIds": [
+      "voc-a1-008",
+      "voc-a1-009",
+      "voc-a1-001",
+      "voc-a1-006",
+      "voc-a1-016",
+      "voc-a1-003",
+      "voc-a1-010",
+      "voc-a1-012",
+      "voc-a1-005",
+      "voc-a1-002",
+      "voc-a1-004",
+      "voc-a1-015"
+    ],
+    "questionIds": ["ex-read-002-1", "ex-read-002-2", "ex-read-002-3"]
+  },
+  {
+    "id": "read-003",
+    "slug": "thu-vien-cong-cong-cuoi-tuan",
+    "title": "A Quiet Place to Focus on Weekends",
+    "levelId": "a1",
+    "topic": "education",
+    "estimatedMinutes": 5,
+    "summary": "Khám phá không gian thư viện thành phố vào cuối tuần và lý do nhiều sinh viên, người đi làm chọn nơi đây để đọc sách.",
+    "paragraphs": [
+      "Many students and office workers look for a quiet place to study on weekends. Near the center of our city, there is a public library with three bright floors.",
+      "On the first floor, there are newspapers, dictionaries, and children's books. The second floor has long wooden tables and comfortable chairs for people with laptops.",
+      "Visitors do not talk loudly inside the reading rooms. If someone receives a phone message or a call, they step outside into the garden. After two hours of reading, I often walk in the park next to the library to exercise."
+    ],
+    "vocabularyIds": [
+      "voc-a1-008",
+      "voc-a1-007",
+      "voc-a1-011",
+      "voc-a1-014",
+      "voc-a1-013"
+    ],
+    "questionIds": ["ex-read-003-1", "ex-read-003-2", "ex-read-003-3"]
+  },
+  {
+    "id": "read-004",
+    "slug": "bua-toi-gia-dinh-va-loi-song-lanh-manh",
+    "title": "Simple Changes for a Healthy Family Routine",
+    "levelId": "a1",
+    "topic": "family",
+    "estimatedMinutes": 6,
+    "summary": "Gia đình anh Tuấn đã thay đổi thói quen ăn tối và vận động buổi tối như thế nào để khỏe mạnh và gắn kết hơn.",
+    "paragraphs": [
+      "Tuan lives in Da Nang with his wife and their ten-year-old son. In the past, everyone was busy with phones and television during dinner.",
+      "Now, the family follows a simple new habit. At 6:30 p.m., they turn off the television and prepare dinner together in the kitchen. They eat more vegetables, fish, and fresh fruit instead of fast food.",
+      "After dinner, they clean the table and exercise in their neighborhood for thirty minutes. Tuan says these small daily activities keep his family healthy and happy."
+    ],
+    "vocabularyIds": [
+      "voc-a1-001",
+      "voc-a1-015",
+      "voc-a1-010",
+      "voc-pre-015",
+      "voc-a1-013",
+      "voc-a1-009",
+      "voc-a1-012"
+    ],
+    "questionIds": ["ex-read-004-1", "ex-read-004-2", "ex-read-004-3"]
+  },
+  {
+    "id": "read-005",
+    "slug": "chuyen-di-tau-hoa-den-hue-va-hoi-an",
+    "title": "A Memorable Train Journey to Central Vietnam",
+    "levelId": "a2",
+    "topic": "travel",
+    "estimatedMinutes": 7,
+    "summary": "Bài kể chuyện ở thì Quá khứ đơn về chuyến đi tàu hỏa ngắm đèo Hải Vân và khám phá ẩm thực, phố cổ miền Trung.",
+    "paragraphs": [
+      "Last April, my brother and I decided to travel to Central Vietnam by train instead of flying. The journey took more time than a flight, but it was much more relaxing and convenient for sightseeing.",
+      "When the train crossed Hai Van Pass, we looked out the window and saw green mountains on one side and the blue ocean on the other. We arrived in Hue in the afternoon and tried delicious local dishes near the Perfume River.",
+      "Two days later, we took a bus to Hoi An, a famous ancient town. Although the lantern streets were quite crowded in the evening, walking by the river was a truly memorable experience. Next year, we intend to visit Quang Binh with our parents."
+    ],
+    "vocabularyIds": [
+      "voc-a2-004",
+      "voc-a2-009",
+      "voc-a2-002",
+      "voc-a2-005",
+      "voc-a2-010",
+      "voc-a2-001",
+      "voc-a2-003"
+    ],
+    "questionIds": ["ex-read-005-1", "ex-read-005-2", "ex-read-005-3"]
+  },
+  {
+    "id": "read-006",
+    "slug": "cach-viet-email-cong-viec-ro-rang",
+    "title": "How to Write Clear Work Emails in English",
+    "levelId": "a2",
+    "topic": "work",
+    "estimatedMinutes": 7,
+    "summary": "Ba nguyên tắc thực tế giúp người đi làm đọc và viết email tiếng Anh rõ ý, đúng hạn chót và tự tin hơn.",
+    "paragraphs": [
+      "In modern offices, employees often communicate with partners and clients through email. However, many learners feel nervous when they write messages in English. Following three clear rules can help you improve quickly.",
+      "First, always write a specific subject line. For example, 'Meeting Appointment on Thursday at 10 a.m.' is much clearer than just 'Hello'. Second, put your main purpose in the first two sentences so busy readers understand your request immediately.",
+      "Finally, state any important deadline or ask when the other person is available. Before clicking send, read your email aloud once to check spelling and punctuation. If you practice regularly, you will become a confident writer."
+    ],
+    "vocabularyIds": [
+      "voc-a2-011",
+      "voc-a2-006",
+      "voc-a2-007",
+      "voc-a2-008",
+      "voc-a2-014",
+      "voc-a2-013",
+      "voc-a2-012"
+    ],
+    "questionIds": ["ex-read-006-1", "ex-read-006-2", "ex-read-006-3"]
+  }
+]

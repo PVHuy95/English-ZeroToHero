@@ -1,0 +1,244 @@
+[
+  {
+    "id": "place-pre-01",
+    "levelId": "pre-a1",
+    "skillTag": "Mạo từ & Danh từ",
+    "question": "Chọn cụm từ đúng ngữ pháp để điền vào câu: 'On my desk, there is ___ and two notebooks.'",
+    "options": [
+      "a English dictionary",
+      "an English dictionary",
+      "an dictionaries",
+      "English dictionary"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "'English' bắt đầu bằng âm nguyên âm /ɪ/ và 'dictionary' là danh từ đếm được số ít nên phải dùng 'an English dictionary'."
+  },
+  {
+    "id": "place-pre-02",
+    "levelId": "pre-a1",
+    "skillTag": "Động từ To Be",
+    "question": "Chọn dạng đúng của động từ To Be: 'My parents ___ at home right now, and my sister ___ at school.'",
+    "options": ["is / are", "are / is", "am / is", "are / are"],
+    "correctOptionIndex": 1,
+    "explanation": "'My parents' (bố mẹ - số nhiều) đi với 'are'; 'my sister' (chị/em gái - số ít) đi với 'is'."
+  },
+  {
+    "id": "place-pre-03",
+    "levelId": "pre-a1",
+    "skillTag": "Trật tự câu đơn",
+    "question": "Câu nào dưới đây có trật tự từ đúng chuẩn tiếng Anh?",
+    "options": [
+      "They live in a city peaceful.",
+      "Live they in a peaceful city.",
+      "They live in a peaceful city.",
+      "They in a peaceful city live."
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Cấu trúc chuẩn: Chủ ngữ (They) + Động từ (live) + Cụm giới từ có tính từ đứng trước danh từ (in a peaceful city)."
+  },
+  {
+    "id": "place-a1-01",
+    "levelId": "a1",
+    "skillTag": "Hiện tại đơn & Câu hỏi",
+    "question": "Chọn câu hỏi đúng ngữ pháp ở thì Hiện tại đơn:",
+    "options": [
+      "What time does your schedule starts?",
+      "What time do your schedule start?",
+      "What time does your schedule start?",
+      "What time is your schedule start?"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "'your schedule' là ngôi thứ ba số ít nên mượn trợ động từ 'does', và động từ chính 'start' phải giữ nguyên mẫu."
+  },
+  {
+    "id": "place-a1-02",
+    "levelId": "a1",
+    "skillTag": "Giới từ IN / ON / AT",
+    "question": "Điền giới từ phù hợp: 'We have a team meeting ___ 9:30 a.m. ___ Thursday.'",
+    "options": ["in / on", "at / on", "on / in", "at / in"],
+    "correctOptionIndex": 1,
+    "explanation": "Giờ chính xác ('9:30 a.m.') đi với 'at'; ngày/thứ trong tuần ('Thursday') đi với 'on'."
+  },
+  {
+    "id": "place-a1-03",
+    "levelId": "a1",
+    "skillTag": "Hiện tại đơn vs. Tiếp diễn",
+    "question": "Chọn đáp án đúng: 'Nam usually ___ to work by bus, but today he ___ his motorbike.'",
+    "options": [
+      "goes / rides",
+      "is going / rides",
+      "goes / is riding",
+      "go / is riding"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Thói quen hằng ngày ('usually') dùng Hiện tại đơn ('goes'); hành động khác thường diễn ra hôm nay ('today') dùng Hiện tại tiếp diễn ('is riding')."
+  },
+  {
+    "id": "place-a2-01",
+    "levelId": "a2",
+    "skillTag": "Quá khứ đơn & Quá khứ tiếp diễn",
+    "question": "Hoàn thành câu kể chuyện: 'While I ___ through the ancient town yesterday, I ___ an old classmate.'",
+    "options": [
+      "walked / was meeting",
+      "was walking / met",
+      "were walking / met",
+      "was walking / meet"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Hành động đang diễn ra làm nền ('was walking') dùng Quá khứ tiếp diễn; hành động bất ngờ cắt ngang ('met') dùng Quá khứ đơn."
+  },
+  {
+    "id": "place-a2-02",
+    "levelId": "a2",
+    "skillTag": "Liên từ & So sánh",
+    "question": "Chọn câu viết đúng ngữ pháp và tự nhiên nhất:",
+    "options": [
+      "Because the train was more convenienter, so we bought tickets.",
+      "The train was more convenient than driving, so we bought tickets.",
+      "Although the train was convenient, so we bought tickets.",
+      "The train was convenienter than driving, because we bought tickets."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Tính từ dài 'convenient' so sánh hơn dùng 'more convenient than', và chỉ dùng một liên từ 'so' để nối mệnh đề kết quả (không ghép thừa Because... so)."
+  },
+  {
+    "id": "place-a2-03",
+    "levelId": "a2",
+    "skillTag": "Kế hoạch tương lai",
+    "question": "Chọn câu phù hợp: 'Look at those heavy dark clouds! It ___ very soon.'",
+    "options": [
+      "is going to rain",
+      "rains",
+      "rained",
+      "going to rain"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "Dự đoán tương lai dựa trên dấu hiệu rõ ràng ngay trước mắt ('heavy dark clouds') dùng 'is going to + V'."
+  },
+  {
+    "id": "place-b1-01",
+    "levelId": "b1",
+    "skillTag": "Present Perfect vs. Past Simple",
+    "question": "Choose the grammatically accurate sentence:",
+    "options": [
+      "She has worked at the institute for three years before moving to Berlin in 2022.",
+      "She worked at the institute from 2019 to 2022, and she has led her current team since then.",
+      "She has led her current team since three years ago.",
+      "She is leading her current team since 2022."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "A closed past period ('from 2019 to 2022') takes Past Simple ('worked'), while an unfinished state continuing up to now ('since then') takes Present Perfect ('has led')."
+  },
+  {
+    "id": "place-b1-02",
+    "levelId": "b1",
+    "skillTag": "Past Perfect & Passive Voice",
+    "question": "Complete the report: 'When the inspectors arrived, half of the damaged cables ___.'",
+    "options": [
+      "have already replaced",
+      "had already replaced",
+      "had already been replaced",
+      "were already replacing"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "The cables received the action (Passive) AND the replacement happened prior to the inspectors' past arrival (Past Perfect) → 'had already been replaced'."
+  },
+  {
+    "id": "place-b1-03",
+    "levelId": "b1",
+    "skillTag": "Reading Inference & Relative Clauses",
+    "question": "Which sentence uses a non-defining relative clause and punctuation accurately?",
+    "options": [
+      "The final proposal, that we submitted on Friday, was approved.",
+      "The final proposal, which we submitted on Friday, was approved.",
+      "The final proposal which, we submitted on Friday was approved.",
+      "The final proposal, who we submitted on Friday, was approved."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Non-defining relative clauses (enclosed in commas) refer to things using 'which' — never 'that'."
+  },
+  {
+    "id": "place-b2-01",
+    "levelId": "b2",
+    "skillTag": "Future Perfect & Time Clauses",
+    "question": "Select the most accurate forecast:",
+    "options": [
+      "By the time the summit will conclude on Friday, delegates will have drafted the charter.",
+      "By the time the summit concludes on Friday, delegates will have drafted the charter.",
+      "By the time the summit concludes on Friday, delegates will draft the charter already.",
+      "By the time the summit concluded on Friday, delegates will have drafted the charter."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Time clauses introduced by 'By the time' take Present Simple ('concludes') for future reference, paired with Future Perfect ('will have drafted') for an action completed prior to that cutoff."
+  },
+  {
+    "id": "place-b2-02",
+    "levelId": "b2",
+    "skillTag": "Mixed Conditionals",
+    "question": "Choose the sentence that accurately expresses an unrealized PAST decision causing a PRESENT consequence:",
+    "options": [
+      "If the firm invested in automation earlier, its operating costs would have been lower today.",
+      "If the firm had invested in automation earlier, its operating costs would be significantly lower today.",
+      "If the firm would have invested in automation earlier, its operating costs were lower today.",
+      "Unless the firm had invested in automation earlier, its operating costs will be lower today."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Mixed Conditional (Past condition → Present result): 'If + Past Perfect (had invested)' + 'would + base verb (would be... today)'."
+  },
+  {
+    "id": "place-b2-03",
+    "levelId": "b2",
+    "skillTag": "Academic Register & Cohesion",
+    "question": "Complete the analytical transition: '___ the initial deployment costs remain substantial, long-term maintenance savings justify the transition.'",
+    "options": [
+      "Despite",
+      "Notwithstanding the fact",
+      "Albeit",
+      "Granted that"
+    ],
+    "correctOptionIndex": 3,
+    "explanation": "Because a full finite clause ('the initial deployment costs remain substantial') follows the blank, a subordinating conjunction like 'Granted that' (or 'While' / 'Although') is required. 'Despite' requires a noun phrase."
+  },
+  {
+    "id": "place-c1-01",
+    "levelId": "c1",
+    "skillTag": "Delayed Negative Inversion",
+    "question": "Identify the sentence that follows C1 formal inversion rules accurately:",
+    "options": [
+      "Not until did the independent audit conclude the board acknowledged the discrepancy.",
+      "Not until the independent audit concluded did the board acknowledge the discrepancy.",
+      "Not until the independent audit concluded the board did acknowledge the discrepancy.",
+      "Not until had the independent audit concluded did the board acknowledge the discrepancy."
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "With 'Not until + subordinate clause', the subordinate clause keeps normal SV order ('the independent audit concluded'), and subject-auxiliary inversion occurs strictly in the main clause ('did the board acknowledge')."
+  },
+  {
+    "id": "place-c1-02",
+    "levelId": "c1",
+    "skillTag": "Participle Clauses & Modifier Control",
+    "question": "Which sentence avoids a dangling modifier while maintaining C1 conciseness?",
+    "options": [
+      "Scrutinizing the archival manuscripts, several previously unnoticed marginalia came to light.",
+      "Having been exposed to prolonged ultraviolet radiation, the conservators placed the tapestry in dark storage.",
+      "Viewed through a macroeconomic lens, the subsidy appears counterproductive over a ten-year horizon.",
+      "Reluctant to escalate the dispute, a compromise was eventually reached by both ministries."
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "In option 3, 'the subsidy' is indeed what is 'Viewed through a macroeconomic lens'. In options 1, 2, and 4, the opening modifiers wrongly attach to 'marginalia', 'the conservators' (who were not irradiated!), and 'a compromise'."
+  },
+  {
+    "id": "place-c1-03",
+    "levelId": "c1",
+    "skillTag": "Lexical Precision & Collocation",
+    "question": "Select the most precise academic collocation: 'Without independent replication, these preliminary findings cannot ___ a definitive causal link.'",
+    "options": [
+      "corroborate",
+      "exacerbate",
+      "disseminate",
+      "alleviate"
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "'Corroborate' means to confirm or give empirical support to a statement, theory, or finding. ('Exacerbate' = worsen; 'disseminate' = spread information; 'alleviate' = make less severe)."
+  }
+]

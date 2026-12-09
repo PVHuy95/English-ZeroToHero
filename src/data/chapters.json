@@ -1,0 +1,65 @@
+[
+  {
+    "id": "chap-pre-a1-01",
+    "levelId": "pre-a1",
+    "order": 1,
+    "title": "Chương 1: Chữ cái, Số đếm & Từ loại cơ bản",
+    "description": "Làm quen 26 chữ cái tiếng Anh, phân biệt nguyên âm - phụ âm, số đếm 0–100 và nhận diện danh từ, động từ."
+  },
+  {
+    "id": "chap-pre-a1-02",
+    "levelId": "pre-a1",
+    "order": 2,
+    "title": "Chương 2: Đại từ, Động từ To Be & Câu đơn đầu tiên",
+    "description": "Ghép đại từ nhân xưng (I, you, we, they, he, she, it) với am/is/are để tạo câu khẳng định, phủ định và câu hỏi."
+  },
+  {
+    "id": "chap-a1-01",
+    "levelId": "a1",
+    "order": 1,
+    "title": "Chương 1: Gia đình, Nghề nghiệp & Hiện tại đơn",
+    "description": "Mô tả bản thân, gia đình và công việc hằng ngày bằng thì Hiện tại đơn và tính từ sở hữu."
+  },
+  {
+    "id": "chap-a1-02",
+    "levelId": "a1",
+    "order": 2,
+    "title": "Chương 2: Thời gian, Hoạt động & Đoạn văn mô tả ngắn",
+    "description": "Cách nói giờ, giới từ chỉ thời gian/nơi chốn (in, on, at) và viết đoạn văn ngắn về lịch trình một ngày."
+  },
+  {
+    "id": "chap-a2-01",
+    "levelId": "a2",
+    "order": 1,
+    "title": "Chương 1: Kể chuyện đã qua với Thì Quá khứ đơn",
+    "description": "Sử dụng động từ có quy tắc và bất quy tắc ở quá khứ để đọc hiểu và viết lại kỷ niệm, chuyến đi."
+  },
+  {
+    "id": "chap-a2-02",
+    "levelId": "a2",
+    "order": 2,
+    "title": "Chương 2: Kế hoạch tương lai, So sánh & Liên kết đoạn",
+    "description": "Diễn đạt dự định với be going to / will, so sánh hơn - nhất và kết nối câu mạch lạc bằng liên từ."
+  },
+  {
+    "id": "chap-b1-01",
+    "levelId": "b1",
+    "order": 1,
+    "title": "Chapter 1: Perfect Aspects, Future Continuous & Formal Voice",
+    "description": "Master Present Perfect, Past Perfect, Future Continuous, and Passive Voice through 100% English lessons and contextual tasks."
+  },
+  {
+    "id": "chap-b2-01",
+    "levelId": "b2",
+    "order": 1,
+    "title": "Chapter 1: Complex Deadlines, Hypotheticals & Analytical Cohesion",
+    "description": "Combine Future Perfect, Past Perfect Continuous, Mixed Conditionals, and academic hedging in upper-intermediate writing."
+  },
+  {
+    "id": "chap-c1-01",
+    "levelId": "c1",
+    "order": 1,
+    "title": "Chapter 1: Rhetorical Inversion, Clefting & Academic Register",
+    "description": "Elevate syntactic sophistication using negative inversion, cleft emphasis, participle clauses, and nominalization."
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "id": "ex-mod-gram-001",
+    "levelId": "pre-a1",
+    "grammarId": "gram-002",
+    "type": "multiple-choice",
+    "prompt": "Chọn cụm danh từ có trật tự Tính từ + Danh từ ĐÚNG trong tiếng Anh:",
+    "options": [
+      "a classroom clean",
+      "a clean classroom",
+      "clean a classroom",
+      "classroom a clean"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Trong tiếng Anh, mạo từ 'a' đứng đầu cụm, tiếp theo là tính từ 'clean' rồi mới đến danh từ chính 'classroom' → 'a clean classroom'."
+  },
+  {
+    "id": "ex-mod-gram-002",
+    "levelId": "pre-a1",
+    "grammarId": "gram-002",
+    "type": "multiple-choice",
+    "prompt": "Chọn từ loại đúng để bổ nghĩa cho động từ thường 'listen': 'Please listen ___ to the instructions.'",
+    "options": ["careful", "carefully", "care", "caring"],
+    "correctOptionIndex": 1,
+    "explanation": "Để bổ nghĩa cho động từ chỉ hành động 'listen' (lắng nghe như thế nào?), ta cần dùng trạng từ đuôi -ly là 'carefully'."
+  },
+  {
+    "id": "ex-mod-gram-003",
+    "levelId": "pre-a1",
+    "grammarId": "gram-003",
+    "type": "multiple-choice",
+    "prompt": "Điền mạo từ phù hợp: 'I saw a new book in the shop. ___ book is about English grammar.'",
+    "options": ["A", "An", "The", "Không dùng mạo từ"],
+    "correctOptionIndex": 2,
+    "explanation": "Ở câu đầu, quyển sách được nhắc tới lần đầu ('a new book'). Sang câu thứ hai, người đọc đã biết chính là quyển sách đó nên dùng mạo từ xác định 'The'."
+  },
+  {
+    "id": "ex-mod-gram-004",
+    "levelId": "pre-a1",
+    "grammarId": "gram-004",
+    "type": "fill-blank",
+    "prompt": "Điền đại từ sở hữu thích hợp thay cho 'my notebook':",
+    "sentenceTemplate": "Her notebook is blue, and ___ is green.",
+    "acceptedAnswers": ["mine"],
+    "hint": "Đại từ sở hữu tương ứng với 'my' đứng độc lập làm chủ ngữ.",
+    "explanation": "'mine' (= my notebook) đứng độc lập làm chủ ngữ của vế sau để tránh lặp lại từ 'notebook'."
+  },
+  {
+    "id": "ex-mod-gram-005",
+    "levelId": "a1",
+    "grammarId": "gram-006",
+    "type": "true-false",
+    "prompt": "Xét xem câu dưới đây dùng thì Hiện tại tiếp diễn đúng hay sai:",
+    "statement": "I am understanding this grammar rule right now.",
+    "correctAnswer": false,
+    "explanation": "Sai vì 'understand' (hiểu) là động từ chỉ trạng thái nhận thức, không chia ở dạng V-ing. Phải viết: 'I understand this grammar rule right now.'"
+  },
+  {
+    "id": "ex-mod-gram-006",
+    "levelId": "a2",
+    "grammarId": "gram-010",
+    "type": "fill-blank",
+    "prompt": "Điền dạng đúng của động từ 'review' sau động từ khuyết thiếu 'should':",
+    "sentenceTemplate": "Every learner should ___ new vocabulary regularly.",
+    "acceptedAnswers": ["review"],
+    "explanation": "Sau động từ khuyết thiếu 'should', động từ luôn ở dạng nguyên mẫu không 'to' → 'review'."
+  },
+  {
+    "id": "ex-read-001-1",
+    "levelId": "pre-a1",
+    "readingId": "read-001",
+    "type": "multiple-choice",
+    "prompt": "Quê hương của Minh ở đâu và hiện tại Minh đang học ở đâu?",
+    "options": [
+      "Quê ở Hà Nội, đang học ở Hải Phòng",
+      "Quê ở Hải Phòng, đang học ở Hà Nội",
+      "Quê ở Đà Nẵng, đang học ở Hà Nội",
+      "Quê ở Hải Phòng, đang học ở TP.HCM"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 1 nêu rõ: 'my hometown is Hai Phong. Now I am a first-year student in Hanoi.'"
+  },
+  {
+    "id": "ex-read-001-2",
+    "levelId": "pre-a1",
+    "readingId": "read-001",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "Minh's English classroom is on the third floor.",
+    "correctAnswer": false,
+    "explanation": "Sai. Bài đọc ghi 'in a clean classroom on the second floor' (ở tầng hai, không phải tầng ba)."
+  },
+  {
+    "id": "ex-read-001-3",
+    "levelId": "pre-a1",
+    "readingId": "read-001",
+    "type": "fill-blank",
+    "prompt": "Trên bàn của Minh có một cuốn từ điển và mấy quyển vở? (Điền bằng chữ tiếng Anh hoặc số):",
+    "sentenceTemplate": "On Minh's desk, there is a dictionary and ___ notebooks.",
+    "acceptedAnswers": ["two", "2"],
+    "explanation": "Đoạn 2 viết: 'On my desk, there is a dictionary and two notebooks.'"
+  },
+  {
+    "id": "ex-read-002-1",
+    "levelId": "a1",
+    "readingId": "read-002",
+    "type": "multiple-choice",
+    "prompt": "Lan làm nghề gì tại Thành phố Hồ Chí Minh?",
+    "options": [
+      "Giáo viên tiếng Anh",
+      "Nhà thiết kế đồ họa (graphic designer)",
+      "Nhân viên ngân hàng",
+      "Thủ thư tại thư viện"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 1 ghi rõ: 'Currently, I work as a graphic designer for a small company.'"
+  },
+  {
+    "id": "ex-read-002-2",
+    "levelId": "a1",
+    "readingId": "read-002",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "Lan usually works late in the evening.",
+    "correctAnswer": false,
+    "explanation": "Sai. Đoạn 3 viết 'In the evening, I usually finish work on time' (cô ấy thường kết thúc công việc đúng giờ)."
+  },
+  {
+    "id": "ex-read-002-3",
+    "levelId": "a1",
+    "readingId": "read-002",
+    "type": "multiple-choice",
+    "prompt": "Thói quen yêu thích hằng ngày trước khi đi ngủ của Lan là gì?",
+    "options": [
+      "Xem phim truyền hình",
+      "Chuẩn bị bữa sáng cho ngày hôm sau",
+      "Đọc truyện tiếng Anh (Reading English stories)",
+      "Chạy bộ ở công viên"
+    ],
+    "correctOptionIndex": 2,
+    "explanation": "Câu cuối bài đọc nêu: 'Reading English stories before bed is my favorite daily habit.'"
+  },
+  {
+    "id": "ex-read-003-1",
+    "levelId": "a1",
+    "readingId": "read-003",
+    "type": "multiple-choice",
+    "prompt": "Những người mang theo máy tính xách tay (laptop) thường ngồi ở tầng nào của thư viện?",
+    "options": [
+      "Tầng một (the first floor)",
+      "Tầng hai (the second floor)",
+      "Ngoài khu vườn",
+      "Trong công viên cạnh thư viện"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 2 nêu: 'The second floor has long wooden tables and comfortable chairs for people with laptops.'"
+  },
+  {
+    "id": "ex-read-003-2",
+    "levelId": "a1",
+    "readingId": "read-003",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "Visitors step outside into the garden when they answer a phone call.",
+    "correctAnswer": true,
+    "explanation": "Đúng. Đoạn 3 viết: 'If someone receives a phone message or a call, they step outside into the garden.'"
+  },
+  {
+    "id": "ex-read-003-3",
+    "levelId": "a1",
+    "readingId": "read-003",
+    "type": "fill-blank",
+    "prompt": "Điền từ còn thiếu theo bài đọc: Sau hai giờ đọc sách, tác giả thường đi bộ trong công viên để làm gì?",
+    "sentenceTemplate": "I often walk in the park next to the library to ___.",
+    "acceptedAnswers": ["exercise"],
+    "explanation": "Câu cuối cùng trong bài: 'After two hours of reading, I often walk in the park next to the library to exercise.'"
+  },
+  {
+    "id": "ex-read-004-1",
+    "levelId": "a1",
+    "readingId": "read-004",
+    "type": "multiple-choice",
+    "prompt": "Trước đây, gia đình anh Tuấn thường làm gì trong bữa tối?",
+    "options": [
+      "Cùng nhau nấu các món cá và rau xanh",
+      "Bận rộn với điện thoại và tivi",
+      "Đi dạo quanh khu phố",
+      "Đọc sách cùng cậu con trai 10 tuổi"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 1 viết: 'In the past, everyone was busy with phones and television during dinner.'"
+  },
+  {
+    "id": "ex-read-004-2",
+    "levelId": "a1",
+    "readingId": "read-004",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "Now the family eats more fast food than vegetables.",
+    "correctAnswer": false,
+    "explanation": "Sai. Đoạn 2 viết họ ăn nhiều rau củ, cá và trái cây tươi THAY VÌ đồ ăn nhanh ('instead of fast food')."
+  },
+  {
+    "id": "ex-read-004-3",
+    "levelId": "a1",
+    "readingId": "read-004",
+    "type": "fill-blank",
+    "prompt": "Sau bữa tối, cả gia đình tập thể dục trong khu phố bao nhiêu phút?",
+    "sentenceTemplate": "They exercise in their neighborhood for ___ minutes.",
+    "acceptedAnswers": ["thirty", "30"],
+    "explanation": "Đoạn 3 nêu rõ: 'exercise in their neighborhood for thirty minutes'."
+  },
+  {
+    "id": "ex-read-005-1",
+    "levelId": "a2",
+    "readingId": "read-005",
+    "type": "multiple-choice",
+    "prompt": "Vì sao tác giả và anh trai thích chuyến đi bằng tàu hỏa dù mất nhiều thời gian hơn máy bay?",
+    "options": [
+      "Vì nhà ga nằm ngay cạnh sông Hương",
+      "Vì thư giãn hơn và thuận tiện để ngắm cảnh dọc đường",
+      "Vì trên tàu không đông người vào buổi tối",
+      "Vì bố mẹ tác giả cũng đi cùng chuyến tàu đó"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 1 giải thích: 'it was much more relaxing and convenient for sightseeing.'"
+  },
+  {
+    "id": "ex-read-005-2",
+    "levelId": "a2",
+    "readingId": "read-005",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "They traveled from Hue to Hoi An by train.",
+    "correctAnswer": false,
+    "explanation": "Sai. Từ Huế vào Hội An họ đi bằng xe buýt: 'Two days later, we took a bus to Hoi An'."
+  },
+  {
+    "id": "ex-read-005-3",
+    "levelId": "a2",
+    "readingId": "read-005",
+    "type": "fill-blank",
+    "prompt": "Năm tới, họ dự định ghé thăm tỉnh/thành nào cùng bố mẹ?",
+    "sentenceTemplate": "Next year, they intend to visit ___ with their parents.",
+    "acceptedAnswers": ["Quang Binh"],
+    "explanation": "Câu cuối bài đọc: 'Next year, we intend to visit Quang Binh with our parents.'"
+  },
+  {
+    "id": "ex-read-006-1",
+    "levelId": "a2",
+    "readingId": "read-006",
+    "type": "multiple-choice",
+    "prompt": "Theo bài đọc, vì sao nên đặt mục đích chính của email ngay trong 2 câu đầu tiên?",
+    "options": [
+      "Để không cần viết dòng tiêu đề (subject line)",
+      "Để người đọc bận rộn hiểu ngay yêu cầu của bạn",
+      "Để tránh phải kiểm tra lỗi chính tả cuối thư",
+      "Để email dài hơn và trang trọng hơn"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 2 nêu: 'put your main purpose in the first two sentences so busy readers understand your request immediately.'"
+  },
+  {
+    "id": "ex-read-006-2",
+    "levelId": "a2",
+    "readingId": "read-006",
+    "type": "true-false",
+    "prompt": "Dựa vào bài đọc, nhận định sau Đúng hay Sai?",
+    "statement": "A short subject line like 'Hello' is clearer than 'Meeting Appointment on Thursday at 10 a.m.'.",
+    "correctAnswer": false,
+    "explanation": "Sai. Bài đọc nhấn mạnh tiêu đề cụ thể 'Meeting Appointment on Thursday at 10 a.m.' rõ ràng hơn nhiều so với chỉ viết 'Hello'."
+  },
+  {
+    "id": "ex-read-006-3",
+    "levelId": "a2",
+    "readingId": "read-006",
+    "type": "multiple-choice",
+    "prompt": "Bài đọc khuyên bạn nên làm gì ngay trước khi bấm nút gửi (send) email?",
+    "options": [
+      "Dịch toàn bộ email sang tiếng Việt",
+      "Đọc to email một lượt để kiểm tra chính tả và dấu câu",
+      "Xóa các thông tin về hạn chót (deadline)",
+      "Gửi tin nhắn điện thoại trước khi gửi email"
+    ],
+    "correctOptionIndex": 1,
+    "explanation": "Đoạn 3 khuyên: 'Before clicking send, read your email aloud once to check spelling and punctuation.'"
+  }
+]

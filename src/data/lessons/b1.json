@@ -1,0 +1,121 @@
+[
+  {
+    "id": "les-b1-01",
+    "slug": "present-perfect-vs-past-simple-b1",
+    "title": "Present Perfect vs. Past Simple & Continuous Duration",
+    "subtitle": "Connect past actions to present outcomes and distinguish finished from unfinished time",
+    "levelId": "b1",
+    "chapterId": "chap-b1-01",
+    "order": 1,
+    "durationMinutes": 25,
+    "summary": "Learn when to choose Present Perfect Simple (have/has + V3), Present Perfect Continuous (have/has been + V-ing), or Past Simple in B1 reading and writing.",
+    "sections": [
+      {
+        "id": "sec-b1-01-1",
+        "type": "theory",
+        "title": "1. Finished Time vs. Unfinished Time",
+        "content": "The single clearest boundary between the Past Simple and the Present Perfect lies in the time frame. If the time period is completely closed (yesterday, in 2019, last Tuesday), English requires the Past Simple. If the time period extends up to now (this week, so far, over the past five years) or focuses on a current result, use the Present Perfect.",
+        "bulletPoints": [
+          "Present Perfect Simple (have/has + V3): Focuses on completed achievements, how many times something has happened, or states with stative verbs (know, own, be).",
+          "Present Perfect Continuous (have/has + been + V-ing): Focuses on ongoing activity and how long an action has been running (for three hours, since dawn).",
+          "Since vs. For: Use 'since' before a starting point (since 2022, since Monday); use 'for' before a length of time (for four months, for a decade)."
+        ]
+      },
+      {
+        "id": "sec-b1-01-2",
+        "type": "example",
+        "title": "2. Contrastive Examples in Context",
+        "items": [
+          {
+            "english": "Our team published two case studies last year, and we have published three more so far this year.",
+            "note": "'Last year' is closed (published); 'so far this year' remains open (have published)."
+          },
+          {
+            "english": "Elena has been revising her thesis all morning, and she has already finalized the introduction.",
+            "note": "'has been revising' stresses continuous effort; 'has finalized' highlights a completed milestone."
+          }
+        ]
+      },
+      {
+        "id": "sec-b1-01-3",
+        "type": "note",
+        "title": "Been vs. Gone",
+        "variant": "tip",
+        "content": "'She has been to Tokyo' means she visited Tokyo at some point in her life and has returned. 'She has gone to Tokyo' means she is currently in Tokyo (or on her way there) and has not come back yet."
+      },
+      {
+        "id": "sec-b1-01-4",
+        "type": "exercise",
+        "title": "3. Level B1 Practice Tasks",
+        "exerciseIds": ["ex-adv-003", "ex-adv-004", "ex-adv-005"]
+      }
+    ]
+  },
+  {
+    "id": "les-b1-02",
+    "slug": "past-perfect-and-future-continuous-b1",
+    "title": "Narrative Sequencing: Past Perfect & Future Continuous",
+    "subtitle": "Anchor flashbacks accurately in the past and project ongoing events into the future",
+    "levelId": "b1",
+    "chapterId": "chap-b1-01",
+    "order": 2,
+    "durationMinutes": 22,
+    "summary": "Combine Past Simple, Past Continuous, and Past Perfect to write clear narratives, and use Future Continuous for scheduled future snapshots.",
+    "sections": [
+      {
+        "id": "sec-b1-02-1",
+        "type": "theory",
+        "title": "1. Three Layers of Past Storytelling",
+        "content": "Skilled writers rarely list every past event in rigid chronological order. By combining three past tenses, you can set the atmosphere, move the plot forward, and refer back to earlier causes effortlessly:",
+        "bulletPoints": [
+          "Past Continuous (was/were + V-ing): Sets the background scene in progress (The rain was tapping against the window).",
+          "Past Simple (V2): Advances the main storyline step by step (The director entered the room and opened the folder).",
+          "Past Perfect (had + V3): Steps backward to an earlier action that occurred prior to the main scene (She realized someone had removed the signed contract).",
+          "Future Continuous (will + be + V-ing): Mirrors Past Continuous on the future timeline — an action in progress at a stated future hour."
+        ]
+      },
+      {
+        "id": "sec-b1-02-2",
+        "type": "reading",
+        "title": "2. Model Narrative Excerpt",
+        "passage": "When Marcus arrived at the conference hall at 8:45 a.m., dozens of delegates were already gathering near the registration desk. Fortunately, he had printed his boarding pass and presentation handouts the night before, so he checked in within two minutes. 'This time tomorrow,' he thought with relief, 'I will be flying home after delivering my talk.'"
+      },
+      {
+        "id": "sec-b1-02-3",
+        "type": "exercise",
+        "title": "3. Level B1 Practice Tasks",
+        "exerciseIds": ["ex-adv-006", "ex-adv-007", "ex-adv-014"]
+      }
+    ]
+  },
+  {
+    "id": "les-b1-03",
+    "slug": "passive-voice-and-relative-clauses-b1",
+    "title": "Objective Register: Passive Voice & Defining vs. Non-Defining Clauses",
+    "subtitle": "Write concise reports and formal descriptions without repetitive short sentences",
+    "levelId": "b1",
+    "chapterId": "chap-b1-01",
+    "order": 3,
+    "durationMinutes": 24,
+    "summary": "Transform active sentences into appropriate passive structures and punctuate defining vs. non-defining relative clauses accurately.",
+    "sections": [
+      {
+        "id": "sec-b1-03-1",
+        "type": "theory",
+        "title": "1. Strategic Use of the Passive & Relative Clauses",
+        "content": "Two hallmarks of B1-to-B2 writing maturity are knowing when to foreground an object via the Passive Voice and knowing how to embed extra information smoothly using relative pronouns (who, which, that, whose, where).",
+        "bulletPoints": [
+          "Passive Formula: Object + [be in target tense] + Past Participle (V3). Example: 'Samples are tested daily' / 'The bridge has been repaired'.",
+          "Defining Relative Clause (No commas): Essential to identify WHICH noun you mean ('Engineers who specialize in renewable grids are in high demand').",
+          "Non-Defining Relative Clause (Set off by commas): Adds bonus details to an already identified noun; NEVER use 'that' after a comma ('Solar power, which has dropped sharply in cost, now supplies a third of the region')."
+        ]
+      },
+      {
+        "id": "sec-b1-03-2",
+        "type": "exercise",
+        "title": "2. Level B1 Practice Tasks",
+        "exerciseIds": ["ex-adv-011", "ex-adv-015"]
+      }
+    ]
+  }
+]

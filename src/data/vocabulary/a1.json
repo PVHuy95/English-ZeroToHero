@@ -1,0 +1,178 @@
+[
+  {
+    "id": "voc-a1-001",
+    "word": "family",
+    "meaning": "Gia đình",
+    "ipa": "/ˈfæm.əl.i/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "family",
+    "example": "I live with my family in a quiet neighborhood.",
+    "exampleMeaning": "Tôi sống cùng gia đình trong một khu phố yên tĩnh."
+  },
+  {
+    "id": "voc-a1-002",
+    "word": "colleague",
+    "meaning": "Đồng nghiệp",
+    "ipa": "/ˈkɒl.iːɡ/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "work",
+    "example": "My colleagues help me a lot at work.",
+    "exampleMeaning": "Các đồng nghiệp giúp đỡ tôi rất nhiều trong công việc."
+  },
+  {
+    "id": "voc-a1-003",
+    "word": "schedule",
+    "meaning": "Lịch trình, thời gian biểu",
+    "ipa": "/ˈskedʒ.uːl/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "work",
+    "example": "My daily schedule starts at six o'clock.",
+    "exampleMeaning": "Lịch trình hằng ngày của tôi bắt đầu lúc 6 giờ."
+  },
+  {
+    "id": "voc-a1-004",
+    "word": "usually",
+    "meaning": "Thường xuyên (trạng từ tần suất)",
+    "ipa": "/ˈjuː.ʒu.ə.li/",
+    "partOfSpeech": "adverb",
+    "levelId": "a1",
+    "topic": "daily-life",
+    "example": "She usually walks to school in the morning.",
+    "exampleMeaning": "Cô ấy thường đi bộ tới trường vào buổi sáng."
+  },
+  {
+    "id": "voc-a1-005",
+    "word": "station",
+    "meaning": "Nhà ga, trạm xe",
+    "ipa": "/ˈsteɪ.ʃən/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "places",
+    "example": "Meet me at the bus station at 8 a.m.",
+    "exampleMeaning": "Hãy gặp tôi tại trạm xe buýt lúc 8 giờ sáng."
+  },
+  {
+    "id": "voc-a1-006",
+    "word": "currently",
+    "meaning": "Hiện tại, lúc này",
+    "ipa": "/ˈkʌr.ənt.li/",
+    "partOfSpeech": "adverb",
+    "levelId": "a1",
+    "topic": "work",
+    "example": "He is currently working on a new project.",
+    "exampleMeaning": "Hiện tại anh ấy đang làm một dự án mới."
+  },
+  {
+    "id": "voc-a1-007",
+    "word": "library",
+    "meaning": "Thư viện",
+    "ipa": "/ˈlaɪ.brər.i/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "education",
+    "example": "There are thousands of books in our city library.",
+    "exampleMeaning": "Có hàng nghìn đầu sách trong thư viện thành phố chúng tôi."
+  },
+  {
+    "id": "voc-a1-008",
+    "word": "quiet",
+    "meaning": "Yên tĩnh",
+    "ipa": "/ˈkwaɪ.ət/",
+    "partOfSpeech": "adjective",
+    "levelId": "a1",
+    "topic": "places",
+    "example": "This coffee shop is quiet and comfortable.",
+    "exampleMeaning": "Quán cà phê này yên tĩnh và thoải mái."
+  },
+  {
+    "id": "voc-a1-009",
+    "word": "neighborhood",
+    "meaning": "Khu phố, khu dân cư",
+    "ipa": "/ˈneɪ.bə.hʊd/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "places",
+    "example": "There is a green park in our neighborhood.",
+    "exampleMeaning": "Có một công viên xanh mát trong khu phố của chúng tôi."
+  },
+  {
+    "id": "voc-a1-010",
+    "word": "prepare",
+    "meaning": "Chuẩn bị",
+    "ipa": "/prɪˈpeər/",
+    "partOfSpeech": "verb",
+    "levelId": "a1",
+    "topic": "daily-life",
+    "example": "My father prepares dinner every evening.",
+    "exampleMeaning": "Bố tôi chuẩn bị bữa tối vào mỗi buổi chiều tối."
+  },
+  {
+    "id": "voc-a1-011",
+    "word": "comfortable",
+    "meaning": "Thoải mái, dễ chịu",
+    "ipa": "/ˈkʌm.fə.tə.bəl/",
+    "partOfSpeech": "adjective",
+    "levelId": "a1",
+    "topic": "daily-objects",
+    "example": "A comfortable chair helps me focus on reading.",
+    "exampleMeaning": "Một chiếc ghế thoải mái giúp tôi tập trung đọc sách."
+  },
+  {
+    "id": "voc-a1-012",
+    "word": "healthy",
+    "meaning": "Lành mạnh, tốt cho sức khỏe",
+    "ipa": "/ˈhel.θi/",
+    "partOfSpeech": "adjective",
+    "levelId": "a1",
+    "topic": "food",
+    "example": "Fresh fruit and vegetables are healthy foods.",
+    "exampleMeaning": "Trái cây tươi và rau củ là những thực phẩm lành mạnh."
+  },
+  {
+    "id": "voc-a1-013",
+    "word": "exercise",
+    "meaning": "Tập thể dục / Bài tập",
+    "ipa": "/ˈek.sə.saɪz/",
+    "partOfSpeech": "verb",
+    "levelId": "a1",
+    "topic": "daily-life",
+    "example": "They exercise in the park for thirty minutes.",
+    "exampleMeaning": "Họ tập thể dục trong công viên khoảng ba mươi phút."
+  },
+  {
+    "id": "voc-a1-014",
+    "word": "message",
+    "meaning": "Tin nhắn, lời nhắn",
+    "ipa": "/ˈmes.ɪdʒ/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "communication",
+    "example": "Please send me a short message when you arrive.",
+    "exampleMeaning": "Vui lòng gửi cho tôi một tin nhắn ngắn khi bạn tới nơi."
+  },
+  {
+    "id": "voc-a1-015",
+    "word": "habit",
+    "meaning": "Thói quen",
+    "ipa": "/ˈhæb.ɪt/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "daily-life",
+    "example": "Reading before bed is a good habit.",
+    "exampleMeaning": "Đọc sách trước khi đi ngủ là một thói quen tốt."
+  },
+  {
+    "id": "voc-a1-016",
+    "word": "designer",
+    "meaning": "Nhà thiết kế",
+    "ipa": "/dɪˈzaɪ.nər/",
+    "partOfSpeech": "noun",
+    "levelId": "a1",
+    "topic": "work",
+    "example": "Lan works as a graphic designer in Ho Chi Minh City.",
+    "exampleMeaning": "Lan làm nhà thiết kế đồ họa tại Thành phố Hồ Chí Minh."
+  }
+]

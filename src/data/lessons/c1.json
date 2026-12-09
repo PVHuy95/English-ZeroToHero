@@ -1,0 +1,93 @@
+[
+  {
+    "id": "les-c1-01",
+    "slug": "negative-inversion-clefts-and-future-perfect-continuous-c1",
+    "title": "Rhetorical Architecture: Negative Inversion, Clefts & Cumulative Aspect",
+    "subtitle": "Command information focus, formal inversion, and Future Perfect Continuous at C1 level",
+    "levelId": "c1",
+    "chapterId": "chap-c1-01",
+    "order": 1,
+    "durationMinutes": 30,
+    "summary": "Deploy fronted restrictive adverbials (Not only, Seldom, Only after), It/Wh-cleft structures, and the Future Perfect Continuous with precision.",
+    "sections": [
+      {
+        "id": "sec-c1-01-1",
+        "type": "theory",
+        "title": "1. Fronted Restrictive Adverbials & Subject-Auxiliary Inversion",
+        "content": "When a negative, restrictive, or degree-limiting expression opens a clause for dramatic or rhetorical weight, formal English inverts the auxiliary and subject—identical to interrogative syntax:",
+        "bulletPoints": [
+          "Immediate Inversion: Rarely / Seldom / Little / Never before / Under no circumstances / Not only + Auxiliary + Subject + Verb.",
+          "Delayed Inversion ('Only' + Time/Condition Clause): In sentences starting with 'Only after...', 'Only when...', or 'Not until...', inversion occurs in the MAIN clause, NOT inside the subordinate clause! Example: 'Only after the audit concluded did the board disclose the deficit.'",
+          "Conditional Inversion (Omitting 'if'): 'Should you require...' (1st), 'Were the policy to fail...' (2nd), 'Had the data been verified...' (3rd).",
+          "Future Perfect Continuous (will + have + been + V-ing): Marks cumulative ongoing tenure reaching a future milestone ('By June, the observatory will have been collecting atmospheric data for forty years')."
+        ]
+      },
+      {
+        "id": "sec-c1-01-2",
+        "type": "example",
+        "title": "2. C1 Rhetorical Transformations",
+        "items": [
+          {
+            "english": "Little did the early pioneers of packet switching anticipate how profoundly decentralized networks would reshape civic discourse.",
+            "note": "Standard order: 'The early pioneers anticipated little...' → Inverted with 'did' for opening impact."
+          },
+          {
+            "english": "Not until the longitudinal results were replicated across three continents did clinicians revise the treatment protocol.",
+            "note": "Delayed inversion: subordinate clause keeps normal order ('results were replicated'); main clause inverts ('did clinicians revise')."
+          }
+        ]
+      },
+      {
+        "id": "sec-c1-01-3",
+        "type": "note",
+        "title": "Restraint in Academic Prose",
+        "variant": "info",
+        "content": "Inversion and clefting are high-contrast spotlight tools. Overusing them in every paragraph makes prose sound theatrical; reserve them for pivotal transitions, thesis refinements, or counter-intuitive findings."
+      },
+      {
+        "id": "sec-c1-01-4",
+        "type": "exercise",
+        "title": "3. Level C1 Practice Tasks",
+        "exerciseIds": ["ex-adv-010", "ex-adv-013", "ex-adv-020"]
+      }
+    ]
+  },
+  {
+    "id": "les-c1-02",
+    "slug": "nominalization-and-participle-clauses-c1",
+    "title": "Syntactic Compression: Nominalization & Participle Clauses",
+    "subtitle": "Condense sprawling multi-clause drafts into authoritative academic prose",
+    "levelId": "c1",
+    "chapterId": "chap-c1-01",
+    "order": 2,
+    "durationMinutes": 28,
+    "summary": "Master verb-to-noun nominalization, present/past/perfect participle clauses, and avoid dangling modifiers in C1 research and executive writing.",
+    "sections": [
+      {
+        "id": "sec-c1-02-1",
+        "type": "theory",
+        "title": "1. Packing Density Without Losing Clarity",
+        "content": "Spoken English chains clauses together with verbs and conjunctions ('Because the population grew rapidly, the city struggled to supply clean water'). Formal C1 prose often compresses processes into abstract noun phrases (Nominalization) or non-finite participle clauses:",
+        "bulletPoints": [
+          "Nominalization: Convert actions/adjectives into head nouns so they can serve as subjects of analytical verbs ('Rapid demographic expansion strained municipal water infrastructure').",
+          "Present Participle Clause (V-ing): Expresses simultaneous action or active cause ('Recognizing the regulatory bottleneck, the consortium revised its charter').",
+          "Past Participle Clause (V3): Expresses passive condition or cause ('Viewed in isolation, the quarterly figures appear modest').",
+          "Perfect Participle Clause (Having + V3 / Having been + V3): Signals an action completed prior to the main clause ('Having secured ethical clearance, the research team initiated clinical trials')."
+        ]
+      },
+      {
+        "id": "sec-c1-02-2",
+        "type": "note",
+        "title": "Beware of Dangling Participles",
+        "variant": "warning",
+        "content": "The implied subject of an opening participle clause MUST match the grammatical subject immediately following the comma. Incorrect: 'Analyzing the survey responses, several biases emerged.' (Biases did not analyze the responses!) Correct: 'Analyzing the survey responses, the authors identified several biases.'"
+      },
+      {
+        "id": "sec-c1-02-3",
+        "type": "exercise",
+        "title": "2. Level C1 Practice Tasks",
+        "exerciseIds": ["ex-adv-021", "ex-adv-022"]
+      }
+    ]
+  }
+]

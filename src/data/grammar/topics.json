@@ -1,0 +1,629 @@
+[
+  {
+    "id": "gram-001",
+    "slug": "dai-tu-nhan-xung-va-to-be",
+    "title": "Đại từ nhân xưng & Động từ To Be",
+    "levelId": "pre-a1",
+    "category": "pronouns-verbs",
+    "summary": "Cách dùng I, You, We, They, He, She, It kết hợp với am, is, are trong câu khẳng định, phủ định và câu hỏi.",
+    "explanation": "Đại từ nhân xưng làm chủ ngữ dùng để thay thế cho danh từ chỉ người hoặc vật nhằm tránh lặp từ. Khi đứng trước động từ 'to be' ở hiện tại, mỗi nhóm chủ ngữ đi với một dạng tương ứng.",
+    "formula": "(+) S + am / is / are + N/Adj/Prep | (-) S + am/is/are + not... | (?) Am/Is/Are + S...?",
+    "usages": [
+      "Giới thiệu tên, tuổi, quốc tịch hoặc nghề nghiệp (I am a student).",
+      "Mô tả tính chất, trạng thái, cảm xúc với tính từ (She is friendly).",
+      "Cho biết vị trí, nơi chốn hiện tại (They are in the classroom)."
+    ],
+    "examples": [
+      {
+        "english": "I am an engineer, and my wife is a teacher.",
+        "vietnamese": "Tôi là một kỹ sư, còn vợ tôi là giáo viên."
+      },
+      {
+        "english": "Are they at the library right now? — Yes, they are.",
+        "vietnamese": "Hiện giờ họ đang ở thư viện phải không? — Đúng vậy."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She are a doctor.",
+        "correct": "She is a doctor.",
+        "reason": "Chủ ngữ ngôi thứ ba số ít (He/She/It) phải đi với 'is', không đi với 'are'."
+      },
+      {
+        "wrong": "I am agree with you.",
+        "correct": "I agree with you.",
+        "reason": "'agree' là động từ thường, không ghép trực tiếp sau 'am/is/are'."
+      }
+    ],
+    "exerciseIds": ["ex-pre-a1-005", "ex-pre-a1-006"]
+  },
+  {
+    "id": "gram-002",
+    "slug": "tu-loai-co-ban-noun-verb-adj-adv",
+    "title": "4 Từ loại cốt lõi: Danh từ, Động từ, Tính từ, Trạng từ",
+    "levelId": "pre-a1",
+    "category": "parts-of-speech",
+    "summary": "Nhận diện vai trò và vị trí đứng của Noun, Verb, Adjective và Adverb trong một câu tiếng Anh.",
+    "explanation": "Để đọc hiểu câu dài và không viết sai trật tự từ, bạn cần phân biệt 4 viên gạch chính tạo nên câu tiếng Anh: Danh từ chỉ người/vật, Động từ chỉ hành động/trạng thái, Tính từ bổ nghĩa cho danh từ, và Trạng từ bổ nghĩa cho động từ hoặc tính từ.",
+    "formula": "Adj + Noun (Tính từ đứng trước Danh từ) | Verb + Adv (Trạng từ bổ nghĩa cho Động từ)",
+    "usages": [
+      "Danh từ (Noun): Làm chủ ngữ hoặc tân ngữ (student, book, family).",
+      "Động từ (Verb): Đứng sau chủ ngữ để diễn tả hành động (read, write, work).",
+      "Tính từ (Adjective): Đứng trước danh từ hoặc sau động từ to be (a quiet room / The room is quiet).",
+      "Trạng từ (Adverb): Thường có đuôi -ly, chỉ cách thức hoặc mức độ thực hiện hành động (listen carefully, review regularly)."
+    ],
+    "examples": [
+      {
+        "english": "She is a careful writer. She writes carefully.",
+        "vietnamese": "Cô ấy là một người viết cẩn thận. Cô ấy viết một cách cẩn thận."
+      },
+      {
+        "english": "We live in a peaceful hometown.",
+        "vietnamese": "Chúng tôi sống ở một quê hương yên bình."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have a car new.",
+        "correct": "I have a new car.",
+        "reason": "Tính từ tiếng Anh ('new') bắt buộc đứng TRƯỚC danh từ ('car'), ngược với trật tự tiếng Việt."
+      }
+    ],
+    "exerciseIds": ["ex-mod-gram-001", "ex-mod-gram-002"]
+  },
+  {
+    "id": "gram-003",
+    "slug": "mao-tu-a-an-the",
+    "title": "Mạo từ A, An và The",
+    "levelId": "pre-a1",
+    "category": "articles",
+    "summary": "Khi nào dùng mạo từ bất định a/an, khi nào dùng mạo từ xác định the và khi nào không dùng mạo từ.",
+    "explanation": "Danh từ đếm được số ít trong tiếng Anh hầu như không bao giờ đứng trơ trọi một mình mà cần có mạo từ (a/an/the) hoặc từ hạn định (my, this...) đứng trước.",
+    "formula": "a + âm phụ âm | an + âm nguyên âm (u, e, o, a, i) | the + danh từ đã xác định",
+    "usages": [
+      "Dùng 'a / an' khi nhắc tới một đối tượng số ít lần đầu tiên, người nghe chưa biết cụ thể là cái nào.",
+      "Dùng 'the' khi đối tượng đã được nhắc đến trước đó, hoặc cả người nói và người nghe đều biết rõ, hoặc vật duy nhất (the sun, the internet).",
+      "Không dùng mạo từ trước danh từ số nhiều/không đếm được khi nói chung chung (Books are useful)."
+    ],
+    "examples": [
+      {
+        "english": "I bought a notebook yesterday. The notebook has a green cover.",
+        "vietnamese": "Hôm qua tôi mua một quyển vở. Quyển vở đó có bìa màu xanh lá."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She waited for a hour.",
+        "correct": "She waited for an hour.",
+        "reason": "'hour' có chữ 'h' câm, bắt đầu bằng âm nguyên âm /aʊ/ nên phải dùng 'an'."
+      }
+    ],
+    "exerciseIds": ["ex-pre-a1-002", "ex-mod-gram-003"]
+  },
+  {
+    "id": "gram-004",
+    "slug": "tinh-tu-so-huu-va-dai-tu-so-huu",
+    "title": "Tính từ sở hữu & Đại từ sở hữu (my vs mine)",
+    "levelId": "pre-a1",
+    "category": "pronouns-verbs",
+    "summary": "Phân biệt rõ cặp từ my/mine, your/yours, our/ours, their/theirs, his/his, her/hers.",
+    "explanation": "Tính từ sở hữu (my, your, our, their, his, her, its) bắt buộc phải có danh từ theo sau. Ngược lại, Đại từ sở hữu (mine, yours, ours, theirs, his, hers) đứng độc lập một mình để thay thế cho cả cụm 'tính từ sở hữu + danh từ' nhằm tránh lặp từ.",
+    "formula": "Tính từ sở hữu + Danh từ (my book) = Đại từ sở hữu (mine)",
+    "usages": [
+      "Đặt tính từ sở hữu trước danh từ để chỉ quyền sở hữu.",
+      "Dùng đại từ sở hữu ở cuối mệnh đề khi danh từ đã được nhắc ở vế trước."
+    ],
+    "examples": [
+      {
+        "english": "This is my laptop, and that one is hers.",
+        "vietnamese": "Đây là laptop của tôi, còn chiếc kia là của cô ấy (hers = her laptop)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "That umbrella is my.",
+        "correct": "That umbrella is mine.",
+        "reason": "'my' không thể đứng một mình cuối câu mà không có danh từ; phải dùng đại từ sở hữu 'mine'."
+      }
+    ],
+    "exerciseIds": ["ex-pre-a1-007", "ex-mod-gram-004"]
+  },
+  {
+    "id": "gram-005",
+    "slug": "thi-hien-tai-don",
+    "title": "Thì Hiện tại đơn (Present Simple)",
+    "levelId": "a1",
+    "category": "tenses",
+    "summary": "Diễn tả thói quen lặp lại, lịch trình cố định và sự thật hiển nhiên.",
+    "explanation": "Trong thì Hiện tại đơn với động từ thường, bạn cần đặc biệt lưu ý chủ ngữ ngôi thứ ba số ít (He, She, It, danh từ số ít): động từ phải thêm -s hoặc -es ở câu khẳng định, và mượn trợ động từ does/doesn't ở câu hỏi/phủ định.",
+    "formula": "(+) S + V(s/es) | (-) S + don't/doesn't + V | (?) Do/Does + S + V?",
+    "usages": [
+      "Diễn tả thói quen hằng ngày (đi kèm always, usually, often, every day).",
+      "Diễn tả sự thật hiển nhiên, quy luật tự nhiên.",
+      "Diễn tả lịch tàu xe, thời khóa biểu cố định."
+    ],
+    "examples": [
+      {
+        "english": "Water boils at 100 degrees Celsius.",
+        "vietnamese": "Nước sôi ở 100 độ C."
+      },
+      {
+        "english": "My colleague usually arrives at 8:15 a.m.",
+        "vietnamese": "Đồng nghiệp của tôi thường tới lúc 8 giờ 15 sáng."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "He doesn't likes tea.",
+        "correct": "He doesn't like tea.",
+        "reason": "Khi đã mượn trợ động từ 'doesn't', động từ chính phải đưa về dạng nguyên mẫu."
+      }
+    ],
+    "exerciseIds": ["ex-a1-001", "ex-a1-002", "ex-a1-004"]
+  },
+  {
+    "id": "gram-006",
+    "slug": "thi-hien-tai-tiep-dien",
+    "title": "Thì Hiện tại tiếp diễn (Present Continuous)",
+    "levelId": "a1",
+    "category": "tenses",
+    "summary": "Mô tả hành động đang xảy ra ngay lúc nói hoặc tình huống tạm thời xung quanh hiện tại.",
+    "explanation": "Thì Hiện tại tiếp diễn kết hợp trợ động từ to be (am/is/are) với động từ thêm đuôi -ing. Lưu ý không dùng thì này cho các động từ chỉ trạng thái nhận thức, tình cảm hoặc sở hữu (know, understand, want, need, like).",
+    "formula": "(+) S + am/is/are + V-ing | (-) S + am/is/are + not + V-ing | (?) Am/Is/Are + S + V-ing?",
+    "usages": [
+      "Hành động đang diễn ra ngay thời điểm nói (now, right now, Look!, Listen!).",
+      "Công việc hoặc dự án tạm thời đang thực hiện trong giai đoạn này (this week, currently)."
+    ],
+    "examples": [
+      {
+        "english": "Please be quiet. The students are taking a reading test.",
+        "vietnamese": "Vui lòng giữ yên lặng. Các học sinh đang làm bài kiểm tra đọc hiểu."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "They working on a new report now.",
+        "correct": "They are working on a new report now.",
+        "reason": "Thiếu động từ to be ('are') trước V-ing khiến câu chưa có động từ chia thì."
+      }
+    ],
+    "exerciseIds": ["ex-a1-006", "ex-mod-gram-005"]
+  },
+  {
+    "id": "gram-007",
+    "slug": "gioi-tu-in-on-at",
+    "title": "Giới từ chỉ thời gian & nơi chốn (IN – ON – AT)",
+    "levelId": "a1",
+    "category": "prepositions-conjunctions",
+    "summary": "Quy tắc thu hẹp phạm vi từ rộng đến điểm cụ thể cho cả thời gian và địa điểm.",
+    "explanation": "Ba giới từ IN, ON, AT tuân theo mức độ cụ thể tăng dần: IN dùng cho khoảng thời gian dài hoặc không gian bao quanh; ON dùng cho cấp độ ngày/thứ hoặc bề mặt tiếp xúc; AT dùng cho giờ giấc chính xác hoặc điểm hẹn cụ thể.",
+    "formula": "IN (Năm/Tháng/Buổi/Thành phố) → ON (Thứ/Ngày/Tên đường/Bề mặt) → AT (Giờ/Địa chỉ cụ thể)",
+    "usages": [
+      "IN: in 2026, in July, in the morning, in Vietnam, in Hanoi.",
+      "ON: on Friday, on May 12th, on Nguyen Hue Street, on the second floor.",
+      "AT: at 7:30 a.m., at noon, at night, at home, at the station."
+    ],
+    "examples": [
+      {
+        "english": "We have an online meeting at 2:00 p.m. on Wednesday.",
+        "vietnamese": "Chúng tôi có cuộc họp trực tuyến lúc 2 giờ chiều Thứ Tư."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I will see you in Monday morning.",
+        "correct": "I will see you on Monday morning.",
+        "reason": "Dù có chữ 'morning', nhưng khi đã gắn với một Thứ cụ thể ('Monday') thì bắt buộc phải dùng 'on'."
+      }
+    ],
+    "exerciseIds": ["ex-a1-003"]
+  },
+  {
+    "id": "gram-008",
+    "slug": "thi-qua-khu-don",
+    "title": "Thì Quá khứ đơn (Past Simple)",
+    "levelId": "a2",
+    "category": "tenses",
+    "summary": "Kể lại các sự kiện, hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ.",
+    "explanation": "Thì Quá khứ đơn là thì chủ lực khi bạn viết đoạn văn kể lại kỷ niệm, báo cáo công việc đã xong hoặc đọc tiểu sử. Cần phân biệt rõ câu dùng was/were (không mượn did) và câu dùng động từ thường (thêm -ed hoặc bất quy tắc cột 2; mượn did/didn't khi hỏi và phủ định).",
+    "formula": "To Be: S + was/were | Động từ thường: (+) S + V-ed/V2 | (-) S + didn't + V | (?) Did + S + V?",
+    "usages": [
+      "Hành động có mốc thời gian quá khứ rõ ràng (yesterday, last night, three days ago, in 2020).",
+      "Chuỗi các hành động nối tiếp nhau trong một câu chuyện đã qua."
+    ],
+    "examples": [
+      {
+        "english": "Yesterday morning, I woke up early, prepared breakfast, and walked to work.",
+        "vietnamese": "Sáng hôm qua, tôi thức dậy sớm, chuẩn bị bữa sáng và đi bộ đi làm."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Did you went to Da Nang last month?",
+        "correct": "Did you go to Da Nang last month?",
+        "reason": "Trong câu hỏi đã có trợ động từ 'Did' mang thì quá khứ nên động từ chính phải ở dạng nguyên mẫu 'go'."
+      }
+    ],
+    "exerciseIds": ["ex-a2-001", "ex-a2-002"]
+  },
+  {
+    "id": "gram-009",
+    "slug": "dien-dat-tuong-lai-be-going-to-va-will",
+    "title": "Các cấu trúc Tương lai: Be going to & Will",
+    "levelId": "a2",
+    "category": "tenses",
+    "summary": "Chọn đúng cấu trúc tương lai khi viết về kế hoạch có sẵn, dự đoán hoặc quyết định tức thời.",
+    "explanation": "Người học thường dùng 'will' cho mọi câu tương lai, nhưng trong văn viết thực tế, khi trình bày một kế hoạch hoặc mục tiêu đã lên lịch từ trước, 'be going to + V' tự nhiên và chính xác hơn nhiều.",
+    "formula": "Kế hoạch sẵn: S + am/is/are + going to + V | Quyết định tức thì / Lời hứa: S + will + V",
+    "usages": [
+      "Dùng 'be going to' cho dự định cá nhân đã chuẩn bị hoặc dự đoán có bằng chứng hiện hữu.",
+      "Dùng 'will' cho lời hứa (I promise I will...), đề nghị giúp đỡ, hoặc nhận định chủ quan (I think...)."
+    ],
+    "examples": [
+      {
+        "english": "We are going to launch our new website next Monday.",
+        "vietnamese": "Chúng tôi dự định ra mắt trang web mới vào Thứ Hai tuần tới."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She going to study abroad next year.",
+        "correct": "She is going to study abroad next year.",
+        "reason": "Cấu trúc 'be going to' bắt buộc phải chia 'am / is / are' theo chủ ngữ."
+      }
+    ],
+    "exerciseIds": ["ex-a2-004"]
+  },
+  {
+    "id": "gram-010",
+    "slug": "dong-tu-khuyet-thieu-va-lien-tu-co-ban",
+    "title": "Động từ khuyết thiếu (can, should, must) & Liên từ nối câu",
+    "levelId": "a2",
+    "category": "modals-conjunctions",
+    "summary": "Diễn đạt khả năng, lời khuyên, sự bắt buộc và kết nối câu đơn thành câu ghép chặt chẽ.",
+    "explanation": "Các động từ khuyết thiếu (Modal verbs: can, could, should, must) luôn đi kèm trực tiếp với động từ nguyên mẫu không 'to' và không bao giờ thêm -s/-es dù chủ ngữ là He/She/It. Kết hợp chúng với các liên từ (and, but, because, so) giúp câu văn lời khuyên hoặc lập luận rất tự nhiên.",
+    "formula": "S + can / should / must + V(nguyên mẫu) | Mệnh đề 1, + and/but/so + Mệnh đề 2",
+    "usages": [
+      "can / could: Chỉ khả năng hoặc lời yêu cầu lịch sự (Could you send me the file?).",
+      "should / shouldn't: Đưa ra lời khuyên hợp lý (You should review new words regularly).",
+      "must / mustn't: Quy định bắt buộc hoặc điều cấm đoán."
+    ],
+    "examples": [
+      {
+        "english": "You should check your spelling carefully, so your email looks professional.",
+        "vietnamese": "Bạn nên kiểm tra chính tả cẩn thận, để email của bạn trông chuyên nghiệp."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "He shoulds to sleep earlier.",
+        "correct": "He should sleep earlier.",
+        "reason": "Động từ khuyết thiếu 'should' không bao giờ thêm '-s' và không đi với 'to'."
+      }
+    ],
+    "exerciseIds": ["ex-a2-003", "ex-mod-gram-006"]
+  },
+  {
+    "id": "gram-013",
+    "slug": "thi-qua-khu-tiep-dien",
+    "title": "Thì Quá khứ tiếp diễn (Past Continuous)",
+    "levelId": "a2",
+    "category": "tenses",
+    "summary": "Mô tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ hoặc đang xảy ra thì có hành động khác xen vào.",
+    "explanation": "Thì Quá khứ tiếp diễn kết hợp was/were với V-ing. Trong kỹ năng Đọc và Viết kể chuyện, thì này thường đi cặp với Quá khứ đơn (qua liên từ when / while): hành động kéo dài làm nền dùng Quá khứ tiếp diễn, hành động ngắn cắt ngang dùng Quá khứ đơn.",
+    "formula": "(+) S + was/were + V-ing | (-) S + wasn't/weren't + V-ing | (?) Was/Were + S + V-ing?",
+    "usages": [
+      "Hành động đang diễn ra tại một giờ cụ thể trong quá khứ (at 8 p.m. last night).",
+      "Hành động đang diễn ra (was/were + V-ing) thì một sự việc ngắn xen vào (Quá khứ đơn).",
+      "Hai hành động diễn ra song song cùng lúc trong quá khứ (dùng với While)."
+    ],
+    "examples": [
+      {
+        "english": "At 9:00 p.m. yesterday, I was reviewing my English vocabulary.",
+        "vietnamese": "Vào lúc 9 giờ tối qua, tôi đang ôn lại từ vựng tiếng Anh."
+      },
+      {
+        "english": "While we were walking in the old town, it suddenly started to rain.",
+        "vietnamese": "Trong lúc chúng tôi đang đi dạo ở phố cổ thì trời bất ngờ đổ mưa."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "We was studying when the lights went out.",
+        "correct": "We were studying when the lights went out.",
+        "reason": "Chủ ngữ số nhiều 'We' bắt buộc đi với 'were', không đi với 'was'."
+      }
+    ],
+    "exerciseIds": ["ex-adv-001", "ex-adv-002"]
+  },
+  {
+    "id": "gram-011",
+    "slug": "present-perfect-tense",
+    "title": "Present Perfect Tense",
+    "levelId": "b1",
+    "category": "tenses",
+    "summary": "Connect past actions or life experiences to the present moment without specifying an exact past time.",
+    "explanation": "The Present Perfect bridges the past and the present. Unlike the Past Simple (which locks an event into a finished time frame such as 'yesterday' or 'in 2021'), the Present Perfect emphasizes the present result, life experience up to now, or a state that began in the past and continues today.",
+    "formula": "(+) S + have/has + V3 (Past Participle) | (-) S + haven't/hasn't + V3 | (?) Have/Has + S + V3?",
+    "usages": [
+      "Life experiences up to the present (often with ever, never, twice, several times).",
+      "Recent actions with a visible result in the present (with just, already, yet).",
+      "Unfinished states continuing from the past until now (with since + point in time, for + duration)."
+    ],
+    "examples": [
+      {
+        "english": "She has written three academic reports this semester.",
+        "note": "'This semester' is an unfinished time period, so Present Perfect is required."
+      },
+      {
+        "english": "We have known each other since we started university.",
+        "note": "'Know' is a stative verb used with 'since' to show an ongoing state."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have submitted the application yesterday.",
+        "correct": "I submitted the application yesterday.",
+        "reason": "Never pair Present Perfect with a finished past time marker like 'yesterday', 'last week', or 'two days ago'."
+      }
+    ],
+    "exerciseIds": ["ex-adv-003", "ex-adv-004"]
+  },
+  {
+    "id": "gram-012",
+    "slug": "present-perfect-continuous-tense",
+    "title": "Present Perfect Continuous Tense",
+    "levelId": "b1",
+    "category": "tenses",
+    "summary": "Emphasize the ongoing duration or continuous effort of an activity that started in the past and continues or just stopped.",
+    "explanation": "While the Present Perfect Simple focuses on completion and quantity ('how many'), the Present Perfect Continuous highlights uninterrupted activity and duration ('how long') or explains a present physical side-effect.",
+    "formula": "(+) S + have/has + been + V-ing | (-) S + haven't/hasn't + been + V-ing | (?) Have/Has + S + been + V-ing?",
+    "usages": [
+      "Emphasizing how long an ongoing action has been in progress (for three hours, all morning, since May).",
+      "Actions that recently stopped but leave clear evidence right now."
+    ],
+    "examples": [
+      {
+        "english": "Researchers have been investigating this phenomenon for over a decade.",
+        "note": "Highlights continuous effort continuing into the present."
+      },
+      {
+        "english": "His eyes are tired because he has been proofreading drafts all afternoon."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I have been knowing her for five years.",
+        "correct": "I have known her for five years.",
+        "reason": "Stative verbs (know, believe, own, belong) cannot take the continuous -ing form."
+      }
+    ],
+    "exerciseIds": ["ex-adv-005"]
+  },
+  {
+    "id": "gram-014",
+    "slug": "past-perfect-tense",
+    "title": "Past Perfect Tense (The 'Past before the Past')",
+    "levelId": "b1",
+    "category": "tenses",
+    "summary": "Clarify chronological order when one past event happened earlier than another past event.",
+    "explanation": "When narrating two events in the past, use the Past Perfect (had + V3) for the action that occurred FIRST, and the Past Simple for the action that occurred SECOND. This allows writers to tell stories out of chronological order without confusing the reader.",
+    "formula": "(+) S + had + V3 | (-) S + hadn't + V3 | (?) Had + S + V3?",
+    "usages": [
+      "An action completed before another past action or before a specific past deadline (by the time, before, already).",
+      "Reported speech and third conditional clauses."
+    ],
+    "examples": [
+      {
+        "english": "By the time we arrived at the station, the express train had already departed.",
+        "note": "First event: train departed (had departed). Second event: we arrived (Past Simple)."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "When I opened my bag, I realized I forgot my wallet at home.",
+        "correct": "When I opened my bag, I realized I had forgotten my wallet at home.",
+        "reason": "Forgetting the wallet happened earlier than opening the bag and realizing it."
+      }
+    ],
+    "exerciseIds": ["ex-adv-006"]
+  },
+  {
+    "id": "gram-016",
+    "slug": "future-continuous-tense",
+    "title": "Future Continuous Tense",
+    "levelId": "b1",
+    "category": "tenses",
+    "summary": "Describe an action that will be in progress at a specific moment in the future.",
+    "explanation": "The Future Continuous projects you to a point in the future and views an activity in the middle of happening. In workplace communication, it is also frequently used to ask politely about someone's plans without pressuring them.",
+    "formula": "(+) S + will + be + V-ing | (-) S + won't + be + V-ing | (?) Will + S + be + V-ing?",
+    "usages": [
+      "Actions in progress at a precise future time (This time tomorrow, At 10 a.m. next Monday).",
+      "Polite inquiries about scheduled events (Will you be attending the webinar?)."
+    ],
+    "examples": [
+      {
+        "english": "At 3:00 p.m. tomorrow, our team will be presenting the quarterly roadmap."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "This time next week, I will flying to Tokyo.",
+        "correct": "This time next week, I will be flying to Tokyo.",
+        "reason": "Do not omit the auxiliary 'be' between 'will' and the present participle (V-ing)."
+      }
+    ],
+    "exerciseIds": ["ex-adv-007"]
+  },
+  {
+    "id": "gram-015",
+    "slug": "past-perfect-continuous-tense",
+    "title": "Past Perfect Continuous Tense",
+    "levelId": "b2",
+    "category": "tenses",
+    "summary": "Express how long an activity had been unfolding before another past event interrupted or ended it.",
+    "explanation": "The Past Perfect Continuous combines duration and sequence in the past. Use it when you want to stress the sustained process or cause leading up to a past turning point.",
+    "formula": "(+) S + had + been + V-ing | (-) S + hadn't + been + V-ing | (?) Had + S + been + V-ing?",
+    "usages": [
+      "Showing the duration of an ongoing activity prior to a past milestone.",
+      "Explaining the visible cause of a past condition (e.g., exhaustion, wet streets)."
+    ],
+    "examples": [
+      {
+        "english": "The engineers had been debugging the server for six hours before they finally isolated the memory leak."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She had been writing four chapters before the deadline.",
+        "correct": "She had written four chapters before the deadline.",
+        "reason": "When specifying an exact completed quantity ('four chapters'), use Past Perfect Simple rather than Continuous."
+      }
+    ],
+    "exerciseIds": ["ex-adv-008"]
+  },
+  {
+    "id": "gram-017",
+    "slug": "future-perfect-tense",
+    "title": "Future Perfect Tense",
+    "levelId": "b2",
+    "category": "tenses",
+    "summary": "Look back from a future deadline at an action that will already be 100% completed.",
+    "explanation": "The Future Perfect (will have + V3) is essential in project planning, forecasting, and formal reports. It establishes a future cutoff point (commonly introduced by 'by' or 'by the time') prior to which a task will be finished.",
+    "formula": "(+) S + will + have + V3 | (-) S + won't + have + V3 | (?) Will + S + have + V3?",
+    "usages": [
+      "Actions completed before a stated future deadline (by Friday, by 2030, by the end of this quarter).",
+      "Logical assumptions about what has almost certainly happened already."
+    ],
+    "examples": [
+      {
+        "english": "By the end of this year, our department will have digitized over ten thousand archival documents."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "By the time you will arrive, we will have finished dinner.",
+        "correct": "By the time you arrive, we will have finished dinner.",
+        "reason": "In future time clauses ('by the time...', 'when...', 'before...'), use the Present Simple — never 'will'."
+      }
+    ],
+    "exerciseIds": ["ex-adv-009"]
+  },
+  {
+    "id": "gram-018",
+    "slug": "future-perfect-continuous-tense",
+    "title": "Future Perfect Continuous Tense",
+    "levelId": "c1",
+    "category": "tenses",
+    "summary": "Measure the cumulative duration of an ongoing action up to a specific future milestone.",
+    "explanation": "The Future Perfect Continuous projects forward to a future landmark and calculates how long a continuous activity will have been running at that exact moment. It typically requires both a future time marker ('By next June') and a duration phrase ('for ten years').",
+    "formula": "(+) S + will + have + been + V-ing | (-) S + won't + have + been + V-ing",
+    "usages": [
+      "Highlighting cumulative work, tenure, or duration reaching a future anniversary.",
+      "Emphasizing cause and effect projected into the future."
+    ],
+    "examples": [
+      {
+        "english": "By November, Dr. Tran will have been leading the climate research institute for fifteen consecutive years."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "By next month, I will have been owning this house for a decade.",
+        "correct": "By next month, I will have owned this house for a decade.",
+        "reason": "'Own' is a stative verb and must use the Future Perfect Simple ('will have owned')."
+      }
+    ],
+    "exerciseIds": ["ex-adv-010"]
+  },
+  {
+    "id": "gram-019",
+    "slug": "passive-voice-in-formal-writing",
+    "title": "Passive Voice in Formal & Academic Writing",
+    "levelId": "b1",
+    "category": "advanced-structures",
+    "summary": "Shift focus from the doer to the recipient or process to maintain an objective, formal register.",
+    "explanation": "In scientific, technical, and professional writing, the action or result often matters far more than who performed it. The Passive Voice places the recipient in the subject position and conjugates 'be' into the target tense followed by a past participle (V3).",
+    "formula": "Subject (Recipient) + [conjugated form of BE] + V3 (+ by Agent)",
+    "usages": [
+      "Describing manufacturing, scientific, or administrative procedures.",
+      "When the agent is unknown, obvious, or intentionally omitted for diplomacy."
+    ],
+    "examples": [
+      {
+        "english": "All submitted manuscripts are reviewed anonymously by two independent experts."
+      },
+      {
+        "english": "A new high-speed rail line is currently being constructed across the province."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "The accident was happened near the highway exit.",
+        "correct": "The accident happened near the highway exit.",
+        "reason": "Intransitive verbs (happen, occur, arrive, appear, die) take no direct object and CANNOT be passivized."
+      }
+    ],
+    "exerciseIds": ["ex-adv-011"]
+  },
+  {
+    "id": "gram-020",
+    "slug": "conditional-sentences-and-hypotheticals",
+    "title": "Conditionals: Real, Unreal & Counterfactual Clauses",
+    "levelId": "b2",
+    "category": "advanced-structures",
+    "summary": "Master Zero, First, Second, Third, and Mixed Conditionals for analytical reasoning.",
+    "explanation": "Conditionals allow writers to model cause-and-effect laws (Zero), realistic contingencies (First), hypothetical present scenarios (Second), and counterfactual past analyses (Third & Mixed).",
+    "formula": "1st: If + Present, will + V | 2nd: If + Past, would + V | 3rd: If + had V3, would have + V3",
+    "usages": [
+      "First Conditional: Negotiating policies, warnings, and realistic forecasts.",
+      "Second Conditional: Evaluating unlikely scenarios or offering tactful advice ('If I were you...').",
+      "Third & Mixed Conditionals: Post-mortem analysis of past decisions and their present consequences."
+    ],
+    "examples": [
+      {
+        "english": "Had the firm diversified its supply chain earlier, it would not be facing shortages today.",
+        "note": "Mixed conditional (Past condition → Present consequence) using formal inversion."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "If the committee would have approved the budget, we had started in May.",
+        "correct": "If the committee had approved the budget, we would have started in May.",
+        "reason": "Standard conditional clauses avoid 'would have' inside the 'if'-clause; use 'had + V3' instead."
+      }
+    ],
+    "exerciseIds": ["ex-adv-012"]
+  },
+  {
+    "id": "gram-021",
+    "slug": "inversion-and-cleft-emphasis-c1",
+    "title": "Negative Inversion & Cleft Sentences for Rhetoric",
+    "levelId": "c1",
+    "category": "advanced-structures",
+    "summary": "Deploy subject-auxiliary inversion and cleft structures to control emphasis in advanced essays.",
+    "explanation": "At C1 proficiency, persuasive writing relies on information flow and rhetorical emphasis. Placing a negative or restrictive adverbial at the start of a sentence triggers subject-auxiliary inversion (mirroring question word order), while cleft sentences ('It is... that...' / 'What... is...') spotlight a single crucial argument.",
+    "formula": "Negative Adverbial (Not only / Rarely / Little / No sooner) + Auxiliary + Subject + Main Verb",
+    "usages": [
+      "Not only... but also... for compounding high-impact arguments.",
+      "Seldom / Rarely / Never before / Under no circumstances in formal policy and academic prose.",
+      "Wh-clefts ('What distinguishes sustainable growth is...') to frame thesis statements."
+    ],
+    "examples": [
+      {
+        "english": "Not only does sustained reading expand lexical depth, but it also sharpens syntactic intuition."
+      },
+      {
+        "english": "Rarely have urban planners confronted such a complex demographic transition."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "Under no circumstances employees should share confidential credentials.",
+        "correct": "Under no circumstances should employees share confidential credentials.",
+        "reason": "Fronting 'Under no circumstances' requires immediate inversion of the modal auxiliary ('should') before the subject."
+      }
+    ],
+    "exerciseIds": ["ex-adv-013"]
+  }
+]
