@@ -1,21 +1,36 @@
-import { BookOpen, CheckCircle2, Compass, Menu, Search, X } from 'lucide-react';
+import {
+  BookOpen,
+  CheckCircle2,
+  Compass,
+  Menu,
+  Moon,
+  Search,
+  Sun,
+  X,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
+import type { ThemeMode } from '../../types/progress';
 
 interface HeaderProps {
   isSidebarOpen: boolean;
   onToggleSidebar: () => void;
   onOpenDictionary: () => void;
+  theme: ThemeMode;
+  onToggleTheme: () => void;
   completedCount: number;
   totalLessonsCount: number;
 }
 
 /**
- * Thanh tiêu đề cố định phía trên, hiển thị thương hiệu, nút Tra từ điển nhanh (Ctrl+K), tiến độ và menu mobile.
+ * Thanh tiêu đề cố định phía trên, hiển thị thương hiệu, nút Tra từ điển nhanh (Ctrl+K),
+ * chuyển đổi giao diện Sáng/Tối, tiến độ và menu mobile.
  */
 export function Header({
   isSidebarOpen,
   onToggleSidebar,
   onOpenDictionary,
+  theme,
+  onToggleTheme,
   completedCount,
   totalLessonsCount,
 }: HeaderProps) {
@@ -64,6 +79,22 @@ export function Header({
             <kbd className="hidden rounded border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] text-slate-400 md:inline">
               Ctrl K
             </kbd>
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={
+              theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'
+            }
+            title={theme === 'dark' ? 'Chế độ Sáng' : 'Chế độ Tối'}
+            className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-700 transition-colors hover:border-brand-300 hover:bg-brand-50 hover:text-brand-800"
+          >
+            {theme === 'dark' ? (
+              <Sun className="h-4 w-4 text-amber-400" aria-hidden="true" />
+            ) : (
+              <Moon className="h-4 w-4 text-slate-600" aria-hidden="true" />
+            )}
           </button>
 
           <Link

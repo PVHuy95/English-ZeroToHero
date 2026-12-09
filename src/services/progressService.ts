@@ -4,6 +4,7 @@ import type {
   PlacementTestResult,
   ReviewEntry,
   ReviewIntervalDays,
+  ThemeMode,
   UserProgress,
 } from '../types/progress';
 import {
@@ -385,6 +386,33 @@ export function removeReviewItem(
     reviewSchedule: nextSchedule,
   };
 
+  saveUserProgress(next);
+  return next;
+}
+
+/**
+ * Đồng bộ class 'dark' trên thẻ <html> theo cấu hình giao diện hiện tại.
+ */
+export function applyDocumentTheme(theme: ThemeMode): void {
+  if (typeof document !== 'undefined') {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+  }
+}
+
+/**
+ * Chuyển đổi hoặc đặt chế độ giao diện Sáng / Tối và lưu vào LocalStorage.
+ */
+export function updateThemeMode(theme: ThemeMode): UserProgress {
+  const current = loadUserProgress();
+  const next: UserProgress = {
+    ...current,
+    settings: {
+      ...current.settings,
+      theme,
+    },
+  };
+
+  applyDocumentTheme(theme);
   saveUserProgress(next);
   return next;
 }

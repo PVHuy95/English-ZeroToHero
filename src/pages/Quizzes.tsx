@@ -28,7 +28,7 @@ export function Quizzes() {
       </div>
 
       {/* Lối tắt sang Phòng Luyện tập */}
-      <div className="flex flex-col justify-between gap-4 rounded-3xl border border-brand-200 bg-gradient-to-r from-brand-50 via-white to-teal-50 p-5 shadow-sm sm:flex-row sm:items-center sm:p-6">
+      <div className="flex flex-col justify-between gap-4 rounded-3xl border border-brand-200 bg-gradient-to-r from-brand-50 via-white to-teal-50 p-5 shadow-sm dark:from-slate-900 dark:via-slate-900 dark:to-slate-800 sm:flex-row sm:items-center sm:p-6">
         <div className="space-y-1">
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-700">
             <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />

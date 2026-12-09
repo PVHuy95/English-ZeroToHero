@@ -3,6 +3,7 @@ import {
   PROGRESS_STORAGE_KEY,
   PROGRESS_UPDATED_EVENT,
   type ReviewMemoryRating,
+  applyDocumentTheme,
   loadUserProgress,
   recordExerciseOutcome,
   recordLessonVisit,
@@ -17,15 +18,20 @@ import {
   toggleWordBookmark,
   updateDailyGoalMinutes,
   updateLessonLastSection,
+  updateThemeMode,
 } from '../services/progressService';
 import type { VocabularyWord } from '../types/content';
-import type { PlacementTestResult, UserProgress } from '../types/progress';
+import type { PlacementTestResult, ThemeMode, UserProgress } from '../types/progress';
 
 /**
  * Hook quản lý và tự động đồng bộ tiến độ học tập từ LocalStorage trên toàn ứng dụng.
  */
 export function useProgress() {
   const [progress, setProgress] = useState<UserProgress>(() => loadUserProgress());
+
+  useEffect(() => {
+    applyDocumentTheme(progress.settings.theme);
+  }, [progress.settings.theme]);
 
   useEffect(() => {
     const syncProgress = () => {
@@ -117,6 +123,18 @@ export function useProgress() {
     setProgress(updated);
   }, []);
 
+  const setTheme = useCallback((theme: ThemeMode) => {
+    const updated = updateThemeMode(theme);
+    setProgress(updated);
+  }, []);
+
+  const toggleTheme = useCallback(() => {
+    const current = loadUserProgress();
+    const nextTheme: ThemeMode = current.settings.theme === 'dark' ? 'light' : 'dark';
+    const updated = updateThemeMode(nextTheme);
+    setProgress(updated);
+  }, []);
+
   const updateWritingDraft = useCallback(
     (writingId: string, content: string, checkedIndices: number[]) => {
       const updated = saveWritingDraft(writingId, content, checkedIndices);
@@ -143,6 +161,8 @@ export function useProgress() {
     rateReviewItem,
     dismissReviewItem,
     setDailyGoal,
+    setTheme,
+    toggleTheme,
     updateWritingDraft,
     clearProgress,
   };

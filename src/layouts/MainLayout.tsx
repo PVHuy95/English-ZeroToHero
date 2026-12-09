@@ -13,7 +13,7 @@ import { getAllLessons } from '../services/contentService';
 export function MainLayout() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isDictionaryOpen, setIsDictionaryOpen] = useState(false);
-  const { progress } = useProgress();
+  const { progress, toggleTheme } = useProgress();
   const location = useLocation();
   const totalLessonsCount = getAllLessons().length;
 
@@ -55,6 +55,8 @@ export function MainLayout() {
         isSidebarOpen={isSidebarOpen}
         onToggleSidebar={() => setIsSidebarOpen((prev) => !prev)}
         onOpenDictionary={() => setIsDictionaryOpen(true)}
+        theme={progress.settings.theme}
+        onToggleTheme={toggleTheme}
         completedCount={progress.completedLessons.length}
         totalLessonsCount={totalLessonsCount}
       />

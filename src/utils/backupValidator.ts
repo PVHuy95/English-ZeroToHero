@@ -20,6 +20,7 @@ export function createDefaultProgress(): UserProgress {
     writingDrafts: {},
     settings: {
       dailyGoalMinutes: 20,
+      theme: 'light',
     },
   };
 }
@@ -85,6 +86,7 @@ export function validateAndMigrateProgress(raw: unknown): UserProgress | null {
             raw.settings.dailyGoalMinutes > 0
               ? raw.settings.dailyGoalMinutes
               : defaults.settings.dailyGoalMinutes,
+          theme: raw.settings.theme === 'dark' ? 'dark' : 'light',
         }
       : defaults.settings,
   };

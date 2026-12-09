@@ -139,7 +139,7 @@ export function Home() {
             {!progress.placementResult ? (
               <Link
                 to="/placement-test"
-                className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-brand-800 shadow-sm transition-colors hover:bg-brand-50"
+                className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-brand-800 shadow-sm transition-colors hover:bg-brand-50 dark:!bg-white dark:!text-brand-800 dark:hover:!bg-brand-50"
               >
                 <Target className="h-4 w-4" aria-hidden="true" />
                 <span>Kiểm tra trình độ đầu vào</span>
@@ -148,7 +148,7 @@ export function Home() {
               resumeLesson && (
                 <Link
                   to={`/lesson/${resumeLesson.slug}`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-brand-800 shadow-sm transition-colors hover:bg-brand-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-brand-800 shadow-sm transition-colors hover:bg-brand-50 dark:!bg-white dark:!text-brand-800 dark:hover:!bg-brand-50"
                 >
                   <PlayCircle className="h-4 w-4" aria-hidden="true" />
                   <span>Tiếp tục bài đang học</span>

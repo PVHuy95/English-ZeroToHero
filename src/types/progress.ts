@@ -49,8 +49,11 @@ export interface WritingDraftEntry {
   updatedAt: string;
 }
 
+export type ThemeMode = 'light' | 'dark';
+
 export interface UserSettings {
   dailyGoalMinutes: number;
+  theme: ThemeMode;
 }
 
 /**
